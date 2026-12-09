@@ -1,0 +1,9 @@
+Dataset : 01_SMTJ-stage-check_1.0V
+Filed   : 2026-12-08 17:16:01
+What    : sMTJ p-bit plan stage_check (contact check (-10 mV, 1 mA) and resistance ladder to -1 V and +1 V): ceiling 1.05 V, compliance up to 105 mA
+Verdict : STOP
+Reason  : stop (safety): 3 compliance hits in a row at +1.000 V (|I| = 0.01592 A, compliance 0.01592 A)
+Run 1   : 2026-12-08_171537_device_018S_R4C5_smtj_smtj_stage_check -> raw/
+          from C:\Agent_assist_project\4200_agent_assisted_testing\users\zhengliang_lin\data\raw\2026-12-08_171537_device_018S_R4C5_smtj_smtj_stage_check
+Note    : raw/ and raw_c<k>/ are copies of the run directories without the .mat files
+          (they repeat the CSV and JSON contents); the master copies stay unchanged in data/raw.

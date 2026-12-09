@@ -1,0 +1,39 @@
+RUN SUMMARY
+===========
+
+test_name      : smtj_opencheck
+run_id         : 2026-12-06_211530_device_018S_R4C4_smtj_smtj_opencheck
+device_id      : 018S_R4C4_smtj
+started        : 2026-12-06T21:15:30
+finished       : 2026-12-06T21:16:00
+elapsed_s      : 28.55
+status         : completed
+rows_written   : 92
+
+INSTRUMENT
+identity       : KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+resource       : 169.254.66.232:5230
+simulated      : 0
+dry_run        : 0
+channel        : SMU1
+commands sent  : 126
+pulses applied : 0
+compliance hits: 0
+aborted        : 0
+
+KEY PARAMETERS
+read_voltage_V    : -0.0100
+read_averages     : 3
+verify_delay_s    : 0.1
+dc_compliance_A   : 0.001
+pulse_compliance_A: 0.001
+max_abs_voltage_V : 1.05
+max_abs_current_A : 0.135
+
+RESULTS
+n_readings            : 92
+n_steps               : 12
+stop_reason           : 
+zero_med_A            : -2.12895e-08
+final_I_A             : -5.29686e-08
+final_R_ohm           : 188791

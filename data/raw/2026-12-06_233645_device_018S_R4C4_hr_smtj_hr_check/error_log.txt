@@ -1,0 +1,1 @@
+[2026-12-06 23:36:48.181] SAFETY smtj stop (safety) in segment 1 check_full: contact check open at -0.050 V: I = -2.62e-09 A, R = 1.91e+07 Ohm. OPEN CIRCUIT: |I| = 2.62e-09 A at -0.050 V is below 1e-08 A. Check the probe landing, the cabling and the device. DO NOT apply a high voltage.

@@ -1,0 +1,8 @@
+phase_index,phase_type,round_index,hold_index,bias_V,duration_s,n_points,R_low_Ohm,R_high_Ohm,levels_source,p_hiR,n_up,n_down,n_gradual,t_low_s,t_high_s,rate_LH_raw_hz,rate_HL_raw_hz,rate_LH_hz,rate_HL_hz,dwell_low_mean_s,dwell_high_mean_s,n_dwell_low,n_dwell_high,frac_out,frac_between,n_stepwise,n_modes,switching,read_R_Ohm,outcome
+2,hold,0,1,-1.3,2.0722092000000005,22,,,none,,0,0,0,0,0,,,,,,,0,0,,,0,1,0,,done
+4,hold,0,2,-1.3,2.0657056000000003,20,,,none,,0,0,0,0,0,,,,,,,0,0,,,0,1,0,,done
+6,hold,0,3,-1.3,2.0425904999999993,22,,,none,,0,0,0,0,0,,,,,,,0,0,,,0,1,0,,done
+8,hold,0,4,-0.01,10.065648999999999,129,,,none,,0,0,0,0,0,,,,,,,0,0,,,0,1,0,,done
+10,hold,0,5,0.90000000000000002,2.0671325999999972,20,,,none,,0,0,0,0,0,,,,,,,0,0,,,0,1,0,,done
+12,hold,0,6,-0.01,30.056356300000001,404,,,none,,0,0,0,0,0,,,,,,,0,0,,,0,1,0,,done
+14,hold,0,7,-0.01,60.020929899999992,810,,,none,,0,0,0,0,0,,,,,,,0,0,,,0,1,0,,done

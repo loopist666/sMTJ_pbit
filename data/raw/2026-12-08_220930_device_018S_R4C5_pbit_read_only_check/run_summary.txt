@@ -1,0 +1,38 @@
+RUN SUMMARY
+===========
+
+test_name      : read_only_check
+run_id         : 2026-12-08_220930_device_018S_R4C5_pbit_read_only_check
+device_id      : 018S_R4C5_pbit
+started        : 2026-12-08T22:09:30
+finished       : 2026-12-08T22:09:40
+elapsed_s      : 8.29
+status         : completed
+rows_written   : 10
+
+INSTRUMENT
+identity       : KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+resource       : 169.254.66.232:5230
+simulated      : 0
+dry_run        : 0
+channel        : SMU1
+commands sent  : 62
+pulses applied : 0
+compliance hits: 0
+aborted        : 0
+
+KEY PARAMETERS
+read_voltage_V    : -0.0100
+read_averages     : 3
+verify_delay_s    : 0.1
+dc_compliance_A   : 0.105
+pulse_compliance_A: 0.105
+max_abs_voltage_V : 0.3
+max_abs_current_A : 0.135
+
+RESULTS
+contact_verdict       : ok
+n_reads               : 10
+mean_G_S              : 0.035264
+std_G_S               : 9.10244e-06
+cv                    : 0.000258123

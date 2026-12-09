@@ -1,0 +1,10 @@
+timestamp_s,phase_index,phase_type,round_index,hold_index,bias_V,window_start_s,window_end_s,n_points,K,R_low_Ohm,R_high_Ohm,sep_sigma,n_trans,n_gradual,n_stepwise,n_modes,p_hiR,levels_source,switching,V50_V,w_V,action,note
+3.3055639999999999,2,hold,0,1,-1.3,0.50247339999999996,2.0594678000000002,22,1,,,,0,0,0,1,,none,0,,,window,one level
+6.5017502999999994,4,hold,0,2,-1.3,0.5120673,2.0236220000000005,21,1,,,,0,0,0,1,,none,0,,,window,one level
+9.681285299999999,6,hold,0,3,-1.3,0.51960080000000008,2.0182287000000008,21,1,,,,0,0,0,1,,none,0,,,window,one level
+20.8701905,8,hold,0,4,-0.01,0.56272399999999934,10.027866299999999,129,1,,,,0,0,0,1,,none,0,,,window,one level
+24.780505900000001,10,prepare,0,5,1.3,0.5,2.0639444000000005,23,1,,,,0,0,0,1,,none,0,,,next,"median R at bias 24.28 Ohm, read R 43.87 Ohm, early end 0"
+27.433131500000002,10,prepare,0,6,1.3500000000000001,0.5,2.0466728999999972,22,1,,,,0,0,0,1,,none,0,,,next,"median R at bias 23.67 Ohm, read R 44.92 Ohm, early end 0"
+30.093510000000002,10,prepare,0,7,1.3999999999999999,0.5,2.0293260000000011,22,1,,,,0,0,0,1,,none,0,,,next,"median R at bias 23.16 Ohm, read R 45.14 Ohm, early end 0"
+32.734694499999996,10,prepare,0,8,1.45,0.5,2.0372439000000035,21,1,,,,0,0,0,1,,none,0,,,next,"median R at bias 22.38 Ohm, read R 42.87 Ohm, early end 0"
+35.394399199999995,10,prepare,0,9,1.5,0.5,2.0644999000000013,23,1,,,,0,0,0,1,,none,0,,,next,"median R at bias 20.58 Ohm, read R 36.2 Ohm, early end 0"

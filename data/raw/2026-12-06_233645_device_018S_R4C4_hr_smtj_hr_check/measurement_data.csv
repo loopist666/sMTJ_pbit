@@ -1,0 +1,2 @@
+sample_index,t_s,seg_index,seg_label,seg_kind,seg_role,phase,t_seg_s,V_set_V,I_A,R_ohm,compliance_A,compliance_hit,status,delta_mV,block
+1,1.0027552,1,check_full,check,check,contact,0.9890814,-0.050000000000000003,-2.6230435000000004e-09,19061826.462275594,1.0000000000000001e-05,0,open,0,

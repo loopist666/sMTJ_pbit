@@ -1,0 +1,1 @@
+[2026-12-08 17:07:23.153] SAFETY smtj stop (safety) in segment 1 check_full: contact check: SAFETY: resistance 5000 Ohm is below cfg.safety.min_resistance = 1e+04 Ohm (suspected permanent short / probe contact fault).

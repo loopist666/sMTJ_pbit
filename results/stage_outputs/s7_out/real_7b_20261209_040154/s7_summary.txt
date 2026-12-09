@@ -1,0 +1,16 @@
+GEN 7b (duration): 53 holds (24 hold phases, 29 prepare steps), 55 reads, 0 samples not ok, 0 compliance hits, max |I| 50.8 mA, last sample at 317 s
+GEN reads: first 38.00 Ohm, last 51.75 Ohm, range 37.63..78.29 Ohm
+PREP rec: 1 in plan, 0 acted (0 steps), read after the last step <= 46.4 Ohm: 0 of 0, median NaN Ohm; last-step bias none
+PREP set: 24 in plan, 23 acted (29 steps), read after the last step <= 41.2 Ohm: 23 of 23, median 40.12 Ohm; last-step bias +1.15 V x17, +1.20 V x6
+PREP fix: 24 in plan, 0 acted (0 steps), read after the last step >= 35 Ohm: 0 of 0, median NaN Ohm; last-step bias none
+PREP set2: 24 in plan, 0 acted (0 steps), read after the last step <= 41.2 Ohm: 0 of 0, median NaN Ohm; last-step bias none
+DUR |V| 1.02, 2 s: n 3, ratios [1.234 1.197 1.193], mean ratio 1.2078 (log SD 0.0184), start 40.56 Ohm, R at bias end / start 1.0598
+DUR |V| 1.02, 4 s: n 3, ratios [1.197 1.244 1.251], mean ratio 1.2301 (log SD 0.0241), start 40.68 Ohm, R at bias end / start 1.0704
+DUR |V| 1.02, 8 s: n 3, ratios [1.272 1.261 1.251], mean ratio 1.2614 (log SD 0.0083), start 40.65 Ohm, R at bias end / start 1.0829
+DUR |V| 1.02, 16 s: n 3, ratios [1.472 1.355 1.282], mean ratio 1.3673 (log SD 0.0695), start 39.06 Ohm, R at bias end / start 1.1287
+DUR |V| 1.18, 2 s: n 3, ratios [1.56 1.523 1.499], mean ratio 1.5270 (log SD 0.0199), start 40.28 Ohm, R at bias end / start 1.0504
+DUR |V| 1.18, 4 s: n 3, ratios [1.653 1.619 1.572], mean ratio 1.6141 (log SD 0.0252), start 39.84 Ohm, R at bias end / start 1.0677
+DUR |V| 1.18, 8 s: n 3, ratios [2.06 1.675 1.65], mean ratio 1.7859 (log SD 0.1240), start 39.36 Ohm, R at bias end / start 1.1431
+DUR |V| 1.18, 16 s: n 3, ratios [1.841 1.816 1.748], mean ratio 1.8013 (log SD 0.0267), start 39.66 Ohm, R at bias end / start 1.1132
+DUR |V| 1.02: d [2 4 8 16] s -> mean ratio [1.2078 1.2301 1.2614 1.3673]; log ratio per doubling of d +0.0397 +- 0.0100 (p 0.0026); 2 s gives 60 % of the 16 s log change -> partly time-dependent
+DUR |V| 1.18: d [2 4 8 16] s -> mean ratio [1.527 1.6141 1.7859 1.8013]; log ratio per doubling of d +0.0597 +- 0.0161 (p 0.004); 2 s gives 72 % of the 16 s log change -> partly time-dependent

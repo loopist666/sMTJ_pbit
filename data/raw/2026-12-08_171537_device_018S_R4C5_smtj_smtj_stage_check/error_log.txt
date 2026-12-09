@@ -1,0 +1,1 @@
+[2026-12-08 17:15:59.091] SAFETY smtj stop (safety) in segment 1 check_full: 3 compliance hits in a row at +1.000 V (|I| = 0.01592 A, compliance 0.01592 A)

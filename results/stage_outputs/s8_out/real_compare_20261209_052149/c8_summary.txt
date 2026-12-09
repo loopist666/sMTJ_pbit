@@ -1,0 +1,7 @@
+C8 RUN 8a: 18 cycles, 18 switched (read), median +1.16 V, V50 1.1472 +- 0.0100 V, w 0.0254 +- 0.0079 V (w_iqr 0.0182 V), label ok; abrupt drop at bias in 0 of 18 cycles; R0 median 107.8 Ohm
+C8 RUN 8a2: 18 cycles, 18 switched (read), median +1.20 V, V50 1.1757 +- 0.0206 V, w 0.0516 +- 0.0227 V (w_iqr 0.0319 V), label ok; abrupt drop at bias in 2 of 18 cycles; R0 median 120.8 Ohm
+C8 PAIR 8a vs 8a2: dV50 +28.5 mV (95 % -31.5..+64.2), d median +40 mV, d mean step index +0.56 (permutation p 0.74), largest ECDF difference 0.50 -> shifted
+C8 POOL read: 36 of 36 cycles switched, 0 censored, 2 at the first step; median +1.18 V [q25 +1.14 V, q75 +1.20 V]; V50 1.1606 +- 0.0109 V (95 % 1.130..1.174), w 0.0398 +- 0.0112 V (0.023..0.069), label ok
+C8 POOL abrupt: 2 of 34 cycles switched, 32 censored, 0 at the first step; median none [q25 none, q75 none]; V50 NaN +- NaN V (95 % NaN..NaN), w NaN +- NaN V (NaN..NaN), label mostly_gradual
+C8 TREND over the global cycle index (36 cycles): V_rd +0.48 mV per cycle (p 0.73), R0 +0.84 % per cycle (p 5.5e-09)
+C8 VERDICT (loose): shifted in 1 of 1 pairs

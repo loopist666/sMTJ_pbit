@@ -1,0 +1,26 @@
+2026-12-08_233915_device_018S_R4C5_pbit_pbit_test: 2536 samples (2493 at bias, 22 reads), 20 holds, 228 s
+phases: 1 check, 2 hold, 3 check, 4 hold, 5 check, 6 hold, 7 check, 8 hold, 9 check, 10 hold, 11 check, 12 hold, 13 check, 14 hold, 15 check, 16 hold, 17 check, 18 hold, 19 check, 20 hold, 21 check, 22 hold, 23 check, 24 hold, 25 check, 26 hold, 27 check, 28 hold, 29 check, 30 hold, 31 check, 32 hold, 33 check, 34 hold, 35 check, 36 hold, 37 check, 38 hold, 39 check, 40 hold, 41 check
+reads at -0.01 V: first 28.47 Ohm, last 41.54 Ohm, range 28.47 to 437.3 Ohm (22 reads)
+levels: no switching hold with its own levels
+switching holds: 0 of 20
+HMM check (analyze_it_levels) on hold #20: K = 1, P_high(|I|) = NaN (1 - P_hiR = NaN), rate 0 /s, mean dwells [NaN] s BIC preferred 4 levels, reduced to 1 (separation < 4 sigma or weight < 0.01)
+hold #1 -1.2000 V, 10 s: P_hiR 0.164, 1 transitions, rates 0.157 / 0 Hz
+hold #2 +1.0000 V, 10 s: P_hiR 0.057, 1 transitions, rates 0 / 1.97 Hz
+hold #3 -1.2000 V, 10 s: P_hiR 0.136, 1 transitions, rates 0 / 0.828 Hz
+hold #4 +1.0000 V, 10 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #5 -1.2000 V, 10 s: P_hiR 0.158, 2 transitions, rates 0.163 / 0.89 Hz
+hold #6 +1.0000 V, 10 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #7 -1.2000 V, 10 s: P_hiR 0.535, 1 transitions, rates 0.253 / 0 Hz
+hold #8 +1.0000 V, 10 s: P_hiR 0.298, 1 transitions, rates 0 / 0.371 Hz
+hold #9 -1.2000 V, 10 s: P_hiR 0.574, 1 transitions, rates 0.294 / 0 Hz
+hold #10 +1.0000 V, 10 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #11 -1.2000 V, 10 s: P_hiR 0.689, 2 transitions, rates 0.372 / 0.161 Hz
+hold #12 +1.0000 V, 10 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #13 -1.2000 V, 10 s: P_hiR 0.802, 1 transitions, rates 0.622 / 0 Hz
+hold #14 +1.0000 V, 10 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #15 -1.2000 V, 10 s: P_hiR 0.466, 3 transitions, rates 0.416 / 0.243 Hz
+hold #16 +1.0000 V, 10 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #17 -1.2000 V, 10 s: P_hiR 0.863, 1 transitions, rates 0.822 / 0 Hz
+hold #18 +1.0000 V, 10 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #19 -1.2000 V, 10 s: P_hiR 0.623, 1 transitions, rates 0.287 / 0 Hz
+hold #20 +1.0000 V, 10 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz

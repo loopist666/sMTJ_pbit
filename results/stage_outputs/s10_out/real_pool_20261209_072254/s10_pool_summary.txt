@@ -1,0 +1,8 @@
+POOL RUN 10a: R_cal 76.19 Ohm, sequence PPDPPPUPPPDPPPUPPP, 14 probes with data, writes D none, U none, D down, U none; medians over the probes: R0 119.0 Ohm, V_rdc +1.27 V, final read 77.8 Ohm
+POOL RUN 10a2: R_cal 36.28 Ohm, sequence PPUPPPDPPPUPPPDPPP, 14 probes with data, writes U none, D none, U down, D none; medians over the probes: R0 72.3 Ohm, V_rdc +0.92 V, final read 35.5 Ohm
+POOL WRITE D: 4 writes, labels down 1 / none 3 / up 0 / mixed 0 / n/a 0; median dV1 -0.02 V, dV3 +0.04 V, dR1 -0.9 %, dR3 -0.3 %
+POOL WRITE U: 4 writes, labels down 1 / none 3 / up 0 / mixed 0 / n/a 0; median dV1 -0.04 V, dV3 +0.03 V, dR1 +1.8 %, dR3 +2.1 %
+POOL SEP post1 V_rdc after D [1.30 0.98 0.88 1.06], after U [1.25 0.80 0.88 0.92] V: medians 1.02 / 0.90, separation (median U - median D) -0.12, gap (min U - max D) -0.50 V, exact Mann-Whitney p 0.400
+POOL SEP post1 final read after D [77.3 34.6 34.8 35.8], after U [81.1 33.9 38.7 34.8] Ohm: medians 35.3 / 36.7, separation (median U - median D) +1.4, gap (min U - max D) -43.4 Ohm, exact Mann-Whitney p 1.000
+POOL REPRO post1 V_rdc [V] after D: SD 0.179, range 0.88..1.30 (4); after U: SD 0.198, range 0.80..1.25 (4); post1 final read [Ohm] after D: SD 21.14, range 34.6..77.3 (4); after U: SD 22.77, range 33.9..81.1 (4)
+POOL RELAX V_rdc slope over the probes after a write: after D median +0.020 V/probe (4), after U median +0.032 V/probe (4)

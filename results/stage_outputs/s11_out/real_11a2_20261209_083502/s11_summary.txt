@@ -1,0 +1,65 @@
+RUN 11a2: R_cal 73.30 Ohm, 50 cycles (50 with a test read), 50 in the high branch (R_std > 60 Ohm); medians R_std 79.2, R_rstN 88.4, R0 91.2 Ohm (drift of the R0 hold 2.1 %)
+CYC 1 blk 1 V +0.95: R_std 69.6, R_rstN 81.4, R0 84.0 (d0 2.0 %); r1 83.9, q 0.999, sw 0; Rt0 41.4, Rt1 40.7, kr 2.06; abrupt 0 (t NaN s, xNaN); R_fin 84.7, qf 1.008 (d1 0.2 %); Imax 23.3 mA, hits 0
+CYC 2 blk 1 V +1.05: R_std 69.9, R_rstN 81.3, R0 84.0 (d0 2.0 %); r1 82.6, q 0.983, sw 0; Rt0 38.1, Rt1 37.2, kr 2.22; abrupt 0 (t NaN s, xNaN); R_fin 83.5, qf 0.994 (d1 0.3 %); Imax 28.2 mA, hits 0
+CYC 3 blk 1 V +0.90: R_std 70.1, R_rstN 81.7, R0 84.4 (d0 2.4 %); r1 85.3, q 1.011, sw 0; Rt0 43.5, Rt1 42.9, kr 1.99; abrupt 0 (t NaN s, xNaN); R_fin 85.9, qf 1.018 (d1 0.4 %); Imax 21.0 mA, hits 0
+CYC 4 blk 1 V +0.70: R_std 71.5, R_rstN 82.4, R0 85.3 (d0 2.3 %); r1 86.2, q 1.012, sw 0; Rt0 51.9, Rt1 51.8, kr 1.66; abrupt 0 (t NaN s, xNaN); R_fin 86.3, qf 1.013 (d1 0.2 %); Imax 13.5 mA, hits 0
+CYC 5 blk 1 V +1.20: R_std 72.2, R_rstN 82.9, R0 85.5 (d0 2.2 %); r1 77.7, q 0.908, sw 0; Rt0 33.9, Rt1 32.7, kr 2.37; abrupt 0 (t NaN s, xNaN); R_fin 78.9, qf 0.923 (d1 0.9 %); Imax 36.7 mA, hits 0
+CYC 6 blk 1 V +1.30: R_std 73.3, R_rstN 83.1, R0 86.0 (d0 2.1 %); r1 73.9, q 0.859, sw 0; Rt0 31.2, Rt1 29.9, kr 2.47; abrupt 0 (t NaN s, xNaN); R_fin 75.2, qf 0.875 (d1 0.9 %); Imax 43.5 mA, hits 0
+CYC 7 blk 1 V +1.15: R_std 72.1, R_rstN 83.0, R0 86.0 (d0 2.3 %); r1 82.3, q 0.957, sw 0; Rt0 35.6, Rt1 34.6, kr 2.38; abrupt 0 (t NaN s, xNaN); R_fin 83.5, qf 0.971 (d1 0.7 %); Imax 33.2 mA, hits 0
+CYC 8 blk 1 V +1.10: R_std 74.3, R_rstN 83.9, R0 86.8 (d0 2.2 %); r1 85.7, q 0.987, sw 0; Rt0 37.4, Rt1 36.6, kr 2.34; abrupt 0 (t NaN s, xNaN); R_fin 86.9, qf 1.001 (d1 0.7 %); Imax 30.0 mA, hits 0
+CYC 9 blk 1 V +0.80: R_std 75.3, R_rstN 84.7, R0 87.5 (d0 1.9 %); r1 88.6, q 1.013, sw 0; Rt0 48.9, Rt1 48.6, kr 1.82; abrupt 0 (t NaN s, xNaN); R_fin 89.1, qf 1.019 (d1 0.3 %); Imax 16.4 mA, hits 0
+CYC 10 blk 1 V +1.00: R_std 75.4, R_rstN 84.7, R0 87.9 (d0 1.9 %); r1 88.2, q 1.004, sw 0; Rt0 41.2, Rt1 40.5, kr 2.18; abrupt 0 (t NaN s, xNaN); R_fin 89.1, qf 1.014 (d1 0.5 %); Imax 24.7 mA, hits 0
+CYC 11 blk 2 V +0.90: R_std 76.1, R_rstN 85.5, R0 88.3 (d0 2.1 %); r1 89.3, q 1.011, sw 0; Rt0 45.2, Rt1 44.7, kr 2.00; abrupt 0 (t NaN s, xNaN); R_fin 89.9, qf 1.018 (d1 0.4 %); Imax 20.2 mA, hits 0
+CYC 12 blk 2 V +1.30: R_std 76.3, R_rstN 85.4, R0 88.6 (d0 2.3 %); r1 77.2, q 0.870, sw 0; Rt0 31.9, Rt1 30.4, kr 2.54; abrupt 0 (t NaN s, xNaN); R_fin 78.4, qf 0.885 (d1 0.9 %); Imax 42.8 mA, hits 0
+CYC 13 blk 2 V +1.05: R_std 74.9, R_rstN 85.4, R0 88.0 (d0 2.4 %); r1 88.4, q 1.005, sw 0; Rt0 39.7, Rt1 39.0, kr 2.27; abrupt 0 (t NaN s, xNaN); R_fin 89.5, qf 1.017 (d1 0.6 %); Imax 26.9 mA, hits 0
+CYC 14 blk 2 V +1.00: R_std 76.4, R_rstN 85.3, R0 87.9 (d0 2.0 %); r1 88.8, q 1.010, sw 0; Rt0 41.6, Rt1 41.0, kr 2.17; abrupt 0 (t NaN s, xNaN); R_fin 89.6, qf 1.019 (d1 0.4 %); Imax 24.4 mA, hits 0
+CYC 15 blk 2 V +0.80: R_std 77.5, R_rstN 86.2, R0 89.0 (d0 1.9 %); r1 90.0, q 1.011, sw 0; Rt0 49.9, Rt1 49.6, kr 1.81; abrupt 0 (t NaN s, xNaN); R_fin 90.5, qf 1.017 (d1 0.3 %); Imax 16.1 mA, hits 0
+CYC 16 blk 2 V +1.10: R_std 77.8, R_rstN 86.6, R0 89.3 (d0 1.9 %); r1 89.0, q 0.997, sw 0; Rt0 38.4, Rt1 37.6, kr 2.37; abrupt 0 (t NaN s, xNaN); R_fin 90.2, qf 1.010 (d1 0.6 %); Imax 29.3 mA, hits 0
+CYC 17 blk 2 V +0.70: R_std 77.6, R_rstN 86.6, R0 89.3 (d0 1.9 %); r1 90.6, q 1.014, sw 0; Rt0 54.8, Rt1 54.7, kr 1.66; abrupt 0 (t NaN s, xNaN); R_fin 90.9, qf 1.018 (d1 0.5 %); Imax 12.8 mA, hits 0
+CYC 18 blk 2 V +0.95: R_std 78.2, R_rstN 86.4, R0 89.5 (d0 2.4 %); r1 90.7, q 1.013, sw 0; Rt0 44.0, Rt1 43.5, kr 2.09; abrupt 0 (t NaN s, xNaN); R_fin 91.3, qf 1.020 (d1 0.6 %); Imax 21.9 mA, hits 0
+CYC 19 blk 2 V +1.15: R_std 78.0, R_rstN 86.7, R0 89.7 (d0 2.2 %); r1 89.3, q 0.995, sw 0; Rt0 37.0, Rt1 36.1, kr 2.47; abrupt 0 (t NaN s, xNaN); R_fin 90.3, qf 1.006 (d1 0.5 %); Imax 31.8 mA, hits 0
+CYC 20 blk 2 V +1.20: R_std 78.3, R_rstN 87.3, R0 90.2 (d0 2.1 %); r1 87.8, q 0.974, sw 0; Rt0 35.5, Rt1 34.5, kr 2.55; abrupt 0 (t NaN s, xNaN); R_fin 89.1, qf 0.988 (d1 0.6 %); Imax 34.8 mA, hits 0
+CYC 21 blk 3 V +0.70: R_std 78.8, R_rstN 87.7, R0 90.7 (d0 2.1 %); r1 91.8, q 1.012, sw 0; Rt0 55.4, Rt1 55.4, kr 1.66; abrupt 0 (t NaN s, xNaN); R_fin 92.2, qf 1.016 (d1 0.1 %); Imax 12.6 mA, hits 0
+CYC 22 blk 3 V +1.05: R_std 79.1, R_rstN 87.8, R0 90.6 (d0 2.1 %); r1 91.4, q 1.009, sw 0; Rt0 40.6, Rt1 39.9, kr 2.29; abrupt 0 (t NaN s, xNaN); R_fin 92.3, qf 1.019 (d1 0.6 %); Imax 26.3 mA, hits 0
+CYC 23 blk 3 V +1.10: R_std 79.1, R_rstN 88.1, R0 90.9 (d0 2.1 %); r1 91.4, q 1.005, sw 0; Rt0 39.0, Rt1 38.1, kr 2.40; abrupt 0 (t NaN s, xNaN); R_fin 92.6, qf 1.018 (d1 0.8 %); Imax 28.9 mA, hits 0
+CYC 24 blk 3 V +0.90: R_std 79.3, R_rstN 88.3, R0 91.3 (d0 2.1 %); r1 92.6, q 1.014, sw 0; Rt0 46.7, Rt1 46.3, kr 2.00; abrupt 0 (t NaN s, xNaN); R_fin 93.2, qf 1.021 (d1 0.4 %); Imax 19.5 mA, hits 0
+CYC 25 blk 3 V +0.95: R_std 79.7, R_rstN 88.7, R0 91.4 (d0 2.0 %); r1 92.5, q 1.012, sw 0; Rt0 44.8, Rt1 44.2, kr 2.10; abrupt 0 (t NaN s, xNaN); R_fin 93.3, qf 1.020 (d1 0.3 %); Imax 21.5 mA, hits 0
+CYC 26 blk 3 V +1.00: R_std 79.9, R_rstN 88.6, R0 91.4 (d0 2.0 %); r1 91.9, q 1.005, sw 0; Rt0 42.8, Rt1 42.2, kr 2.18; abrupt 0 (t NaN s, xNaN); R_fin 93.2, qf 1.019 (d1 0.5 %); Imax 23.7 mA, hits 0
+CYC 27 blk 3 V +1.20: R_std 79.5, R_rstN 89.2, R0 91.9 (d0 2.1 %); r1 89.9, q 0.978, sw 0; Rt0 35.9, Rt1 34.9, kr 2.58; abrupt 0 (t NaN s, xNaN); R_fin 91.4, qf 0.995 (d1 1.1 %); Imax 34.4 mA, hits 0
+CYC 28 blk 3 V +1.30: R_std 80.2, R_rstN 88.9, R0 91.9 (d0 2.3 %); r1 80.1, q 0.872, sw 0; Rt0 33.0, Rt1 31.1, kr 2.58; abrupt 0 (t NaN s, xNaN); R_fin 81.6, qf 0.888 (d1 0.5 %); Imax 41.9 mA, hits 0
+CYC 29 blk 3 V +0.80: R_std 76.9, R_rstN 88.3, R0 91.1 (d0 2.1 %); r1 92.0, q 1.011, sw 0; Rt0 51.4, Rt1 51.1, kr 1.80; abrupt 0 (t NaN s, xNaN); R_fin 92.8, qf 1.019 (d1 0.9 %); Imax 15.7 mA, hits 0
+CYC 30 blk 3 V +1.15: R_std 79.5, R_rstN 88.7, R0 91.3 (d0 2.1 %); r1 91.8, q 1.006, sw 0; Rt0 37.6, Rt1 36.8, kr 2.50; abrupt 0 (t NaN s, xNaN); R_fin 93.1, qf 1.020 (d1 0.7 %); Imax 31.3 mA, hits 0
+CYC 31 blk 4 V +1.20: R_std 79.8, R_rstN 88.6, R0 91.0 (d0 2.6 %); r1 90.4, q 0.994, sw 0; Rt0 36.0, Rt1 35.1, kr 2.58; abrupt 0 (t NaN s, xNaN); R_fin 91.9, qf 1.010 (d1 0.7 %); Imax 34.2 mA, hits 0
+CYC 32 blk 4 V +0.80: R_std 80.3, R_rstN 89.8, R0 92.7 (d0 2.1 %); r1 94.2, q 1.017, sw 0; Rt0 51.9, Rt1 51.7, kr 1.82; abrupt 0 (t NaN s, xNaN); R_fin 94.7, qf 1.022 (d1 0.2 %); Imax 15.5 mA, hits 0
+CYC 33 blk 4 V +1.00: R_std 80.4, R_rstN 90.3, R0 92.4 (d0 1.9 %); r1 93.9, q 1.016, sw 0; Rt0 43.4, Rt1 42.8, kr 2.20; abrupt 0 (t NaN s, xNaN); R_fin 95.3, qf 1.031 (d1 0.9 %); Imax 23.4 mA, hits 0
+CYC 34 blk 4 V +1.15: R_std 80.7, R_rstN 90.6, R0 93.4 (d0 1.3 %); r1 93.3, q 1.000, sw 0; Rt0 37.9, Rt1 37.1, kr 2.51; abrupt 0 (t NaN s, xNaN); R_fin 94.7, qf 1.014 (d1 0.2 %); Imax 31.0 mA, hits 0
+CYC 35 blk 4 V +0.70: R_std 81.0, R_rstN 90.1, R0 93.1 (d0 1.9 %); r1 94.2, q 1.012, sw 0; Rt0 57.0, Rt1 57.0, kr 1.65; abrupt 0 (t NaN s, xNaN); R_fin 94.4, qf 1.014 (d1 0.1 %); Imax 12.3 mA, hits 0
+CYC 36 blk 4 V +1.05: R_std 80.8, R_rstN 91.0, R0 93.4 (d0 1.9 %); r1 94.2, q 1.009, sw 0; Rt0 41.8, Rt1 41.0, kr 2.30; abrupt 0 (t NaN s, xNaN); R_fin 96.0, qf 1.027 (d1 0.5 %); Imax 25.6 mA, hits 0
+CYC 37 blk 4 V +0.90: R_std 82.4, R_rstN 91.2, R0 94.4 (d0 2.3 %); r1 95.7, q 1.014, sw 0; Rt0 47.9, Rt1 47.5, kr 2.02; abrupt 0 (t NaN s, xNaN); R_fin 96.0, qf 1.017 (d1 0.4 %); Imax 19.0 mA, hits 0
+CYC 38 blk 4 V +0.95: R_std 81.9, R_rstN 91.2, R0 94.3 (d0 2.3 %); r1 96.0, q 1.018, sw 0; Rt0 45.9, Rt1 45.3, kr 2.12; abrupt 0 (t NaN s, xNaN); R_fin 96.5, qf 1.024 (d1 0.3 %); Imax 21.0 mA, hits 0
+CYC 39 blk 4 V +1.30: R_std 82.2, R_rstN 91.1, R0 94.4 (d0 2.1 %); r1 82.3, q 0.872, sw 0; Rt0 33.5, Rt1 31.5, kr 2.62; abrupt 0 (t NaN s, xNaN); R_fin 83.6, qf 0.886 (d1 1.1 %); Imax 41.4 mA, hits 0
+CYC 40 blk 4 V +1.10: R_std 78.8, R_rstN 89.9, R0 92.9 (d0 2.1 %); r1 94.0, q 1.011, sw 0; Rt0 39.8, Rt1 39.0, kr 2.41; abrupt 0 (t NaN s, xNaN); R_fin 95.1, qf 1.024 (d1 0.7 %); Imax 28.2 mA, hits 0
+CYC 41 blk 5 V +1.10: R_std 81.6, R_rstN 91.3, R0 94.3 (d0 1.9 %); r1 94.6, q 1.003, sw 0; Rt0 40.0, Rt1 39.2, kr 2.41; abrupt 0 (t NaN s, xNaN); R_fin 95.7, qf 1.015 (d1 0.7 %); Imax 28.1 mA, hits 0
+CYC 42 blk 5 V +0.70: R_std 82.1, R_rstN 91.6, R0 94.3 (d0 1.8 %); r1 95.5, q 1.013, sw 0; Rt0 57.8, Rt1 57.7, kr 1.65; abrupt 0 (t NaN s, xNaN); R_fin 95.8, qf 1.016 (d1 0.3 %); Imax 12.1 mA, hits 0
+CYC 43 blk 5 V +0.90: R_std 82.7, R_rstN 91.9, R0 95.0 (d0 2.2 %); r1 96.4, q 1.015, sw 0; Rt0 48.3, Rt1 47.8, kr 2.02; abrupt 0 (t NaN s, xNaN); R_fin 96.9, qf 1.020 (d1 0.2 %); Imax 18.8 mA, hits 0
+CYC 44 blk 5 V +1.30: R_std 82.7, R_rstN 92.2, R0 95.3 (d0 2.0 %); r1 83.3, q 0.875, sw 0; Rt0 33.2, Rt1 31.6, kr 2.64; abrupt 0 (t NaN s, xNaN); R_fin 84.8, qf 0.890 (d1 0.8 %); Imax 41.2 mA, hits 0
+CYC 45 blk 5 V +1.05: R_std 80.0, R_rstN 92.2, R0 94.9 (d0 2.0 %); r1 95.4, q 1.006, sw 0; Rt0 42.1, Rt1 41.3, kr 2.31; abrupt 0 (t NaN s, xNaN); R_fin 96.8, qf 1.020 (d1 0.6 %); Imax 25.4 mA, hits 0
+CYC 46 blk 5 V +1.15: R_std 83.3, R_rstN 92.5, R0 94.7 (d0 2.0 %); r1 95.4, q 1.007, sw 0; Rt0 38.5, Rt1 37.6, kr 2.54; abrupt 0 (t NaN s, xNaN); R_fin 96.7, qf 1.021 (d1 0.5 %); Imax 30.6 mA, hits 0
+CYC 47 blk 5 V +1.20: R_std 82.9, R_rstN 92.7, R0 95.1 (d0 2.0 %); r1 94.2, q 0.991, sw 0; Rt0 36.9, Rt1 35.8, kr 2.63; abrupt 0 (t NaN s, xNaN); R_fin 95.3, qf 1.002 (d1 0.8 %); Imax 33.5 mA, hits 0
+CYC 48 blk 5 V +1.00: R_std 83.2, R_rstN 92.5, R0 95.8 (d0 2.1 %); r1 96.7, q 1.009, sw 0; Rt0 44.3, Rt1 43.6, kr 2.22; abrupt 0 (t NaN s, xNaN); R_fin 97.8, qf 1.021 (d1 0.5 %); Imax 22.9 mA, hits 0
+CYC 49 blk 5 V +0.95: R_std 83.7, R_rstN 93.0, R0 96.1 (d0 2.2 %); r1 97.4, q 1.014, sw 0; Rt0 46.5, Rt1 45.9, kr 2.12; abrupt 0 (t NaN s, xNaN); R_fin 98.3, qf 1.023 (d1 0.5 %); Imax 20.7 mA, hits 0
+CYC 50 blk 5 V +0.80: R_std 83.8, R_rstN 93.2, R0 96.6 (d0 1.8 %); r1 98.0, q 1.014, sw 0; Rt0 53.5, Rt1 53.3, kr 1.84; abrupt 0 (t NaN s, xNaN); R_fin 98.3, qf 1.017 (d1 0.1 %); Imax 15.0 mA, hits 0
+PERV +0.70 V: n 5, switched 0 (P 0.00 [0.00 0.43]); q quartiles 1.012 / 1.012 / 1.013 (min 1.012, max 1.014); median qf 1.016, kr 1.66; abrupt 0
+PERV +0.80 V: n 5, switched 0 (P 0.00 [0.00 0.43]); q quartiles 1.011 / 1.013 / 1.014 (min 1.011, max 1.017); median qf 1.019, kr 1.82; abrupt 0
+PERV +0.90 V: n 5, switched 0 (P 0.00 [0.00 0.43]); q quartiles 1.011 / 1.014 / 1.014 (min 1.011, max 1.015); median qf 1.018, kr 2.00; abrupt 0
+PERV +0.95 V: n 5, switched 0 (P 0.00 [0.00 0.43]); q quartiles 1.012 / 1.013 / 1.014 (min 0.999, max 1.018); median qf 1.020, kr 2.10; abrupt 0
+PERV +1.00 V: n 5, switched 0 (P 0.00 [0.00 0.43]); q quartiles 1.005 / 1.009 / 1.010 (min 1.004, max 1.016); median qf 1.019, kr 2.18; abrupt 0
+PERV +1.05 V: n 5, switched 0 (P 0.00 [0.00 0.43]); q quartiles 1.005 / 1.006 / 1.009 (min 0.983, max 1.009); median qf 1.019, kr 2.29; abrupt 0
+PERV +1.10 V: n 5, switched 0 (P 0.00 [0.00 0.43]); q quartiles 0.997 / 1.003 / 1.005 (min 0.987, max 1.011); median qf 1.015, kr 2.40; abrupt 0
+PERV +1.15 V: n 5, switched 0 (P 0.00 [0.00 0.43]); q quartiles 0.995 / 1.000 / 1.006 (min 0.957, max 1.007); median qf 1.014, kr 2.50; abrupt 0
+PERV +1.20 V: n 5, switched 0 (P 0.00 [0.00 0.43]); q quartiles 0.974 / 0.978 / 0.991 (min 0.908, max 0.994); median qf 0.995, kr 2.58; abrupt 0
+PERV +1.30 V: n 5, switched 0 (P 0.00 [0.00 0.43]); q quartiles 0.870 / 0.872 / 0.872 (min 0.859, max 0.875); median qf 0.886, kr 2.58; abrupt 0
+FIT none: n 50, switched 0; V50 NaN V [NaN NaN], w NaN V [NaN NaN]; separated between NaN and NaN V; empirical P = 1/2 near NaN V
+GRADED eta2(log q | V) 0.921; two-group split of q at 0.933 (n 6 / 44, means 0.876 / 1.005), share of variance 0.914
+STATE V50 shift per +10 % R_std NaN V (b NaN V per e-fold, LR p NaN, 0 cycles)
+TREND per cycle: R0 0.26 % (p 0.000), R_std 0.31 % (p 0.000), q 0.0004 (p 0.320); retention: median qf / q NaN over the switched cycles, 1.011 over the others

@@ -1,0 +1,24 @@
+noise survey of C:\Agent_assist_project\4200_agent_assisted_testing\users\zhengliang_lin\data\raw\2026-12-08_190413_device_018S_R4C5_pbit_pbit_test
+14 holds, 16 reads at the read voltage
+hold  1 -0.050 V: n  737, R_med 63.469 Ohm, I -0.7878 mA, sigma_rel 3.51e-04, sigma_I 0.276 uA, drift +0.039 %/min, lag1 0.60, PSD slope -1.11, RTN 0 (0 trans, step NaN %), small RTN 0 (0 trans, step NaN %), hits 0, excess 1
+hold  2 +0.050 V: n  739, R_med 63.392 Ohm, I 0.7887 mA, sigma_rel 5.23e-04, sigma_I 0.413 uA, drift +0.090 %/min, lag1 0.61, PSD slope -0.83, RTN 0 (0 trans, step NaN %), small RTN 0 (0 trans, step NaN %), hits 0, excess 1
+hold  3 -0.100 V: n  738, R_med 63.256 Ohm, I -1.581 mA, sigma_rel 3.71e-04, sigma_I 0.586 uA, drift +0.066 %/min, lag1 0.72, PSD slope -1.01, RTN 0 (0 trans, step NaN %), small RTN 0 (0 trans, step NaN %), hits 0, excess 1
+hold  4 +0.100 V: n  737, R_med 63.289 Ohm, I 1.58 mA, sigma_rel 4.23e-04, sigma_I 0.669 uA, drift +0.091 %/min, lag1 0.71, PSD slope -0.85, RTN 0 (0 trans, step NaN %), small RTN 0 (0 trans, step NaN %), hits 0, excess 1
+hold  5 -0.150 V: n  739, R_med 62.874 Ohm, I -2.386 mA, sigma_rel 4.33e-04, sigma_I 1.03 uA, drift +0.311 %/min, lag1 0.80, PSD slope -1.29, RTN 0 (0 trans, step NaN %), small RTN 0 (0 trans, step NaN %), hits 0, excess 1
+hold  6 +0.150 V: n  741, R_med 62.997 Ohm, I 2.381 mA, sigma_rel 3.57e-04, sigma_I 0.85 uA, drift +0.033 %/min, lag1 0.62, PSD slope -1.05, RTN 0 (0 trans, step NaN %), small RTN 0 (0 trans, step NaN %), hits 0, excess 1
+hold  7 -0.200 V: n  737, R_med 62.4 Ohm, I -3.205 mA, sigma_rel 5.03e-04, sigma_I 1.61 uA, drift -0.002 %/min, lag1 0.82, PSD slope -1.44, RTN 0 (0 trans, step NaN %), small RTN 0 (0 trans, step NaN %), hits 0, excess 1
+hold  8 +0.200 V: n  736, R_med 62.523 Ohm, I 3.199 mA, sigma_rel 3.60e-04, sigma_I 1.15 uA, drift +0.090 %/min, lag1 0.63, PSD slope -1.00, RTN 0 (0 trans, step NaN %), small RTN 0 (0 trans, step NaN %), hits 0, excess 1
+hold  9 -0.250 V: n  735, R_med 61.563 Ohm, I -4.061 mA, sigma_rel 6.75e-04, sigma_I 2.74 uA, drift +0.146 %/min, lag1 0.88, PSD slope -1.10, RTN 0 (0 trans, step NaN %), small RTN 0 (0 trans, step NaN %), hits 0, excess 1
+hold 10 +0.250 V: n  737, R_med 62.23 Ohm, I 4.017 mA, sigma_rel 5.50e-04, sigma_I 2.21 uA, drift +0.258 %/min, lag1 0.84, PSD slope -1.34, RTN 0 (0 trans, step NaN %), small RTN 0 (0 trans, step NaN %), hits 0, excess 1
+hold 11 -0.300 V: n  735, R_med 61.248 Ohm, I -4.898 mA, sigma_rel 6.11e-04, sigma_I 2.99 uA, drift +0.380 %/min, lag1 0.86, PSD slope -1.25, RTN 0 (0 trans, step NaN %), small RTN 0 (0 trans, step NaN %), hits 0, excess 1
+hold 12 +0.300 V: n  735, R_med 61.884 Ohm, I 4.848 mA, sigma_rel 6.03e-04, sigma_I 2.93 uA, drift +0.412 %/min, lag1 0.87, PSD slope -1.31, RTN 0 (0 trans, step NaN %), small RTN 0 (0 trans, step NaN %), hits 0, excess 1
+hold 13 -0.050 V: n  364, R_med 64.269 Ohm, I -0.778 mA, sigma_rel 3.13e-04, sigma_I 0.243 uA, drift +0.141 %/min, lag1 0.44, PSD slope -0.74, RTN 0 (0 trans, step NaN %), small RTN 0 (0 trans, step NaN %), hits 0, excess 0
+hold 14 +0.050 V: n  367, R_med 64.181 Ohm, I 0.779 mA, sigma_rel 4.29e-04, sigma_I 0.335 uA, drift +0.048 %/min, lag1 0.27, PSD slope -0.71, RTN 0 (0 trans, step NaN %), small RTN 0 (0 trans, step NaN %), hits 0, excess 0
+G(V) = G0 (1 + a V + b V^2) over 14 of 14 holds (G per read before the hold; holds with RTN, compliance hits or a read change > 1 % left out): R0 63.669 Ohm, a -0.0133 /V, b +0.44 /V^2, b V^2 = +3.96 % at 0.30 V: the conductance rises with |V| (tunnel-like)
+reads: first 64.489 Ohm, last 65.341 Ohm (+1.32 %), range 64.489 to 65.388 Ohm
+read changes > 1 %: none
+programmability: read after + holds minus read after - holds = +0.236 % (z = 0.99; 8 + / 7 - reads); paired (change across one hold): + holds +0.152 %, - holds +0.046 %, difference +0.106 % (z = 1.62; 7 + / 7 - holds)
+sigma_I 0.243 to 2.99 uA (x12.3), sigma_rel 3.13e-04 to 6.75e-04 (x2.2) over |I| 0.778 to 4.9 mA
+RTN (p-bit grade, step >= 10 %) in holds: none
+small RTN in holds: none
+excess noise (sigma_rel > 5 x the median hold, or lag1 > 0.5) in holds: 1 (-0.050 V), 2 (+0.050 V), 3 (-0.100 V), 4 (+0.100 V), 5 (-0.150 V), 6 (+0.150 V), 7 (-0.200 V), 8 (+0.200 V), 9 (-0.250 V), 10 (+0.250 V), 11 (-0.300 V), 12 (+0.300 V)

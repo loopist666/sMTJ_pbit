@@ -1,0 +1,5 @@
+timestamp_s,phase_index,phase_type,round_index,hold_index,bias_V,window_start_s,window_end_s,n_points,K,R_low_Ohm,R_high_Ohm,sep_sigma,n_trans,n_gradual,n_stepwise,n_modes,p_hiR,levels_source,switching,V50_V,w_V,action,note
+4.2878316000000005,2,hold,0,1,1.2,0.5503228,3.0265768,31,1,,,,0,0,0,1,,none,0,,,window,one level
+8.7032682999999995,4,hold,0,2,1.2,0.56736149999999963,3.0425890999999998,31,1,,,,0,0,0,1,,none,0,,,window,one level
+12.882990700000001,6,hold,0,3,1.2,0.55442940000000007,3.059626999999999,31,1,,,,0,0,0,1,,none,0,,,window,one level
+17.075489899999997,8,hold,0,4,1.2,0.55626640000000016,3.0541657000000004,31,1,,,,0,0,0,1,,none,0,,,window,one level

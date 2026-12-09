@@ -1,0 +1,4 @@
+run 2026-12-08_171537_device_018S_R4C5_smtj_smtj_stage_check: plan stage_check, status aborted (3 compliance hits in a row at +1.000 V (|I| = 0.01592 A, compliance 0.01592 A)); 1 of 1 segments reached, 156 readings, 0 decisions
+stop in segment 1 check_full: 3 compliance hits in a row at +1.000 V (|I| = 0.01592 A, compliance 0.01592 A)
+check: contact -0.010 V R = 259.58 Ohm (ok); ladder -0.01 V 260.31 Ohm | -0.02 V 257.51 Ohm | -0.05 V 255.61 Ohm | -0.10 V 253.96 Ohm | -0.20 V 250.91 Ohm | -0.50 V 223.00 Ohm | -1.00 V 121.53 Ohm | +0.05 V 214.27 Ohm | +0.10 V 216.67 Ohm | +0.20 V 211.42 Ohm | +0.50 V 188.43 Ohm | +1.00 V 62.82 Ohm
+check: |I| at -1.0 V before this run's preps = 8.24 mA (reference initial state 24.6-27.2 mA, after +1.5 V 50.2-51.7, after -1.5 V 29.7-31.8)

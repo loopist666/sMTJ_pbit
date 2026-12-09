@@ -1,0 +1,11 @@
+POOL RUN 9a: R_cal 41.23 Ohm, 9 cycles (8 after the warm-up), abrupt SET per type A 0/2, B 0/2, C 0/2, D 1/2; medians: R0 109.6 Ohm, V_rd +1.090 V, last SET read 56.9 Ohm
+POOL RUN 9a2: R_cal 64.37 Ohm, 9 cycles (8 after the warm-up), abrupt SET per type A 0/2, B 0/2, C 0/2, D 0/2; medians: R0 117.3 Ohm, V_rd +1.200 V, last SET read 69.6 Ohm
+POOL TYPE A (RESET staircase, SET staircase): 4 cycles, abrupt SET in 0; SET holds with a drop 0; medians: R_start 62.7, last RESET read 112.8, R0 115.5 Ohm, dip1 1.020, low 0.916, rebound x0.932, V_rd +1.150 V (reached in 4 of 4), last SET read 62.6 Ohm
+POOL TYPE B (RESET fast, SET staircase): 4 cycles, abrupt SET in 0; SET holds with a drop 0; medians: R_start 64.2, last RESET read 108.1, R0 112.0 Ohm, dip1 1.010, low 0.873, rebound x0.953, V_rd +1.175 V (reached in 4 of 4), last SET read 62.2 Ohm
+POOL TYPE C (RESET staircase, SET ramp): 4 cycles, abrupt SET in 0; SET holds with a drop 0; medians: R_start 64.0, last RESET read 111.0, R0 113.9 Ohm, dip1 1.020, low 0.912, rebound x0.961, V_rd +1.180 V (reached in 4 of 4), last SET read 66.3 Ohm
+POOL TYPE D (RESET fast, SET ramp): 4 cycles, abrupt SET in 1 (9a c2 +0.90 V #1 at 0.88 s); SET holds with a drop 1; medians: R_start 61.9, last RESET read 105.5, R0 110.2 Ohm, dip1 0.984, low 0.824, rebound x0.963, V_rd +1.130 V (reached in 4 of 4), last SET read 62.3 Ohm
+POOL WARMUP (block 0, type D, not counted): 2 cycles, abrupt SET in 0; SET holds with a drop 0; medians: R_start 54.0, last RESET read 107.0, R0 111.0 Ohm, dip1 0.787, low 0.684, rebound x0.956, V_rd +1.030 V (reached in 2 of 2), last SET read 54.3 Ohm
+POOL FACTOR RESET: staircase (A+C) 0 / 8 with an abrupt SET vs fast (B+D) 1 / 8, Fisher p 1.000; medians: R0 113.9 vs 111.3 Ohm, V_rd +1.155 V vs +1.165 V
+POOL FACTOR SET: staircase (A+B) 0 / 8 with an abrupt SET vs ramp (C+D) 1 / 8, Fisher p 1.000; medians: R0 113.5 vs 113.1 Ohm, V_rd +1.150 V vs +1.170 V
+POOL FACTOR 7a protocol: A 0 / 4 with an abrupt SET vs B+C+D 1 / 12, Fisher p 1.000; medians: R0 115.5 vs 113.1 Ohm, V_rd +1.150 V vs +1.170 V
+POOL SPLIT (block > 0) cycles with an abrupt SET 1 vs without 15, medians: R_start 43.4 vs 66.2, last RESET read 102.3 vs 109.6, R0 107.0 vs 113.5 Ohm, dip1 0.549 vs 1.020, rebound NaN vs 0.955

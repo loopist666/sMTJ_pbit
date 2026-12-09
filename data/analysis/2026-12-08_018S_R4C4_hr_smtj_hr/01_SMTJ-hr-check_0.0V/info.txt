@@ -1,0 +1,9 @@
+Dataset : 01_SMTJ-hr-check_0.0V
+Filed   : 2026-12-08 17:07:23
+What    : sMTJ p-bit plan hr_check (contact check (-50 mV, 10 uA) and ladder to -1 V / +1 V (alternating), 10 readings per point): ceiling 1.05 V, compliance up to 30 uA
+Verdict : STOP
+Reason  : stop (safety): contact check: SAFETY: resistance 5000 Ohm is below cfg.safety.min_resistance = 1e+04 Ohm (suspected permanent short / probe contact fault).
+Run 1   : 2026-12-08_170719_device_018S_R4C4_hr_smtj_hr_check -> raw/
+          from C:\Agent_assist_project\4200_agent_assisted_testing\users\zhengliang_lin\data\raw\2026-12-08_170719_device_018S_R4C4_hr_smtj_hr_check
+Note    : raw/ and raw_c<k>/ are copies of the run directories without the .mat files
+          (they repeat the CSV and JSON contents); the master copies stay unchanged in data/raw.

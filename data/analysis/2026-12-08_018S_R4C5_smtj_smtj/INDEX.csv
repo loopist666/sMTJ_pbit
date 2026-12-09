@@ -1,0 +1,2 @@
+no,folder,kind,V,n_runs,run_ids,time,verdict,reason
+1,01_SMTJ-stage-check_1.0V,SMTJ-stage-check,1.000,1,"2026-12-08_171537_device_018S_R4C5_smtj_smtj_stage_check",2026-12-08 17:16:01,STOP,"stop (safety): 3 compliance hits in a row at +1.000 V (|I| = 0.01592 A, compliance 0.01592 A)"

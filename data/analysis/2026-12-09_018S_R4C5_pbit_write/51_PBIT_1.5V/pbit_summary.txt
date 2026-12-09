@@ -1,0 +1,16 @@
+2026-12-09_120847_device_018S_R4C5_pbit_pbit_test: 1055 samples (1027 at bias, 17 reads), 15 holds, 91 s
+phases: 1 check, 2 hold, 3 check, 4 hold, 5 check, 6 hold, 7 check, 8 hold, 9 check, 10 hold, 11 check, 12 hold, 13 check, 14 hold, 15 check, 16 hold, 17 check, 18 hold, 19 check, 20 hold, 21 check, 22 prepare
+reads at -0.01 V: first 40.25 Ohm, last 38.9 Ohm, range 37.34 to 47.22 Ohm (17 reads)
+levels: no switching hold with its own levels
+switching holds: 0 of 15
+HMM check (analyze_it_levels) on hold #6: K = 1, P_high(|I|) = NaN (1 - P_hiR = NaN), rate 0 /s, mean dwells [NaN] s BIC preferred 3 levels, reduced to 1 (separation < 4 sigma or weight < 0.01)
+hold #1 -1.3000 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #2 -1.3000 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #3 -1.3000 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #4 -0.0100 V, 10 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #5 +1.2000 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #6 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #7 -1.3000 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #8 -1.3000 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #9 -1.3000 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #10 -0.0100 V, 10 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz

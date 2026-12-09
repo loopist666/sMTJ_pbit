@@ -1,0 +1,2 @@
+no,folder,kind,V,n_runs,run_ids,time,verdict,reason
+1,01_SMTJ-hr-check_0.0V,SMTJ-hr-check,0.000,1,"2026-12-08_170719_device_018S_R4C4_hr_smtj_hr_check",2026-12-08 17:07:23,STOP,"stop (safety): contact check: SAFETY: resistance 5000 Ohm is below cfg.safety.min_resistance = 1e+04 Ohm (suspected permanent short / probe contact fault)."

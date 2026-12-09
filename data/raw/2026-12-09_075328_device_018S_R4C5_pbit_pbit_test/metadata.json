@@ -1,0 +1,6531 @@
+{
+  "test_name": "pbit_test",
+  "run_id": "2026-12-09_075328_device_018S_R4C5_pbit_pbit_test",
+  "start_time": "2026-12-09T07:53:28",
+  "end_time": "2026-12-09T08:22:44",
+  "elapsed_s": 1756.4261894,
+  "run_directory": "C:\\Agent_assist_project\\4200_agent_assisted_testing\\users\\zhengliang_lin\\data\\raw\\2026-12-09_075328_device_018S_R4C5_pbit_pbit_test",
+  "matlab_version": "26.2.0.3433840 (R2026b) Update 1",
+  "matlab_release": "R2026b",
+  "computer": "PCWIN64",
+  "os": "Microsoft Windows [Version 10.0.22631.7652]",
+  "user": "Local Admin",
+  "code_version": "srcmtime:20261129-134324(52 files)",
+  "instrument": {
+    "connected": true,
+    "simulated": false,
+    "dry_run": false,
+    "resource": "169.254.66.232:5230",
+    "idn": "KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12",
+    "model": "KI4200A",
+    "serial": "1492026",
+    "firmware": "V1.12",
+    "channel": "SMU1",
+    "ground_channel": "GNDU",
+    "pmu_force_channel": 1,
+    "pmu_sense_channel": 0,
+    "language": "KXCI",
+    "interface": "tcpclient",
+    "total_pulses": 0,
+    "compliance_hits": 0,
+    "aborted": false,
+    "last_error": ""
+  },
+  "device": {
+    "device_id": "018S_R4C5_pbit",
+    "sample_id": "018S",
+    "area": null,
+    "top_electrode": "",
+    "bottom_electrode": "",
+    "stack": "",
+    "notes": "sMTJ cell 018S R4C5 (left of R4C4) in its ~62 Ohm state after the +1 V event of 2026-12-08: noise and p-bit tests up to |V| = 2 V (small and survey at <= 0.3 V first), SMU1 on probe A, GNDU on probe B.",
+    "G_hrs_S": null,
+    "G_lrs_S": null,
+    "temperature_C": null
+  },
+  "key_parameters": {
+    "read_voltage_V": -0.01,
+    "read_num_average": 3,
+    "verify_delay_s": 0.1,
+    "dc_compliance_A": 0.105,
+    "pulse_compliance_A": 0.105,
+    "read_compliance_A": 0.105,
+    "pulse_rise_time_s": null,
+    "pulse_fall_time_s": null,
+    "pulse_timing_source": "pc",
+    "pulse_energy_method": "average_current",
+    "pmu_rise_time_s": 1E-7,
+    "pmu_fall_time_s": 1E-7,
+    "pmu_current_range_A": 0.001,
+    "pmu_max_current_A": 0.0009,
+    "pmu_series_resistance_Ohm": null,
+    "pmu_width_definition": "FWHM of the programmed trapezoid",
+    "return_path": "gndu",
+    "max_abs_voltage_V": 1.3,
+    "max_abs_current_A": 0.135,
+    "min_resistance_Ohm": 8,
+    "polarity_convention": "+V = SET, -V = RESET",
+    "closure_ratio_threshold": 1.5,
+    "search_start_abs_voltage_V": 0.3,
+    "current_noise_floor_A": 1E-12,
+    "switching_threshold_definition": "V_set / V_reset are extracted as STATE TRANSITION COMPLETION voltages by hysteresis closure: the voltage at which the outbound and return branches of the bipolar sweep merge again (symmetric current ratio r <= closure_ratio_threshold), having first been open at lower |V|. This suits a gradually switching device whose conductive channel forms and dissolves progressively and therefore shows no current jump. THESE VALUES ARE SYSTEMATICALLY HIGHER than thresholds defined by the ONSET of a current jump. When comparing with the literature, state which definition was used."
+  },
+  "completed": true,
+  "safety_stop": false,
+  "abort_reason": "",
+  "n_rows": 16408,
+  "notes": "sMTJ cell 018S R4C5 (left of R4C4) in its ~62 Ohm state after the +1 V event of 2026-12-08: noise and p-bit tests up to |V| = 2 V (small and survey at <= 0.3 V first), SMU1 on probe A, GNDU on probe B.",
+  "result_summary": {
+    "phases": "check:ok hold:done hold:done hold:done hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done hold:done hold:done hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok",
+    "V_found_V": null,
+    "V50_V": null,
+    "w_V": null,
+    "V_track_end_V": null,
+    "n_points": 16408,
+    "n_holds": 560,
+    "n_gibbs": 0,
+    "stop_kind": "",
+    "stop_reason": "",
+    "vmax_V": 1.3,
+    "seed": 1.506479292E+9,
+    "R_read_first_Ohm": 37.067212493726373,
+    "R_read_final_Ohm": 36.786277247135729,
+    "ref_low_Ohm": null,
+    "ref_high_Ohm": null,
+    "compliance_A": 0.105,
+    "budget_s": 3000,
+    "est_s": 3141,
+    "duration_s": 1750.4748046,
+    "sim_V50_end_V": null,
+    "sim_Rb_end_Ohm": null,
+    "sim_jumps": null
+  },
+  "config": {
+    "project_root": "C:\\Agent_assist_project\\4200_agent_assisted_testing",
+    "data_root": "C:\\Agent_assist_project\\4200_agent_assisted_testing\\users\\zhengliang_lin\\data",
+    "raw_root": "C:\\Agent_assist_project\\4200_agent_assisted_testing\\users\\zhengliang_lin\\data\\raw",
+    "metadata_root": "C:\\Agent_assist_project\\4200_agent_assisted_testing\\users\\zhengliang_lin\\data\\metadata",
+    "log_root": "C:\\Agent_assist_project\\4200_agent_assisted_testing\\users\\zhengliang_lin\\data\\logs",
+    "user": "zhengliang_lin",
+    "instrument": {
+      "transport": "tcpclient",
+      "host": "169.254.66.232",
+      "port": 5230,
+      "resource_candidates": [
+        "TCPIP0::169.254.66.232::5230::SOCKET"
+      ],
+      "resource": "TCPIP0::169.254.66.232::5230::SOCKET",
+      "model": "Keithley 4200A-SCS",
+      "language": "KXCI",
+      "timeout": 30,
+      "terminator": 0,
+      "reset_on_connect": true,
+      "ack_mode": true,
+      "ack_pattern": "^ACK",
+      "error_query": "",
+      "no_error_pattern": "^0",
+      "check_errors": true,
+      "lock_file": "C:\\Agent_assist_project\\4200_agent_assisted_testing\\data\\instrument_lock.json",
+      "lock_allow_stale": false,
+      "smu": 1,
+      "smu_range_code": 1,
+      "smu_current_range_code": 0,
+      "smu_integration_command": "",
+      "return_path": "gndu",
+      "rpm_settle_s": 0.02
+    },
+    "device": {
+      "device_id": "018S_R4C5_pbit",
+      "sample_id": "018S",
+      "area": null,
+      "top_electrode": "",
+      "bottom_electrode": "",
+      "stack": "",
+      "notes": "sMTJ cell 018S R4C5 (left of R4C4) in its ~62 Ohm state after the +1 V event of 2026-12-08: noise and p-bit tests up to |V| = 2 V (small and survey at <= 0.3 V first), SMU1 on probe A, GNDU on probe B.",
+      "G_hrs_S": null,
+      "G_lrs_S": null,
+      "temperature_C": null
+    },
+    "read": {
+      "voltage": -0.01,
+      "pulse_width": 0.005,
+      "delay_after_write": 0.1,
+      "settle_time": 0.002,
+      "num_average_reads": 3,
+      "reject_outliers": true,
+      "current_range": [],
+      "compliance": 0.105,
+      "min_valid_current": 1E-12
+    },
+    "dc": {
+      "v_start": 0,
+      "v_positive_max": 0.2,
+      "v_negative_max": -0.2,
+      "v_step": 0.05,
+      "delay": 0.002,
+      "compliance": 0.105,
+      "num_cycles": 1,
+      "read_after_cycle": true,
+      "closure_ratio_threshold": 1.5,
+      "search_start_abs_voltage_V": 0.3,
+      "current_noise_floor_A": 1E-12
+    },
+    "pulse": {
+      "set_amplitudes": 0.2,
+      "reset_amplitudes": -0.2,
+      "widths": 0.02,
+      "rise_time": null,
+      "fall_time": null,
+      "compliance": 0.105,
+      "samples_in_pulse": 3,
+      "timing_source": "pc",
+      "energy_method": "average_current",
+      "inter_pulse_delay": 0.05
+    },
+    "pmu": {
+      "enabled": false,
+      "card": 1,
+      "force_channel": 1,
+      "sense_channel": 0,
+      "rpm_code_pulse": 0,
+      "rpm_code_smu": 3,
+      "measure_range_type": 2,
+      "current_range_A": 0.001,
+      "rise_time": 1E-7,
+      "fall_time": 1E-7,
+      "pre_time": 1E-6,
+      "post_time": 1E-6,
+      "min_segment_time": 2E-8,
+      "max_width_s": 0.001,
+      "measure_window": [
+        0.2,
+        0.9
+      ],
+      "baseline_measure": true,
+      "max_current_A": 0.0009,
+      "series_resistance_Ohm": null,
+      "no_compliance_acknowledged": false,
+      "status_timeout_s": 10,
+      "poll_interval_s": 0.005,
+      "data_chunk": 2048
+    },
+    "initial_states": {
+      "normalized": [
+        0.1,
+        0.3,
+        0.5,
+        0.7,
+        0.9
+      ],
+      "spacing": "log",
+      "target_conductances": [],
+      "tolerance": 0.1,
+      "max_iterations": 60,
+      "max_polarity_flips": 8,
+      "strategy": "bidirectional",
+      "rail_polarity": 0,
+      "max_reset_dumps": 5,
+      "rush_threshold": 0.2,
+      "rush_amplitude_set": null,
+      "coarse_amplitude_set": 0.2,
+      "fine_amplitude_set": 0.1,
+      "coarse_amplitude_reset": -0.2,
+      "fine_amplitude_reset": -0.1,
+      "coarse_width": 0.02,
+      "fine_width": 0.02,
+      "fine_threshold": 0.3,
+      "settle_time": 1
+    },
+    "single_pulse": {
+      "repeats": 10,
+      "num_states": 3,
+      "amplitudes_subset": 3,
+      "require_initialization": false
+    },
+    "ltp_ltd": {
+      "num_pulses": 50,
+      "num_cycles": 3,
+      "set_amplitudes": 0.2,
+      "reset_amplitudes": -0.2,
+      "width": 0.02,
+      "stop_on_saturation": true,
+      "saturation_patience": 8,
+      "saturation_tol": 0.001,
+      "require_initialization": false
+    },
+    "read_noise": {
+      "num_reads": 300,
+      "states_normalized": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "require_initialization": false
+    },
+    "relaxation": {
+      "sample_times": [
+        0,
+        0.1,
+        0.3,
+        1,
+        3,
+        10,
+        30,
+        100
+      ],
+      "states_normalized": [
+        0.2,
+        0.5,
+        0.8
+      ],
+      "repeats": 3,
+      "require_initialization": false
+    },
+    "endurance": {
+      "set_amplitude_V": 0.2,
+      "reset_amplitude_V": -0.2,
+      "width_s": 0.02,
+      "pulses_per_train": 5,
+      "max_cycles": 100,
+      "baseline_cycles": 5,
+      "stop_ratio_min": 2,
+      "stop_frac_min": 0.3,
+      "report_every": 10
+    },
+    "retention": {
+      "states": [
+        {
+          "label": "SET",
+          "amplitude_V": 0.2,
+          "width_s": 0.02,
+          "n_pulses": 5
+        },
+        {
+          "label": "RESET",
+          "amplitude_V": -0.2,
+          "width_s": 0.02,
+          "n_pulses": 5
+        }
+      ],
+      "interval_s": 10,
+      "max_hold_s": 1800,
+      "drift_limit": 0.5,
+      "rest_between_s": 30
+    },
+    "safety": {
+      "max_abs_voltage": 1.3,
+      "max_abs_current": 0.135,
+      "max_source_current": 0,
+      "min_resistance": 8,
+      "max_resistance": 1.0E+10,
+      "max_total_pulses": 20000,
+      "max_test_duration": 3600,
+      "max_consecutive_init_failures": 3,
+      "max_compliance_hits": 50,
+      "compliance_abort_modes": [
+        "read",
+        "pulse"
+      ],
+      "contact_check": {
+        "voltage": -0.01,
+        "min_current": 1E-8,
+        "max_current": 0.00125
+      },
+      "compliance_confirmed": true,
+      "limits_confirmed": true
+    },
+    "mode": {
+      "dry_run": false,
+      "simulate_instrument": false,
+      "require_user_confirmation": false,
+      "verbose": true,
+      "live_plot": false,
+      "save_mat": true,
+      "save_csv": true
+    },
+    "sim": {
+      "G_hrs": 1E-5,
+      "G_lrs": 0.001,
+      "v_set": 0.8,
+      "v_reset": -0.8,
+      "alpha": 2.5,
+      "width_ref": 1E-5,
+      "sigma_update": 0.15,
+      "sigma_read": 0.01,
+      "relax_tau": 20,
+      "relax_frac": 0.03,
+      "rng_seed": 1
+    },
+    "pbit": {
+      "phases": {
+        "phase_1": {
+          "type": "check"
+        },
+        "phase_2": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_3": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_4": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_5": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 10
+        },
+        "phase_6": {
+          "type": "check"
+        },
+        "phase_7": {
+          "V_V": 0.8,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_8": {
+          "type": "check"
+        },
+        "phase_9": {
+          "V_V": 0.82,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_10": {
+          "type": "check"
+        },
+        "phase_11": {
+          "V_V": 0.84,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_12": {
+          "type": "check"
+        },
+        "phase_13": {
+          "V_V": 0.86,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_14": {
+          "type": "check"
+        },
+        "phase_15": {
+          "V_V": 0.88,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_16": {
+          "type": "check"
+        },
+        "phase_17": {
+          "V_V": 0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_18": {
+          "type": "check"
+        },
+        "phase_19": {
+          "V_V": 0.92,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_20": {
+          "type": "check"
+        },
+        "phase_21": {
+          "V_V": 0.94,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_22": {
+          "type": "check"
+        },
+        "phase_23": {
+          "V_V": 0.96,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_24": {
+          "type": "check"
+        },
+        "phase_25": {
+          "V_V": 0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_26": {
+          "type": "check"
+        },
+        "phase_27": {
+          "V_V": 1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_28": {
+          "type": "check"
+        },
+        "phase_29": {
+          "V_V": 1.02,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_30": {
+          "type": "check"
+        },
+        "phase_31": {
+          "V_V": 1.04,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_32": {
+          "type": "check"
+        },
+        "phase_33": {
+          "V_V": 1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_34": {
+          "type": "check"
+        },
+        "phase_35": {
+          "V_V": 1.08,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_36": {
+          "type": "check"
+        },
+        "phase_37": {
+          "V_V": 1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_38": {
+          "type": "check"
+        },
+        "phase_39": {
+          "V_V": 1.12,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_40": {
+          "type": "check"
+        },
+        "phase_41": {
+          "V_V": 1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_42": {
+          "type": "check"
+        },
+        "phase_43": {
+          "V_V": 1.16,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_44": {
+          "type": "check"
+        },
+        "phase_45": {
+          "V_V": 1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_46": {
+          "type": "check"
+        },
+        "phase_47": {
+          "V_V": 1.2,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_48": {
+          "type": "check"
+        },
+        "phase_49": {
+          "V_V": 1.25,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_50": {
+          "type": "check"
+        },
+        "phase_51": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_52": {
+          "type": "check"
+        },
+        "phase_53": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 5
+        },
+        "phase_54": {
+          "type": "check"
+        },
+        "phase_55": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_56": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_57": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_58": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 10
+        },
+        "phase_59": {
+          "type": "check"
+        },
+        "phase_60": {
+          "V_V": 0.8,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_61": {
+          "type": "check"
+        },
+        "phase_62": {
+          "V_V": 0.82,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_63": {
+          "type": "check"
+        },
+        "phase_64": {
+          "V_V": 0.84,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_65": {
+          "type": "check"
+        },
+        "phase_66": {
+          "V_V": 0.86,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_67": {
+          "type": "check"
+        },
+        "phase_68": {
+          "V_V": 0.88,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_69": {
+          "type": "check"
+        },
+        "phase_70": {
+          "V_V": 0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_71": {
+          "type": "check"
+        },
+        "phase_72": {
+          "V_V": 0.92,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_73": {
+          "type": "check"
+        },
+        "phase_74": {
+          "V_V": 0.94,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_75": {
+          "type": "check"
+        },
+        "phase_76": {
+          "V_V": 0.96,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_77": {
+          "type": "check"
+        },
+        "phase_78": {
+          "V_V": 0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_79": {
+          "type": "check"
+        },
+        "phase_80": {
+          "V_V": 1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_81": {
+          "type": "check"
+        },
+        "phase_82": {
+          "V_V": 1.02,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_83": {
+          "type": "check"
+        },
+        "phase_84": {
+          "V_V": 1.04,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_85": {
+          "type": "check"
+        },
+        "phase_86": {
+          "V_V": 1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_87": {
+          "type": "check"
+        },
+        "phase_88": {
+          "V_V": 1.08,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_89": {
+          "type": "check"
+        },
+        "phase_90": {
+          "V_V": 1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_91": {
+          "type": "check"
+        },
+        "phase_92": {
+          "V_V": 1.12,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_93": {
+          "type": "check"
+        },
+        "phase_94": {
+          "V_V": 1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_95": {
+          "type": "check"
+        },
+        "phase_96": {
+          "V_V": 1.16,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_97": {
+          "type": "check"
+        },
+        "phase_98": {
+          "V_V": 1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_99": {
+          "type": "check"
+        },
+        "phase_100": {
+          "V_V": 1.2,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_101": {
+          "type": "check"
+        },
+        "phase_102": {
+          "V_V": 1.25,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_103": {
+          "type": "check"
+        },
+        "phase_104": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_105": {
+          "type": "check"
+        },
+        "phase_106": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 5
+        },
+        "phase_107": {
+          "type": "check"
+        },
+        "phase_108": {
+          "V_V": -0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_109": {
+          "V_V": -0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_110": {
+          "V_V": -0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_111": {
+          "V_V": -0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_112": {
+          "V_V": -0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_113": {
+          "V_V": -0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_114": {
+          "V_V": -0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_115": {
+          "V_V": -0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_116": {
+          "V_V": -1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_117": {
+          "V_V": -1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_118": {
+          "V_V": -1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_119": {
+          "V_V": -1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_120": {
+          "V_V": -1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_121": {
+          "V_V": -1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_122": {
+          "V_V": -1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_123": {
+          "V_V": -1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_124": {
+          "V_V": -1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_125": {
+          "V_V": -1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_126": {
+          "V_V": -1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_127": {
+          "V_V": -1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_128": {
+          "V_V": -1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_129": {
+          "V_V": -1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_130": {
+          "V_V": -1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_131": {
+          "V_V": -1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_132": {
+          "V_V": -1.22,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_133": {
+          "V_V": -1.22,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_134": {
+          "V_V": -1.22,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_135": {
+          "V_V": -1.22,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_136": {
+          "V_V": -1.26,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_137": {
+          "V_V": -1.26,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_138": {
+          "V_V": -1.26,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_139": {
+          "V_V": -1.26,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_140": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_141": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_142": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_143": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_144": {
+          "V_V": -1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_145": {
+          "V_V": -1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_146": {
+          "V_V": -1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_147": {
+          "V_V": -1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_148": {
+          "V_V": -0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_149": {
+          "V_V": -0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_150": {
+          "V_V": -0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_151": {
+          "V_V": -0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_152": {
+          "type": "check"
+        },
+        "phase_153": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_154": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_155": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_156": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 10
+        },
+        "phase_157": {
+          "type": "check"
+        },
+        "phase_158": {
+          "V_V": 0.8,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_159": {
+          "type": "check"
+        },
+        "phase_160": {
+          "V_V": 0.82,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_161": {
+          "type": "check"
+        },
+        "phase_162": {
+          "V_V": 0.84,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_163": {
+          "type": "check"
+        },
+        "phase_164": {
+          "V_V": 0.86,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_165": {
+          "type": "check"
+        },
+        "phase_166": {
+          "V_V": 0.88,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_167": {
+          "type": "check"
+        },
+        "phase_168": {
+          "V_V": 0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_169": {
+          "type": "check"
+        },
+        "phase_170": {
+          "V_V": 0.92,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_171": {
+          "type": "check"
+        },
+        "phase_172": {
+          "V_V": 0.94,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_173": {
+          "type": "check"
+        },
+        "phase_174": {
+          "V_V": 0.96,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_175": {
+          "type": "check"
+        },
+        "phase_176": {
+          "V_V": 0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_177": {
+          "type": "check"
+        },
+        "phase_178": {
+          "V_V": 1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_179": {
+          "type": "check"
+        },
+        "phase_180": {
+          "V_V": 1.02,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_181": {
+          "type": "check"
+        },
+        "phase_182": {
+          "V_V": 1.04,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_183": {
+          "type": "check"
+        },
+        "phase_184": {
+          "V_V": 1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_185": {
+          "type": "check"
+        },
+        "phase_186": {
+          "V_V": 1.08,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_187": {
+          "type": "check"
+        },
+        "phase_188": {
+          "V_V": 1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_189": {
+          "type": "check"
+        },
+        "phase_190": {
+          "V_V": 1.12,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_191": {
+          "type": "check"
+        },
+        "phase_192": {
+          "V_V": 1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_193": {
+          "type": "check"
+        },
+        "phase_194": {
+          "V_V": 1.16,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_195": {
+          "type": "check"
+        },
+        "phase_196": {
+          "V_V": 1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_197": {
+          "type": "check"
+        },
+        "phase_198": {
+          "V_V": 1.2,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_199": {
+          "type": "check"
+        },
+        "phase_200": {
+          "V_V": 1.25,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_201": {
+          "type": "check"
+        },
+        "phase_202": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_203": {
+          "type": "check"
+        },
+        "phase_204": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 5
+        },
+        "phase_205": {
+          "type": "check"
+        },
+        "phase_206": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_207": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_208": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_209": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 10
+        },
+        "phase_210": {
+          "type": "check"
+        },
+        "phase_211": {
+          "V_V": 0.8,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_212": {
+          "type": "check"
+        },
+        "phase_213": {
+          "V_V": 0.82,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_214": {
+          "type": "check"
+        },
+        "phase_215": {
+          "V_V": 0.84,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_216": {
+          "type": "check"
+        },
+        "phase_217": {
+          "V_V": 0.86,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_218": {
+          "type": "check"
+        },
+        "phase_219": {
+          "V_V": 0.88,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_220": {
+          "type": "check"
+        },
+        "phase_221": {
+          "V_V": 0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_222": {
+          "type": "check"
+        },
+        "phase_223": {
+          "V_V": 0.92,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_224": {
+          "type": "check"
+        },
+        "phase_225": {
+          "V_V": 0.94,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_226": {
+          "type": "check"
+        },
+        "phase_227": {
+          "V_V": 0.96,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_228": {
+          "type": "check"
+        },
+        "phase_229": {
+          "V_V": 0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_230": {
+          "type": "check"
+        },
+        "phase_231": {
+          "V_V": 1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_232": {
+          "type": "check"
+        },
+        "phase_233": {
+          "V_V": 1.02,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_234": {
+          "type": "check"
+        },
+        "phase_235": {
+          "V_V": 1.04,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_236": {
+          "type": "check"
+        },
+        "phase_237": {
+          "V_V": 1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_238": {
+          "type": "check"
+        },
+        "phase_239": {
+          "V_V": 1.08,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_240": {
+          "type": "check"
+        },
+        "phase_241": {
+          "V_V": 1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_242": {
+          "type": "check"
+        },
+        "phase_243": {
+          "V_V": 1.12,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_244": {
+          "type": "check"
+        },
+        "phase_245": {
+          "V_V": 1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_246": {
+          "type": "check"
+        },
+        "phase_247": {
+          "V_V": 1.16,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_248": {
+          "type": "check"
+        },
+        "phase_249": {
+          "V_V": 1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_250": {
+          "type": "check"
+        },
+        "phase_251": {
+          "V_V": 1.2,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_252": {
+          "type": "check"
+        },
+        "phase_253": {
+          "V_V": 1.25,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_254": {
+          "type": "check"
+        },
+        "phase_255": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_256": {
+          "type": "check"
+        },
+        "phase_257": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 5
+        },
+        "phase_258": {
+          "type": "check"
+        },
+        "phase_259": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_260": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_261": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_262": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 10
+        },
+        "phase_263": {
+          "type": "check"
+        },
+        "phase_264": {
+          "V_V": 0.8,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_265": {
+          "type": "check"
+        },
+        "phase_266": {
+          "V_V": 0.82,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_267": {
+          "type": "check"
+        },
+        "phase_268": {
+          "V_V": 0.84,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_269": {
+          "type": "check"
+        },
+        "phase_270": {
+          "V_V": 0.86,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_271": {
+          "type": "check"
+        },
+        "phase_272": {
+          "V_V": 0.88,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_273": {
+          "type": "check"
+        },
+        "phase_274": {
+          "V_V": 0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_275": {
+          "type": "check"
+        },
+        "phase_276": {
+          "V_V": 0.92,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_277": {
+          "type": "check"
+        },
+        "phase_278": {
+          "V_V": 0.94,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_279": {
+          "type": "check"
+        },
+        "phase_280": {
+          "V_V": 0.96,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_281": {
+          "type": "check"
+        },
+        "phase_282": {
+          "V_V": 0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_283": {
+          "type": "check"
+        },
+        "phase_284": {
+          "V_V": 1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_285": {
+          "type": "check"
+        },
+        "phase_286": {
+          "V_V": 1.02,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_287": {
+          "type": "check"
+        },
+        "phase_288": {
+          "V_V": 1.04,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_289": {
+          "type": "check"
+        },
+        "phase_290": {
+          "V_V": 1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_291": {
+          "type": "check"
+        },
+        "phase_292": {
+          "V_V": 1.08,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_293": {
+          "type": "check"
+        },
+        "phase_294": {
+          "V_V": 1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_295": {
+          "type": "check"
+        },
+        "phase_296": {
+          "V_V": 1.12,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_297": {
+          "type": "check"
+        },
+        "phase_298": {
+          "V_V": 1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_299": {
+          "type": "check"
+        },
+        "phase_300": {
+          "V_V": 1.16,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_301": {
+          "type": "check"
+        },
+        "phase_302": {
+          "V_V": 1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_303": {
+          "type": "check"
+        },
+        "phase_304": {
+          "V_V": 1.2,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_305": {
+          "type": "check"
+        },
+        "phase_306": {
+          "V_V": 1.25,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_307": {
+          "type": "check"
+        },
+        "phase_308": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_309": {
+          "type": "check"
+        },
+        "phase_310": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 5
+        },
+        "phase_311": {
+          "type": "check"
+        },
+        "phase_312": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_313": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_314": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_315": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_316": {
+          "type": "check"
+        },
+        "phase_317": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_318": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_319": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_320": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_321": {
+          "type": "check"
+        },
+        "phase_322": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_323": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_324": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_325": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_326": {
+          "type": "check"
+        },
+        "phase_327": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_328": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_329": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_330": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_331": {
+          "type": "check"
+        },
+        "phase_332": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_333": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_334": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_335": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_336": {
+          "type": "check"
+        },
+        "phase_337": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_338": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_339": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_340": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_341": {
+          "type": "check"
+        },
+        "phase_342": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_343": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_344": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_345": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_346": {
+          "type": "check"
+        },
+        "phase_347": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_348": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_349": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_350": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_351": {
+          "type": "check"
+        },
+        "phase_352": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_353": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_354": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_355": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_356": {
+          "type": "check"
+        },
+        "phase_357": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_358": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_359": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_360": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_361": {
+          "type": "check"
+        },
+        "phase_362": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_363": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_364": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_365": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 10
+        },
+        "phase_366": {
+          "type": "check"
+        },
+        "phase_367": {
+          "V_V": 0.8,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_368": {
+          "type": "check"
+        },
+        "phase_369": {
+          "V_V": 0.82,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_370": {
+          "type": "check"
+        },
+        "phase_371": {
+          "V_V": 0.84,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_372": {
+          "type": "check"
+        },
+        "phase_373": {
+          "V_V": 0.86,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_374": {
+          "type": "check"
+        },
+        "phase_375": {
+          "V_V": 0.88,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_376": {
+          "type": "check"
+        },
+        "phase_377": {
+          "V_V": 0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_378": {
+          "type": "check"
+        },
+        "phase_379": {
+          "V_V": 0.92,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_380": {
+          "type": "check"
+        },
+        "phase_381": {
+          "V_V": 0.94,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_382": {
+          "type": "check"
+        },
+        "phase_383": {
+          "V_V": 0.96,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_384": {
+          "type": "check"
+        },
+        "phase_385": {
+          "V_V": 0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_386": {
+          "type": "check"
+        },
+        "phase_387": {
+          "V_V": 1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_388": {
+          "type": "check"
+        },
+        "phase_389": {
+          "V_V": 1.02,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_390": {
+          "type": "check"
+        },
+        "phase_391": {
+          "V_V": 1.04,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_392": {
+          "type": "check"
+        },
+        "phase_393": {
+          "V_V": 1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_394": {
+          "type": "check"
+        },
+        "phase_395": {
+          "V_V": 1.08,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_396": {
+          "type": "check"
+        },
+        "phase_397": {
+          "V_V": 1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_398": {
+          "type": "check"
+        },
+        "phase_399": {
+          "V_V": 1.12,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_400": {
+          "type": "check"
+        },
+        "phase_401": {
+          "V_V": 1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_402": {
+          "type": "check"
+        },
+        "phase_403": {
+          "V_V": 1.16,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_404": {
+          "type": "check"
+        },
+        "phase_405": {
+          "V_V": 1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_406": {
+          "type": "check"
+        },
+        "phase_407": {
+          "V_V": 1.2,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_408": {
+          "type": "check"
+        },
+        "phase_409": {
+          "V_V": 1.25,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_410": {
+          "type": "check"
+        },
+        "phase_411": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_412": {
+          "type": "check"
+        },
+        "phase_413": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 5
+        },
+        "phase_414": {
+          "type": "check"
+        },
+        "phase_415": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_416": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_417": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_418": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 10
+        },
+        "phase_419": {
+          "type": "check"
+        },
+        "phase_420": {
+          "V_V": 0.8,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_421": {
+          "type": "check"
+        },
+        "phase_422": {
+          "V_V": 0.82,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_423": {
+          "type": "check"
+        },
+        "phase_424": {
+          "V_V": 0.84,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_425": {
+          "type": "check"
+        },
+        "phase_426": {
+          "V_V": 0.86,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_427": {
+          "type": "check"
+        },
+        "phase_428": {
+          "V_V": 0.88,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_429": {
+          "type": "check"
+        },
+        "phase_430": {
+          "V_V": 0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_431": {
+          "type": "check"
+        },
+        "phase_432": {
+          "V_V": 0.92,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_433": {
+          "type": "check"
+        },
+        "phase_434": {
+          "V_V": 0.94,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_435": {
+          "type": "check"
+        },
+        "phase_436": {
+          "V_V": 0.96,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_437": {
+          "type": "check"
+        },
+        "phase_438": {
+          "V_V": 0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_439": {
+          "type": "check"
+        },
+        "phase_440": {
+          "V_V": 1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_441": {
+          "type": "check"
+        },
+        "phase_442": {
+          "V_V": 1.02,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_443": {
+          "type": "check"
+        },
+        "phase_444": {
+          "V_V": 1.04,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_445": {
+          "type": "check"
+        },
+        "phase_446": {
+          "V_V": 1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_447": {
+          "type": "check"
+        },
+        "phase_448": {
+          "V_V": 1.08,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_449": {
+          "type": "check"
+        },
+        "phase_450": {
+          "V_V": 1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_451": {
+          "type": "check"
+        },
+        "phase_452": {
+          "V_V": 1.12,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_453": {
+          "type": "check"
+        },
+        "phase_454": {
+          "V_V": 1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_455": {
+          "type": "check"
+        },
+        "phase_456": {
+          "V_V": 1.16,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_457": {
+          "type": "check"
+        },
+        "phase_458": {
+          "V_V": 1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_459": {
+          "type": "check"
+        },
+        "phase_460": {
+          "V_V": 1.2,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_461": {
+          "type": "check"
+        },
+        "phase_462": {
+          "V_V": 1.25,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_463": {
+          "type": "check"
+        },
+        "phase_464": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_465": {
+          "type": "check"
+        },
+        "phase_466": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 5
+        },
+        "phase_467": {
+          "type": "check"
+        },
+        "phase_468": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_469": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_470": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_471": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 10
+        },
+        "phase_472": {
+          "type": "check"
+        },
+        "phase_473": {
+          "V_V": 0.8,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_474": {
+          "type": "check"
+        },
+        "phase_475": {
+          "V_V": 0.82,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_476": {
+          "type": "check"
+        },
+        "phase_477": {
+          "V_V": 0.84,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_478": {
+          "type": "check"
+        },
+        "phase_479": {
+          "V_V": 0.86,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_480": {
+          "type": "check"
+        },
+        "phase_481": {
+          "V_V": 0.88,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_482": {
+          "type": "check"
+        },
+        "phase_483": {
+          "V_V": 0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_484": {
+          "type": "check"
+        },
+        "phase_485": {
+          "V_V": 0.92,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_486": {
+          "type": "check"
+        },
+        "phase_487": {
+          "V_V": 0.94,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_488": {
+          "type": "check"
+        },
+        "phase_489": {
+          "V_V": 0.96,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_490": {
+          "type": "check"
+        },
+        "phase_491": {
+          "V_V": 0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_492": {
+          "type": "check"
+        },
+        "phase_493": {
+          "V_V": 1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_494": {
+          "type": "check"
+        },
+        "phase_495": {
+          "V_V": 1.02,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_496": {
+          "type": "check"
+        },
+        "phase_497": {
+          "V_V": 1.04,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_498": {
+          "type": "check"
+        },
+        "phase_499": {
+          "V_V": 1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_500": {
+          "type": "check"
+        },
+        "phase_501": {
+          "V_V": 1.08,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_502": {
+          "type": "check"
+        },
+        "phase_503": {
+          "V_V": 1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_504": {
+          "type": "check"
+        },
+        "phase_505": {
+          "V_V": 1.12,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_506": {
+          "type": "check"
+        },
+        "phase_507": {
+          "V_V": 1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_508": {
+          "type": "check"
+        },
+        "phase_509": {
+          "V_V": 1.16,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_510": {
+          "type": "check"
+        },
+        "phase_511": {
+          "V_V": 1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_512": {
+          "type": "check"
+        },
+        "phase_513": {
+          "V_V": 1.2,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_514": {
+          "type": "check"
+        },
+        "phase_515": {
+          "V_V": 1.25,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_516": {
+          "type": "check"
+        },
+        "phase_517": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_518": {
+          "type": "check"
+        },
+        "phase_519": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 5
+        },
+        "phase_520": {
+          "type": "check"
+        },
+        "phase_521": {
+          "V_V": -0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_522": {
+          "V_V": -0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_523": {
+          "V_V": -0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_524": {
+          "V_V": -0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_525": {
+          "V_V": -0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_526": {
+          "V_V": -0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_527": {
+          "V_V": -0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_528": {
+          "V_V": -0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_529": {
+          "V_V": -1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_530": {
+          "V_V": -1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_531": {
+          "V_V": -1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_532": {
+          "V_V": -1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_533": {
+          "V_V": -1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_534": {
+          "V_V": -1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_535": {
+          "V_V": -1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_536": {
+          "V_V": -1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_537": {
+          "V_V": -1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_538": {
+          "V_V": -1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_539": {
+          "V_V": -1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_540": {
+          "V_V": -1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_541": {
+          "V_V": -1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_542": {
+          "V_V": -1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_543": {
+          "V_V": -1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_544": {
+          "V_V": -1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_545": {
+          "V_V": -1.22,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_546": {
+          "V_V": -1.22,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_547": {
+          "V_V": -1.22,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_548": {
+          "V_V": -1.22,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_549": {
+          "V_V": -1.26,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_550": {
+          "V_V": -1.26,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_551": {
+          "V_V": -1.26,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_552": {
+          "V_V": -1.26,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_553": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_554": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_555": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_556": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_557": {
+          "V_V": -1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_558": {
+          "V_V": -1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_559": {
+          "V_V": -1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_560": {
+          "V_V": -1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_561": {
+          "V_V": -0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_562": {
+          "V_V": -0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_563": {
+          "V_V": -0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_564": {
+          "V_V": -0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_565": {
+          "type": "check"
+        },
+        "phase_566": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_567": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_568": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_569": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 10
+        },
+        "phase_570": {
+          "type": "check"
+        },
+        "phase_571": {
+          "V_V": 0.8,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_572": {
+          "type": "check"
+        },
+        "phase_573": {
+          "V_V": 0.82,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_574": {
+          "type": "check"
+        },
+        "phase_575": {
+          "V_V": 0.84,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_576": {
+          "type": "check"
+        },
+        "phase_577": {
+          "V_V": 0.86,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_578": {
+          "type": "check"
+        },
+        "phase_579": {
+          "V_V": 0.88,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_580": {
+          "type": "check"
+        },
+        "phase_581": {
+          "V_V": 0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_582": {
+          "type": "check"
+        },
+        "phase_583": {
+          "V_V": 0.92,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_584": {
+          "type": "check"
+        },
+        "phase_585": {
+          "V_V": 0.94,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_586": {
+          "type": "check"
+        },
+        "phase_587": {
+          "V_V": 0.96,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_588": {
+          "type": "check"
+        },
+        "phase_589": {
+          "V_V": 0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_590": {
+          "type": "check"
+        },
+        "phase_591": {
+          "V_V": 1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_592": {
+          "type": "check"
+        },
+        "phase_593": {
+          "V_V": 1.02,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_594": {
+          "type": "check"
+        },
+        "phase_595": {
+          "V_V": 1.04,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_596": {
+          "type": "check"
+        },
+        "phase_597": {
+          "V_V": 1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_598": {
+          "type": "check"
+        },
+        "phase_599": {
+          "V_V": 1.08,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_600": {
+          "type": "check"
+        },
+        "phase_601": {
+          "V_V": 1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_602": {
+          "type": "check"
+        },
+        "phase_603": {
+          "V_V": 1.12,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_604": {
+          "type": "check"
+        },
+        "phase_605": {
+          "V_V": 1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_606": {
+          "type": "check"
+        },
+        "phase_607": {
+          "V_V": 1.16,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_608": {
+          "type": "check"
+        },
+        "phase_609": {
+          "V_V": 1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_610": {
+          "type": "check"
+        },
+        "phase_611": {
+          "V_V": 1.2,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_612": {
+          "type": "check"
+        },
+        "phase_613": {
+          "V_V": 1.25,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_614": {
+          "type": "check"
+        },
+        "phase_615": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_616": {
+          "type": "check"
+        },
+        "phase_617": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 5
+        },
+        "phase_618": {
+          "type": "check"
+        },
+        "phase_619": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_620": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_621": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_622": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 10
+        },
+        "phase_623": {
+          "type": "check"
+        },
+        "phase_624": {
+          "V_V": 0.8,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_625": {
+          "type": "check"
+        },
+        "phase_626": {
+          "V_V": 0.82,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_627": {
+          "type": "check"
+        },
+        "phase_628": {
+          "V_V": 0.84,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_629": {
+          "type": "check"
+        },
+        "phase_630": {
+          "V_V": 0.86,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_631": {
+          "type": "check"
+        },
+        "phase_632": {
+          "V_V": 0.88,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_633": {
+          "type": "check"
+        },
+        "phase_634": {
+          "V_V": 0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_635": {
+          "type": "check"
+        },
+        "phase_636": {
+          "V_V": 0.92,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_637": {
+          "type": "check"
+        },
+        "phase_638": {
+          "V_V": 0.94,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_639": {
+          "type": "check"
+        },
+        "phase_640": {
+          "V_V": 0.96,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_641": {
+          "type": "check"
+        },
+        "phase_642": {
+          "V_V": 0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_643": {
+          "type": "check"
+        },
+        "phase_644": {
+          "V_V": 1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_645": {
+          "type": "check"
+        },
+        "phase_646": {
+          "V_V": 1.02,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_647": {
+          "type": "check"
+        },
+        "phase_648": {
+          "V_V": 1.04,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_649": {
+          "type": "check"
+        },
+        "phase_650": {
+          "V_V": 1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_651": {
+          "type": "check"
+        },
+        "phase_652": {
+          "V_V": 1.08,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_653": {
+          "type": "check"
+        },
+        "phase_654": {
+          "V_V": 1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_655": {
+          "type": "check"
+        },
+        "phase_656": {
+          "V_V": 1.12,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_657": {
+          "type": "check"
+        },
+        "phase_658": {
+          "V_V": 1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_659": {
+          "type": "check"
+        },
+        "phase_660": {
+          "V_V": 1.16,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_661": {
+          "type": "check"
+        },
+        "phase_662": {
+          "V_V": 1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_663": {
+          "type": "check"
+        },
+        "phase_664": {
+          "V_V": 1.2,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_665": {
+          "type": "check"
+        },
+        "phase_666": {
+          "V_V": 1.25,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_667": {
+          "type": "check"
+        },
+        "phase_668": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_669": {
+          "type": "check"
+        },
+        "phase_670": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 5
+        },
+        "phase_671": {
+          "type": "check"
+        },
+        "phase_672": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_673": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_674": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_675": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 10
+        },
+        "phase_676": {
+          "type": "check"
+        },
+        "phase_677": {
+          "V_V": 0.8,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_678": {
+          "type": "check"
+        },
+        "phase_679": {
+          "V_V": 0.82,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_680": {
+          "type": "check"
+        },
+        "phase_681": {
+          "V_V": 0.84,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_682": {
+          "type": "check"
+        },
+        "phase_683": {
+          "V_V": 0.86,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_684": {
+          "type": "check"
+        },
+        "phase_685": {
+          "V_V": 0.88,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_686": {
+          "type": "check"
+        },
+        "phase_687": {
+          "V_V": 0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_688": {
+          "type": "check"
+        },
+        "phase_689": {
+          "V_V": 0.92,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_690": {
+          "type": "check"
+        },
+        "phase_691": {
+          "V_V": 0.94,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_692": {
+          "type": "check"
+        },
+        "phase_693": {
+          "V_V": 0.96,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_694": {
+          "type": "check"
+        },
+        "phase_695": {
+          "V_V": 0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_696": {
+          "type": "check"
+        },
+        "phase_697": {
+          "V_V": 1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_698": {
+          "type": "check"
+        },
+        "phase_699": {
+          "V_V": 1.02,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_700": {
+          "type": "check"
+        },
+        "phase_701": {
+          "V_V": 1.04,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_702": {
+          "type": "check"
+        },
+        "phase_703": {
+          "V_V": 1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_704": {
+          "type": "check"
+        },
+        "phase_705": {
+          "V_V": 1.08,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_706": {
+          "type": "check"
+        },
+        "phase_707": {
+          "V_V": 1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_708": {
+          "type": "check"
+        },
+        "phase_709": {
+          "V_V": 1.12,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_710": {
+          "type": "check"
+        },
+        "phase_711": {
+          "V_V": 1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_712": {
+          "type": "check"
+        },
+        "phase_713": {
+          "V_V": 1.16,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_714": {
+          "type": "check"
+        },
+        "phase_715": {
+          "V_V": 1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_716": {
+          "type": "check"
+        },
+        "phase_717": {
+          "V_V": 1.2,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_718": {
+          "type": "check"
+        },
+        "phase_719": {
+          "V_V": 1.25,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_720": {
+          "type": "check"
+        },
+        "phase_721": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_722": {
+          "type": "check"
+        },
+        "phase_723": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 5
+        },
+        "phase_724": {
+          "type": "check"
+        },
+        "phase_725": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_726": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_727": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_728": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_729": {
+          "type": "check"
+        },
+        "phase_730": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_731": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_732": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_733": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_734": {
+          "type": "check"
+        },
+        "phase_735": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_736": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_737": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_738": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_739": {
+          "type": "check"
+        },
+        "phase_740": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_741": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_742": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_743": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_744": {
+          "type": "check"
+        },
+        "phase_745": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_746": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_747": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_748": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_749": {
+          "type": "check"
+        },
+        "phase_750": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_751": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_752": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_753": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_754": {
+          "type": "check"
+        },
+        "phase_755": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_756": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_757": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_758": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_759": {
+          "type": "check"
+        },
+        "phase_760": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_761": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_762": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_763": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_764": {
+          "type": "check"
+        },
+        "phase_765": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_766": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_767": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_768": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_769": {
+          "type": "check"
+        },
+        "phase_770": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_771": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_772": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_773": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_774": {
+          "type": "check"
+        },
+        "phase_775": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_776": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_777": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_778": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 10
+        },
+        "phase_779": {
+          "type": "check"
+        },
+        "phase_780": {
+          "V_V": 0.8,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_781": {
+          "type": "check"
+        },
+        "phase_782": {
+          "V_V": 0.82,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_783": {
+          "type": "check"
+        },
+        "phase_784": {
+          "V_V": 0.84,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_785": {
+          "type": "check"
+        },
+        "phase_786": {
+          "V_V": 0.86,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_787": {
+          "type": "check"
+        },
+        "phase_788": {
+          "V_V": 0.88,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_789": {
+          "type": "check"
+        },
+        "phase_790": {
+          "V_V": 0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_791": {
+          "type": "check"
+        },
+        "phase_792": {
+          "V_V": 0.92,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_793": {
+          "type": "check"
+        },
+        "phase_794": {
+          "V_V": 0.94,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_795": {
+          "type": "check"
+        },
+        "phase_796": {
+          "V_V": 0.96,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_797": {
+          "type": "check"
+        },
+        "phase_798": {
+          "V_V": 0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_799": {
+          "type": "check"
+        },
+        "phase_800": {
+          "V_V": 1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_801": {
+          "type": "check"
+        },
+        "phase_802": {
+          "V_V": 1.02,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_803": {
+          "type": "check"
+        },
+        "phase_804": {
+          "V_V": 1.04,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_805": {
+          "type": "check"
+        },
+        "phase_806": {
+          "V_V": 1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_807": {
+          "type": "check"
+        },
+        "phase_808": {
+          "V_V": 1.08,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_809": {
+          "type": "check"
+        },
+        "phase_810": {
+          "V_V": 1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_811": {
+          "type": "check"
+        },
+        "phase_812": {
+          "V_V": 1.12,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_813": {
+          "type": "check"
+        },
+        "phase_814": {
+          "V_V": 1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_815": {
+          "type": "check"
+        },
+        "phase_816": {
+          "V_V": 1.16,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_817": {
+          "type": "check"
+        },
+        "phase_818": {
+          "V_V": 1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_819": {
+          "type": "check"
+        },
+        "phase_820": {
+          "V_V": 1.2,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_821": {
+          "type": "check"
+        },
+        "phase_822": {
+          "V_V": 1.25,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_823": {
+          "type": "check"
+        },
+        "phase_824": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_825": {
+          "type": "check"
+        },
+        "phase_826": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 5
+        },
+        "phase_827": {
+          "type": "check"
+        },
+        "phase_828": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_829": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_830": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_831": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 10
+        },
+        "phase_832": {
+          "type": "check"
+        },
+        "phase_833": {
+          "V_V": 0.8,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_834": {
+          "type": "check"
+        },
+        "phase_835": {
+          "V_V": 0.82,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_836": {
+          "type": "check"
+        },
+        "phase_837": {
+          "V_V": 0.84,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_838": {
+          "type": "check"
+        },
+        "phase_839": {
+          "V_V": 0.86,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_840": {
+          "type": "check"
+        },
+        "phase_841": {
+          "V_V": 0.88,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_842": {
+          "type": "check"
+        },
+        "phase_843": {
+          "V_V": 0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_844": {
+          "type": "check"
+        },
+        "phase_845": {
+          "V_V": 0.92,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_846": {
+          "type": "check"
+        },
+        "phase_847": {
+          "V_V": 0.94,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_848": {
+          "type": "check"
+        },
+        "phase_849": {
+          "V_V": 0.96,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_850": {
+          "type": "check"
+        },
+        "phase_851": {
+          "V_V": 0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_852": {
+          "type": "check"
+        },
+        "phase_853": {
+          "V_V": 1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_854": {
+          "type": "check"
+        },
+        "phase_855": {
+          "V_V": 1.02,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_856": {
+          "type": "check"
+        },
+        "phase_857": {
+          "V_V": 1.04,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_858": {
+          "type": "check"
+        },
+        "phase_859": {
+          "V_V": 1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_860": {
+          "type": "check"
+        },
+        "phase_861": {
+          "V_V": 1.08,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_862": {
+          "type": "check"
+        },
+        "phase_863": {
+          "V_V": 1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_864": {
+          "type": "check"
+        },
+        "phase_865": {
+          "V_V": 1.12,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_866": {
+          "type": "check"
+        },
+        "phase_867": {
+          "V_V": 1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_868": {
+          "type": "check"
+        },
+        "phase_869": {
+          "V_V": 1.16,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_870": {
+          "type": "check"
+        },
+        "phase_871": {
+          "V_V": 1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_872": {
+          "type": "check"
+        },
+        "phase_873": {
+          "V_V": 1.2,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_874": {
+          "type": "check"
+        },
+        "phase_875": {
+          "V_V": 1.25,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_876": {
+          "type": "check"
+        },
+        "phase_877": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_878": {
+          "type": "check"
+        },
+        "phase_879": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 5
+        },
+        "phase_880": {
+          "type": "check"
+        },
+        "phase_881": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_882": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_883": {
+          "V_V": -1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_884": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 10
+        },
+        "phase_885": {
+          "type": "check"
+        },
+        "phase_886": {
+          "V_V": 0.8,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_887": {
+          "type": "check"
+        },
+        "phase_888": {
+          "V_V": 0.82,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_889": {
+          "type": "check"
+        },
+        "phase_890": {
+          "V_V": 0.84,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_891": {
+          "type": "check"
+        },
+        "phase_892": {
+          "V_V": 0.86,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_893": {
+          "type": "check"
+        },
+        "phase_894": {
+          "V_V": 0.88,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_895": {
+          "type": "check"
+        },
+        "phase_896": {
+          "V_V": 0.9,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_897": {
+          "type": "check"
+        },
+        "phase_898": {
+          "V_V": 0.92,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_899": {
+          "type": "check"
+        },
+        "phase_900": {
+          "V_V": 0.94,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_901": {
+          "type": "check"
+        },
+        "phase_902": {
+          "V_V": 0.96,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_903": {
+          "type": "check"
+        },
+        "phase_904": {
+          "V_V": 0.98,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_905": {
+          "type": "check"
+        },
+        "phase_906": {
+          "V_V": 1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_907": {
+          "type": "check"
+        },
+        "phase_908": {
+          "V_V": 1.02,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_909": {
+          "type": "check"
+        },
+        "phase_910": {
+          "V_V": 1.04,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_911": {
+          "type": "check"
+        },
+        "phase_912": {
+          "V_V": 1.06,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_913": {
+          "type": "check"
+        },
+        "phase_914": {
+          "V_V": 1.08,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_915": {
+          "type": "check"
+        },
+        "phase_916": {
+          "V_V": 1.1,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_917": {
+          "type": "check"
+        },
+        "phase_918": {
+          "V_V": 1.12,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_919": {
+          "type": "check"
+        },
+        "phase_920": {
+          "V_V": 1.14,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_921": {
+          "type": "check"
+        },
+        "phase_922": {
+          "V_V": 1.16,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_923": {
+          "type": "check"
+        },
+        "phase_924": {
+          "V_V": 1.18,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_925": {
+          "type": "check"
+        },
+        "phase_926": {
+          "V_V": 1.2,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_927": {
+          "type": "check"
+        },
+        "phase_928": {
+          "V_V": 1.25,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_929": {
+          "type": "check"
+        },
+        "phase_930": {
+          "V_V": 1.3,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 2
+        },
+        "phase_931": {
+          "type": "check"
+        },
+        "phase_932": {
+          "V_V": -0.01,
+          "window_s": 20,
+          "settle_s": 0.5,
+          "v_min": null,
+          "v_max": null,
+          "type": "hold",
+          "duration_s": 5
+        },
+        "phase_933": {
+          "type": "check"
+        }
+      },
+      "compliance_A": 0.105,
+      "label": "write",
+      "stop_after_hits": 50,
+      "short_ohm": 8,
+      "short_points": 3,
+      "open_ohm": 1.0E+6,
+      "open_s": 5,
+      "budget_s": 3000
+    }
+  }
+}

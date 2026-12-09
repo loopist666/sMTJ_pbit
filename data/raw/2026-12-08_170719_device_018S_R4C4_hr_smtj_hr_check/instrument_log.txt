@@ -1,0 +1,47 @@
+[2026-12-08 17:07:19.231] INFO   Run directory created: C:\Agent_assist_project\4200_agent_assisted_testing\users\zhengliang_lin\data\raw\2026-12-08_170719_device_018S_R4C4_hr_smtj_hr_check
+[2026-12-08 17:07:19.563] INFO   Instrument lock claimed: C:\Agent_assist_project\4200_agent_assisted_testing\data\instrument_lock.json
+[2026-12-08 17:07:19.567] INFO   Opening TCP socket 169.254.66.232:5230 ...
+[2026-12-08 17:07:21.493] INFO   KXCI session opened on 169.254.66.232:5230.
+[2026-12-08 17:07:21.508] CMD    >> BC
+[2026-12-08 17:07:21.562] CMD    << ACK
+[2026-12-08 17:07:21.567] CMD    >> *RST
+[2026-12-08 17:07:21.979] CMD    << ACK
+[2026-12-08 17:07:21.982] CMD    ?? *IDN?
+[2026-12-08 17:07:22.008] CMD    << KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+[2026-12-08 17:07:22.011] INFO   Instrument identity: KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+[2026-12-08 17:07:22.189] INFO   Test "smtj_hr_check" started (run_id = 2026-12-08_170719_device_018S_R4C4_hr_smtj_hr_check).
+[2026-12-08 17:07:22.206] INFO   smtj segment 1 check_full (check, check) V +0.000 V compliance 1e-05 A
+[2026-12-08 17:07:22.255] INFO   Configuring for mode "read": path = smu, SMU compliance = 1e-05 A
+[2026-12-08 17:07:22.259] CMD    >> US
+[2026-12-08 17:07:22.430] CMD    << ACK
+[2026-12-08 17:07:22.431] INFO   Device path: smu.
+[2026-12-08 17:07:22.433] INFO   Compliance set to 1e-05 A on SMU1.
+[2026-12-08 17:07:22.474] CMD    >> DV1, 1, -0.05, 1e-05
+[2026-12-08 17:07:22.643] CMD    << ACK
+[2026-12-08 17:07:22.643] INFO   Output ON (SMU1).
+[2026-12-08 17:07:22.682] CMD    ?? TI1
+[2026-12-08 17:07:22.770] CMD    << CAI-9.999901E-06
+[2026-12-08 17:07:22.775] CMD    ?? TI1
+[2026-12-08 17:07:22.849] CMD    << CAI-9.999893E-06
+[2026-12-08 17:07:22.851] CMD    ?? TI1
+[2026-12-08 17:07:22.926] CMD    << CAI-9.999892E-06
+[2026-12-08 17:07:22.971] WARN   Compliance hit at -0.0500 V in mode "read" (|I| = 1e-05 A, limit 1e-05 A). Consecutive: 1.
+[2026-12-08 17:07:22.980] CMD    >> DV1, 1, 0, 1e-05
+[2026-12-08 17:07:23.004] CMD    << ACK
+[2026-12-08 17:07:23.081] SAFETY EMERGENCY SHUTDOWN: SAFETY: resistance 5000 Ohm is below cfg.safety.min_resistance = 1e+04 Ohm (suspected permanent short / probe contact fault).
+[2026-12-08 17:07:23.114] CMD    >> US  << ACK
+[2026-12-08 17:07:23.128] CMD    >> DV1, 1, 0, 1e-05  << ACK
+[2026-12-08 17:07:23.144] CMD    >> DV1  << ACK
+[2026-12-08 17:07:23.191] CMD    >> US  << ACK
+[2026-12-08 17:07:23.207] CMD    >> DV1, 1, 0, 1e-05  << ACK
+[2026-12-08 17:07:23.222] CMD    >> DV1  << ACK
+[2026-12-08 17:07:23.224] INFO   Outputs set to 0 V and disabled.
+[2026-12-08 17:07:23.380] CMD    >> US  << ACK
+[2026-12-08 17:07:23.409] CMD    >> DV1, 1, 0, 1e-05  << ACK
+[2026-12-08 17:07:23.425] CMD    >> DV1  << ACK
+[2026-12-08 17:07:23.426] INFO   Outputs set to 0 V and disabled.
+[2026-12-08 17:07:23.441] CMD    >> US  << ACK
+[2026-12-08 17:07:23.457] CMD    >> DV1, 1, 0, 1e-05  << ACK
+[2026-12-08 17:07:23.472] CMD    >> DV1  << ACK
+[2026-12-08 17:07:23.473] INFO   Outputs set to 0 V and disabled.
+[2026-12-08 17:07:23.475] INFO   Disconnecting. Commands sent: 21, pulses applied: 0, compliance hits: 1, elapsed: 4.1 s.

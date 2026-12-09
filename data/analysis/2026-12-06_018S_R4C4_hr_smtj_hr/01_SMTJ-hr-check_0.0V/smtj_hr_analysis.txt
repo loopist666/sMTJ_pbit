@@ -1,0 +1,6 @@
+run 2026-12-06_233645_device_018S_R4C4_hr_smtj_hr_check: plan hr_check, status aborted (contact check open at -0.050 V: I = -2.62e-09 A, R = 1.91e+07 Ohm. OPEN CIRCUIT: |I| = 2.62e-09 A at -0.050 V is below 1e-08 A. Check the probe landing, the cabling and the device. DO NOT apply a high voltage.); 1 of 1 segments reached, 1 readings, 0 decisions
+stop in segment 1 check_full: contact check open at -0.050 V: I = -2.62e-09 A, R = 1.91e+07 Ohm. OPEN CIRCUIT: |I| = 2.62e-09 A at -0.050 V is below 1e-08 A. Check the probe landing, the cabling and the device. DO NOT apply a high voltage.
+offset: no 0 V rest readings (offset taken as 0)
+check (full ladder): contact -0.050 V, I -2.623 nA, R 19.06 MOhm (open); offset 0 nA
+SMTJ VERDICT identity FAIL (full ladder): R(-0.1 V) missing; R(-1.0 V) missing; R(+1.0 V) missing
+holds: no hold with >= 3 readings

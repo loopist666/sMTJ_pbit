@@ -1,0 +1,42 @@
+2026-12-09_041358_device_018S_R4C5_pbit_pbit_test: 9185 samples (9083 at bias, 65 reads), 63 holds, 721 s
+phases: 1 check, 6 hold, 7 check, 8 hold, 9 check, 13 hold, 14 check, 15 hold, 16 check, 17 prepare, 20 hold, 21 check, 22 hold, 23 check, 24 prepare, 27 hold, 28 check, 29 hold, 30 check, 31 prepare, 34 hold, 35 check, 36 hold, 37 check, 38 prepare, 41 hold, 42 check, 43 hold, 44 check, 45 prepare, 48 hold, 49 check, 50 hold, 51 check, 52 prepare, 55 hold, 56 check, 57 hold, 58 check, 59 prepare, 62 hold, 63 check, 64 hold, 65 check, 66 prepare, 69 hold, 70 check, 71 hold, 72 check, 73 prepare, 76 hold, 77 check, 78 hold, 79 check, 80 prepare, 83 hold, 84 check, 85 hold, 86 check, 87 prepare, 90 hold, 91 check, 92 hold, 93 check, 94 prepare, 97 hold, 98 check, 99 hold, 100 check, 101 prepare, 104 hold, 105 check, 106 hold, 107 check, 108 prepare, 111 hold, 112 check, 113 hold, 114 check, 115 prepare, 118 hold, 119 check, 120 hold, 121 check, 122 prepare, 125 hold, 126 check, 127 hold, 128 check
+reads at -0.01 V: first 61.18 Ohm, last 110.8 Ohm, range 61.18 to 111.5 Ohm (65 reads)
+levels: no switching hold with its own levels
+switching holds: 0 of 63
+HMM check (analyze_it_levels) on hold #63: K = 1, P_high(|I|) = NaN (1 - P_hiR = NaN), rate 0 /s, mean dwells [NaN] s BIC preferred 2 levels, reduced to 1 (separation < 4 sigma or weight < 0.01)
+hold #1 -0.0100 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #2 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #3 -1.1800 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #4 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #6 -1.2400 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #7 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #9 -1.1200 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #10 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #12 -1.3000 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #13 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #16 -1.0600 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #17 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #19 -1.1200 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #20 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #23 -1.0600 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #24 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #26 -1.2400 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #27 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #30 -1.1800 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #31 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #34 -0.0100 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #35 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #38 -1.3000 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #39 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #43 -1.0600 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #44 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #46 -1.1200 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #47 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #50 -0.0100 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #51 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #53 -1.2400 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #54 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #57 -1.1800 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #58 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #62 -1.3000 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #63 -0.0100 V, 30 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz

@@ -1,0 +1,5 @@
+hold_index,phase_index,phase_type,round_index,bias_V,t_start_s,duration_s,n_points,K,levels_source,R_low_Ohm,R_high_Ohm,sep_sigma,p_hiR,n_trans,n_gradual,rate_LH_hz,rate_HL_hz,rate_LH_raw_hz,rate_HL_raw_hz,dwell_low_mean_s,dwell_high_mean_s,n_dwell_low,n_dwell_high,frac_out,switching
+1,2,hold,0,1.2,1.2457117,3.0125765,31,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+2,4,hold,0,1.2,5.4324124,3.0417987,32,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+3,6,hold,0,1.2,9.6271094,3.0203374,32,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+4,8,hold,0,1.2,13.7942398,3.0618062,31,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0

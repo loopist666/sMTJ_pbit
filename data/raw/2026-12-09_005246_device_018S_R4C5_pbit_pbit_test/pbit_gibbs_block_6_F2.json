@@ -1,0 +1,1 @@
+{"name":"F2","phase_index":6,"n":2,"J":[[0,1],[1,0]],"h":[0,0],"beta":1,"V50_V":1.0544,"w_V":0.0334,"set_V":1.2,"set_s":5,"reset_s":2,"reset_sign":-1,"v_lo":0.904,"v_hi":1.204,"n_sweeps":40,"order":"sequential","m0":[1,-1],"theta":0.15,"r_pre_max_Ohm":60,"settle_s":0.5,"seed":51}

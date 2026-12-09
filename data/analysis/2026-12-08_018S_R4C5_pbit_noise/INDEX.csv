@@ -1,0 +1,4 @@
+no,folder,kind,V,n_runs,run_ids,time,verdict,reason
+1,01_PBIT_0.1V,PBIT,0.100,1,"2026-12-08_183618_device_018S_R4C5_pbit_pbit_test",2026-12-08 18:38:39,pass,""
+2,02_PBIT_0.3V,PBIT,0.300,1,"2026-12-08_190413_device_018S_R4C5_pbit_pbit_test",2026-12-08 19:17:54,pass,""
+3,03_PBIT_1.6V,PBIT,1.600,1,"2026-12-08_191803_device_018S_R4C5_pbit_pbit_test",2026-12-08 19:36:33,STOP,"stop criterion: kit abort at +1.600 V: Compliance hit 50 times in a row during mode 'read' (limit cfg.safety.max_compliance_hits = 50)."

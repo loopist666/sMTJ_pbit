@@ -1,0 +1,63 @@
+GEN 7a (stair): 181 holds (181 hold phases, 0 prepare steps), 183 reads, 0 samples not ok, 0 compliance hits, max |I| 58.5 mA, last sample at 661 s
+GEN reads: first 41.43 Ohm, last 42.22 Ohm, range 36.69..105.20 Ohm
+PREP rec: 1 in plan, 0 acted (0 steps), read after the last step <= 50.2 Ohm: 0 of 0, median NaN Ohm; last-step bias none
+PREP set: 1 in plan, 0 acted (0 steps), read after the last step <= 44.7 Ohm: 0 of 0, median NaN Ohm; last-step bias none
+STAIR loop 1 RESET up -0.90 V: start 41.59 Ohm, step ratios [0.99 1 0.998 1], final 41.12 Ohm, R at bias end [27.6 27.6 27.6 27.6] Ohm, cumulative index NaN
+STAIR loop 1 RESET up -0.98 V: start 41.12 Ohm, step ratios [1.006 1.006 1.003 1.007], final 42.07 Ohm, R at bias end [26.5 26.6 26.7 26.8] Ohm, cumulative index NaN
+STAIR loop 1 RESET up -1.06 V: start 42.07 Ohm, step ratios [1.072 1.043 1.021 1.015], final 48.72 Ohm, R at bias end [26.3 26.8 27 27.2] Ohm, cumulative index 0.37
+STAIR loop 1 RESET up -1.10 V: start 48.72 Ohm, step ratios [1.036 1.023 1.015 1.015], final 53.16 Ohm, R at bias end [26.9 27.2 27.4 27.5] Ohm, cumulative index 0.50
+STAIR loop 1 RESET up -1.14 V: start 53.16 Ohm, step ratios [1.035 1.023 1.021 1.019], final 58.59 Ohm, R at bias end [27.1 27.3 27.5 27.6] Ohm, cumulative index 0.60
+STAIR loop 1 RESET up -1.18 V: start 58.59 Ohm, step ratios [1.045 1.03 1.017 1.023], final 65.58 Ohm, R at bias end [27.3 27.5 27.7 27.9] Ohm, cumulative index 0.52
+STAIR loop 1 RESET up -1.22 V: start 65.58 Ohm, step ratios [1.059 1.04 1.026 1.019], final 75.45 Ohm, R at bias end [27.6 27.9 28.2 28.4] Ohm, cumulative index 0.49
+STAIR loop 1 RESET up -1.26 V: start 75.45 Ohm, step ratios [1.065 1.045 1.028 1.005], final 86.78 Ohm, R at bias end [28.1 28.4 28.8 28.8] Ohm, cumulative index 0.41
+STAIR loop 1 RESET up -1.30 V: start 86.78 Ohm, step ratios [1.044 1.043 1.027 1.021], final 99.09 Ohm, R at bias end [28.4 28.8 29.1 29.4] Ohm, cumulative index 0.69
+STAIR loop 1 RESET back -1.10 V: start 99.09 Ohm, step ratios [0.987 0.998 0.998 1.007], final 98.07 Ohm, R at bias end [34.8 34.8 34.8 34.9] Ohm, cumulative index NaN
+STAIR loop 1 RESET back -0.98 V: start 98.07 Ohm, step ratios [0.991 1.003 0.997 0.999], final 97.21 Ohm, R at bias end [38.9 39 39 39] Ohm, cumulative index NaN
+STAIR loop 1 SET up +0.90 V: start 101.05 Ohm, step ratios [0.819 0.887 1.016 1.018], final 75.95 Ohm, R at bias end [39.5 38 37.4 37.7] Ohm, cumulative index 0.14
+STAIR loop 1 SET up +0.95 V: start 75.95 Ohm, step ratios [0.998 1.019 1.024 1.019], final 80.68 Ohm, R at bias end [36.2 36.6 37 37.4] Ohm, cumulative index NaN
+STAIR loop 1 SET up +1.00 V: start 80.68 Ohm, step ratios [1.017 1.016 1.028 1.014], final 86.84 Ohm, R at bias end [36.2 36.7 37.2 37.6] Ohm, cumulative index NaN
+STAIR loop 1 SET up +1.05 V: start 86.84 Ohm, step ratios [0.994 1.012 1.01 1.011], final 89.16 Ohm, R at bias end [36.2 36.6 37 37.4] Ohm, cumulative index NaN
+STAIR loop 1 SET up +1.10 V: start 89.16 Ohm, step ratios [0.978 1.009 1.018 1.012], final 90.63 Ohm, R at bias end [35.8 36.3 36.8 37.3] Ohm, cumulative index -0.58
+STAIR loop 1 SET up +1.15 V: start 90.63 Ohm, step ratios [0.975 0.983 0.499 0.974], final 42.26 Ohm, R at bias end [35.7 35.5 27 26.4] Ohm, cumulative index 9.62
+STAIR loop 1 SET up +1.20 V: start 42.26 Ohm, step ratios [0.97 0.988 0.992 0.995], final 39.97 Ohm, R at bias end [25.3 25 24.9 24.8] Ohm, cumulative index 0.28
+STAIR loop 1 SET up +1.25 V: start 39.97 Ohm, step ratios [0.979 0.989 0.991 0.994], final 38.13 Ohm, R at bias end [23.9 23.7 23.6 23.5] Ohm, cumulative index 0.42
+STAIR loop 1 SET up +1.30 V: start 38.13 Ohm, step ratios [0.981 0.989 0.995 0.996], final 36.69 Ohm, R at bias end [22.6 22.4 22.3 22.2] Ohm, cumulative index NaN
+STAIR loop 1 SET back +1.10 V: start 36.69 Ohm, step ratios [1.004 1.002 1.003 1], final 37.04 Ohm, R at bias end [24.3 24.4 24.4 24.4] Ohm, cumulative index NaN
+STAIR loop 1 SET back +1.00 V: start 37.04 Ohm, step ratios [1.004 1 1.002 1.001], final 37.30 Ohm, R at bias end [25.6 25.6 25.6 25.6] Ohm, cumulative index NaN
+STAIR loop 2 RESET up -0.90 V: start 37.99 Ohm, step ratios [0.986 0.997 0.998 0.997], final 37.18 Ohm, R at bias end [25.7 25.7 25.7 25.7] Ohm, cumulative index NaN
+STAIR loop 2 RESET up -0.98 V: start 37.18 Ohm, step ratios [0.995 0.997 1 0.999], final 36.86 Ohm, R at bias end [24.6 24.6 24.6 24.6] Ohm, cumulative index NaN
+STAIR loop 2 RESET up -1.06 V: start 36.86 Ohm, step ratios [1.004 1.012 1.008 1.009], final 38.10 Ohm, R at bias end [23.8 24 24.1 24.2] Ohm, cumulative index NaN
+STAIR loop 2 RESET up -1.10 V: start 38.10 Ohm, step ratios [1.029 1.06 1.033 1.03], final 44.19 Ohm, R at bias end [24 24.6 24.9 25.3] Ohm, cumulative index 1.41
+STAIR loop 2 RESET up -1.14 V: start 44.19 Ohm, step ratios [1.072 1.065 1.025 1.035], final 53.52 Ohm, R at bias end [25.3 25.9 26.2 26.5] Ohm, cumulative index 0.59
+STAIR loop 2 RESET up -1.18 V: start 53.52 Ohm, step ratios [1.066 1.03 1.033 1.03], final 62.50 Ohm, R at bias end [26.3 26.6 26.8 27.1] Ohm, cumulative index 0.48
+STAIR loop 2 RESET up -1.22 V: start 62.50 Ohm, step ratios [1.073 1.048 1.037 1.033], final 75.27 Ohm, R at bias end [26.9 27.4 27.7 28] Ohm, cumulative index 0.54
+STAIR loop 2 RESET up -1.26 V: start 75.27 Ohm, step ratios [1.09 1.047 1.04 1.032], final 92.14 Ohm, R at bias end [27.9 28.4 28.9 29.3] Ohm, cumulative index 0.45
+STAIR loop 2 RESET up -1.30 V: start 92.14 Ohm, step ratios [1.056 1.041 1.024 1.006], final 104.28 Ohm, R at bias end [28.9 29.4 29.7 29.9] Ohm, cumulative index 0.43
+STAIR loop 2 RESET back -1.10 V: start 104.28 Ohm, step ratios [0.976 1.006 0.997 0.995], final 101.56 Ohm, R at bias end [35.5 35.5 35.6 35.5] Ohm, cumulative index 0.03
+STAIR loop 2 RESET back -0.98 V: start 101.56 Ohm, step ratios [0.997 1.002 0.998 0.996], final 100.87 Ohm, R at bias end [39.8 39.8 39.8 39.8] Ohm, cumulative index NaN
+STAIR loop 2 SET up +0.90 V: start 105.20 Ohm, step ratios [0.805 0.972 0.979 1.025], final 82.67 Ohm, R at bias end [40.3 39.7 39.4 39.5] Ohm, cumulative index 0.04
+STAIR loop 2 SET up +0.95 V: start 82.67 Ohm, step ratios [1.065 1.009 1.013 1.024], final 92.14 Ohm, R at bias end [38.5 38.8 39.2 39.7] Ohm, cumulative index 0.24
+STAIR loop 2 SET up +1.00 V: start 92.14 Ohm, step ratios [1.015 1.017 1.021 1.016], final 98.62 Ohm, R at bias end [38.3 38.8 39.3 39.7] Ohm, cumulative index NaN
+STAIR loop 2 SET up +1.05 V: start 98.62 Ohm, step ratios [0.979 1.002 1.015 1.013], final 99.53 Ohm, R at bias end [38 38.4 38.8 39.2] Ohm, cumulative index -0.48
+STAIR loop 2 SET up +1.10 V: start 99.53 Ohm, step ratios [0.513 1.037 1.052 1.055], final 58.73 Ohm, R at bias end [29.5 29.5 30 30.7] Ohm, cumulative index -0.07
+STAIR loop 2 SET up +1.15 V: start 58.73 Ohm, step ratios [1.013 0.967 0.977 0.982], final 55.19 Ohm, R at bias end [29.8 29.6 29.4 29.2] Ohm, cumulative index NaN
+STAIR loop 2 SET up +1.20 V: start 55.19 Ohm, step ratios [0.944 0.973 0.982 0.989], final 49.25 Ohm, R at bias end [27.7 27.4 27.2 27.1] Ohm, cumulative index 0.33
+STAIR loop 2 SET up +1.25 V: start 49.25 Ohm, step ratios [0.952 0.976 0.98 0.988], final 44.27 Ohm, R at bias end [25.8 25.5 25.2 25.1] Ohm, cumulative index 0.39
+STAIR loop 2 SET up +1.30 V: start 44.27 Ohm, step ratios [0.956 0.982 0.986 0.991], final 40.62 Ohm, R at bias end [23.9 23.6 23.4 23.3] Ohm, cumulative index 0.31
+STAIR loop 2 SET back +1.10 V: start 40.62 Ohm, step ratios [1.008 1.003 1.001 1.003], final 41.21 Ohm, R at bias end [25.7 25.7 25.8 25.8] Ohm, cumulative index NaN
+STAIR loop 2 SET back +1.00 V: start 41.21 Ohm, step ratios [1.003 1.001 1.002 1.001], final 41.50 Ohm, R at bias end [27.2 27.2 27.2 27.3] Ohm, cumulative index NaN
+STAIR read hold 1 (loop 0, after SET-verify): 41.46 Ohm, drift +0.343 % over 10 s, detrended noise 0.0323 %, lag-1 0.61, max step 0.072 %, steps 0
+STAIR read hold 2 (loop 1, after RESET back): 97.92 Ohm, drift +3.107 % over 20 s, detrended noise 0.1168 %, lag-1 0.69, max step 0.549 %, steps 1
+STAIR read hold 3 (loop 1, after SET back): 37.45 Ohm, drift +1.467 % over 20 s, detrended noise 0.0761 %, lag-1 0.93, max step 0.088 %, steps 0
+STAIR read hold 4 (loop 2, after RESET back): 101.72 Ohm, drift +3.316 % over 20 s, detrended noise 0.3198 %, lag-1 0.86, max step 0.947 %, steps 3
+STAIR read hold 5 (loop 2, after SET back): 41.68 Ohm, drift +1.341 % over 20 s, detrended noise 0.0572 %, lag-1 0.87, max step 0.086 %, steps 0
+STAIR loop 1 RESET up: V [-0.9 -0.98 -1.06 -1.1 -1.14 -1.18 -1.22 -1.26 -1.3] -> final [41.1 42.1 48.7 53.2 58.6 65.6 75.5 86.8 99.1] Ohm; first-step ratio [0.99 1.006 1.072 1.036 1.035 1.045 1.059 1.065 1.044]; mean later step [0.999 1.006 1.026 1.018 1.021 1.023 1.028 1.026 1.03]; cumulative index median 0.50; segment change +138.2 %
+STAIR loop 1 RESET back: V [-1.1 -0.98] -> final [98.1 97.2] Ohm; first-step ratio [0.987 0.991]; mean later step [1.001 1]; cumulative index median NaN; segment change -1.9 % -> one-sided (keeps the high-|V| state)
+STAIR loop 1 SET up: V [0.9 0.95 1 1.05 1.1 1.15 1.2 1.25 1.3] -> final [75.9 80.7 86.8 89.2 90.6 42.3 40 38.1 36.7] Ohm; first-step ratio [0.819 0.998 1.017 0.994 0.978 0.975 0.97 0.979 0.981]; mean later step [0.972 1.021 1.019 1.011 1.013 0.782 0.992 0.991 0.994]; cumulative index median 0.28; segment change -63.7 %
+STAIR loop 1 SET back: V [1.1 1] -> final [37 37.3] Ohm; first-step ratio [1.004 1.004]; mean later step [1.002 1.001]; cumulative index median NaN; segment change +1.7 % -> one-sided (keeps the high-V state)
+STAIR loop 2 RESET up: V [-0.9 -0.98 -1.06 -1.1 -1.14 -1.18 -1.22 -1.26 -1.3] -> final [37.2 36.9 38.1 44.2 53.5 62.5 75.3 92.1 104.3] Ohm; first-step ratio [0.986 0.995 1.004 1.029 1.072 1.066 1.073 1.09 1.056]; mean later step [0.998 0.999 1.01 1.041 1.042 1.031 1.039 1.039 1.023]; cumulative index median 0.51; segment change +174.5 %
+STAIR loop 2 RESET back: V [-1.1 -0.98] -> final [101.6 100.9] Ohm; first-step ratio [0.976 0.997]; mean later step [0.999 0.999]; cumulative index median 0.03; segment change -3.3 % -> two-sided (R falls at lower |V|)
+STAIR loop 2 SET up: V [0.9 0.95 1 1.05 1.1 1.15 1.2 1.25 1.3] -> final [82.7 92.1 98.6 99.5 58.7 55.2 49.3 44.3 40.6] Ohm; first-step ratio [0.805 1.065 1.015 0.979 0.513 1.013 0.944 0.952 0.956]; mean later step [0.992 1.015 1.018 1.01 1.048 0.975 0.981 0.981 0.986]; cumulative index median 0.24; segment change -61.4 %
+STAIR loop 2 SET back: V [1.1 1] -> final [41.2 41.5] Ohm; first-step ratio [1.008 1.003]; mean later step [1.002 1.002]; cumulative index median NaN; segment change +2.2 % -> one-sided (keeps the high-V state)
+STAIR loop 2 vs loop 1 final R (22 levels): ratio median 1.057, range 0.648..1.306, r 0.913 -> shifted
+STAIR read holds (5): R [41.5 97.9 37.4 101.7 41.7] Ohm, drift [0.343 3.107 1.467 3.316 1.341] %, noise median 0.0761 %, holds with steps 2

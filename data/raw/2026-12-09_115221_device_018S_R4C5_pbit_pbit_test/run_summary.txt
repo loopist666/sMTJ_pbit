@@ -1,0 +1,56 @@
+RUN SUMMARY
+===========
+
+test_name      : pbit_test
+run_id         : 2026-12-09_115221_device_018S_R4C5_pbit_pbit_test
+device_id      : 018S_R4C5_pbit
+started        : 2026-12-09T11:52:21
+finished       : 2026-12-09T12:08:42
+elapsed_s      : 975.10
+status         : completed
+rows_written   : 10944
+
+INSTRUMENT
+identity       : KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+resource       : 169.254.66.232:5230
+simulated      : 0
+dry_run        : 0
+channel        : SMU1
+commands sent  : 12183
+pulses applied : 0
+compliance hits: 0
+aborted        : 0
+
+KEY PARAMETERS
+read_voltage_V    : -0.0100
+read_averages     : 3
+verify_delay_s    : 0.1
+dc_compliance_A   : 0.105
+pulse_compliance_A: 0.105
+max_abs_voltage_V : 1.5
+max_abs_current_A : 0.135
+
+RESULTS
+phases                : check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok prepare:ready hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok prepare:ready hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok prepare:ready hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok prepare:ready hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok prepare:ready hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok prepare:ready hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok prepare:ready hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok prepare:ready hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok prepare:ready hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok prepare:not_ready
+V_found_V             : NaN
+V50_V                 : NaN
+w_V                   : NaN
+V_track_end_V         : NaN
+n_points              : 10944
+n_holds               : 148
+n_gibbs               : 0
+stop_kind             : 
+stop_reason           : 
+vmax_V                : 1.5
+seed                  : 1.52081e+09
+R_read_first_Ohm      : 40.5777
+R_read_final_Ohm      : 38.6434
+ref_low_Ohm           : NaN
+ref_high_Ohm          : NaN
+compliance_A          : 0.105
+budget_s              : 2877
+est_s                 : 2534
+duration_s            : 970.807
+sim_V50_end_V         : NaN
+sim_Rb_end_Ohm        : NaN
+sim_jumps             : NaN

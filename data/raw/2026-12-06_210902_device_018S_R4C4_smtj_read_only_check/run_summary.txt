@@ -1,0 +1,36 @@
+RUN SUMMARY
+===========
+
+test_name      : read_only_check
+run_id         : 2026-12-06_210902_device_018S_R4C4_smtj_read_only_check
+device_id      : 018S_R4C4_smtj
+started        : 2026-12-06T21:09:02
+finished       : 2026-12-06T21:09:05
+elapsed_s      : 2.81
+status         : failed
+reason         : OPEN CIRCUIT: |I| = 3.55e-08 A at -0.010 V is below 1e-06 A. Check the probe landing, the cabling and the device. DO NOT apply a high voltage.
+rows_written   : <unknown>
+
+INSTRUMENT
+identity       : KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+resource       : 169.254.66.232:5230
+simulated      : 0
+dry_run        : 0
+channel        : SMU1
+commands sent  : 12
+pulses applied : 0
+compliance hits: 0
+aborted        : 0
+
+KEY PARAMETERS
+read_voltage_V    : -0.0100
+read_averages     : 3
+verify_delay_s    : 0.1
+dc_compliance_A   : 0.001
+pulse_compliance_A: 0.001
+max_abs_voltage_V : 5
+max_abs_current_A : 0.135
+
+RESULTS
+contact_verdict       : open
+contact_current_A     : -3.55426e-08

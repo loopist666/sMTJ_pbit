@@ -1,0 +1,5 @@
+Plan stage_check: contact check (-10 mV, 1 mA) and resistance ladder to -1 V and +1 V
+ceiling 1.05 V | max compliance 105 mA | ramp 0.10 V per step (one reading per step), step down to 0 V | est 0.3 min | budget 2.5 min
+stop rules (|V| >= 0.05 V): |R| < 12 Ohm on 3 readings | R < 0 on 3 | R > 1000 Ohm for 5 s | 3 compliance hits in a row | 3 bad status in a row | |I| > 1 mA at 0 V on 3 readings in a row | kit abort | budget
+  # kind   label                      role       tag             V  dur_s      comp  details
+  1 check  check_full                 check                 +0.000    NaN      1 mA  contact -0.010 V at 1 mA, then ladder [-0.01 -0.02 -0.05 -0.1 -0.2 -0.5 -1 0.05 0.1 0.2 0.5 1] V, 10 readings each, compliance 3 x I_expected (~21 s)

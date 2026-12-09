@@ -1,0 +1,16 @@
+hold_index,phase_index,phase_type,round_index,bias_V,t_start_s,duration_s,n_points,K,levels_source,R_low_Ohm,R_high_Ohm,sep_sigma,p_hiR,n_trans,n_gradual,rate_LH_hz,rate_HL_hz,rate_LH_raw_hz,rate_HL_raw_hz,dwell_low_mean_s,dwell_high_mean_s,n_dwell_low,n_dwell_high,frac_out,switching
+1,2,hold,0,-1.3,1.2565552,2.0455511,22,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+2,4,hold,0,-1.3,4.469181,2.0494484,22,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+3,6,hold,0,-1.3,7.6939973,2.0293397,22,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+4,8,hold,0,-0.01,10.8780446,10.0105755,132,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+5,10,hold,0,1.1,22.215419,2.0183209,22,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+6,12,hold,0,-0.01,25.3783129,30.0441979,413,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+7,14,hold,0,-1.3,56.68784,2.0176718,22,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+8,16,hold,0,-1.3,59.9097728,2.007929,22,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+9,18,hold,0,-1.3,63.0785534,2.0134021,22,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+10,20,hold,0,-0.01,66.2743209,10.0007521,132,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+11,22,prepare,0,1.3,77.5323087,2.0319235,21,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+12,22,prepare,0,1.35,80.2027348,2.0179085,21,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+13,22,prepare,0,1.4,82.8341395,2.06293100000001,23,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+14,22,prepare,0,1.45,85.5217308,2.0403384,22,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0
+15,22,prepare,0,1.5,88.1781147,2.0265412,22,1,none,NaN,NaN,NaN,NaN,0,0,NaN,NaN,NaN,NaN,NaN,NaN,0,0,NaN,0

@@ -1,0 +1,45 @@
+RUN SUMMARY
+===========
+
+test_name      : smtj_stage_check
+run_id         : 2026-12-08_171537_device_018S_R4C5_smtj_smtj_stage_check
+device_id      : 018S_R4C5_smtj
+started        : 2026-12-08T17:15:37
+finished       : 2026-12-08T17:16:00
+elapsed_s      : 21.55
+status         : aborted
+reason         : 3 compliance hits in a row at +1.000 V (|I| = 0.01592 A, compliance 0.01592 A)
+rows_written   : 156
+
+INSTRUMENT
+identity       : KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+resource       : 169.254.66.232:5230
+simulated      : 0
+dry_run        : 0
+channel        : SMU1
+commands sent  : 228
+pulses applied : 0
+compliance hits: 3
+aborted        : 0
+
+KEY PARAMETERS
+read_voltage_V    : -0.0100
+read_averages     : 3
+verify_delay_s    : 0.1
+dc_compliance_A   : 0.001
+pulse_compliance_A: 0.001
+max_abs_voltage_V : 1.05
+max_abs_current_A : 0.135
+
+RESULTS
+plan                  : stage_check
+n_segments_planned    : 1
+n_segments_done       : 1
+n_readings            : 156
+n_decisions           : 0
+max_abs_V             : 1
+est_s                 : 20.54
+budget_s              : 150.81
+stopped               : 1
+stop_kind             : safety
+stop_reason           : 3 compliance hits in a row at +1.000 V (|I| = 0.01592 A, compliance 0.01592 A)

@@ -1,0 +1,5 @@
+P12D TAG 12a: R_cal 91.88 Ohm; D ready 5/5, V_D median 1.4 V, R_v median 36.95 Ohm; R_std(k = 1) median 37.63 Ohm (n 5); state model V_h 1.128 V at 49.82 Ohm, shift per +10% R_std 0.0203 V (p 1.9e-08); no-state V_h 1.129 V, w 0.146 V (n 45); label programmable curve (D write resets the state, sawtooth, curve follows the state)
+P12D TAG 12a2: R_cal 74.47 Ohm; D ready 5/5, V_D median 1.45 V, R_v median 34.56 Ohm; R_std(k = 1) median 38.91 Ohm (n 5); state model V_h 1.031 V at 54.06 Ohm, shift per +10% R_std 0.0284 V (p 6.5e-06); no-state V_h 1.023 V, w 0.239 V (n 45); label programmable curve (D write resets the state, sawtooth, curve follows the state)
+P12D RUNDIFF no-state V_h per tag [1.129 1.023] V (spread 0.107 V); one common curve vs one curve per tag: LR p 9.6e-05 (p >= 0.05: the tags agree)
+P12D POOL n 90: state model V_h 1.088 V at R_std 51.9 Ohm, w 0.177 V, shift per +10% R_std 0.021 V (LR p 3.6e-08); no-state V_h 1.088 V, w 0.182 V
+P12D LABEL D write works + curve follows state (loose: D ready >= 60% over all tags; state LR p < 0.05 over all tags; RUNDIFF p >= 0.05); D ready 10/10 over 2 tags

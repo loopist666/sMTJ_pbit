@@ -1,0 +1,30 @@
+GEN 10a2: 560 holds, 374 reads, 0 samples not ok, 0 compliance hits, max |I| 62.3 mA, last sample at 1750 s
+GEN reads: first 37.07 Ohm, last 36.79 Ohm, range 33.38..106.53 Ohm
+SEQ planned PPUPPPDPPPUPPPDPPP (14 probes, 2 D, 2 U), 18 units with data
+PRB 1 (block 0, pos 1, after -): start 37.1, R0 89.6 Ohm (drift +8.75 %), dip 0.627, V_on +0.80 V, V_rd +0.80 V (hold 1), V_rdc +0.80 V, V_abr none (t_sw NaN s, jump NaN %, events 0), last ramp read 35.5, final 36.3 Ohm (drift +1.30 %), max |I| 56.1 mA
+PRB 2 (block 0, pos 2, after -): start 36.3, R0 95.3 Ohm (drift +8.88 %), dip 1.034, V_on +0.84 V, V_rd +0.86 V (hold 4), V_rdc +0.86 V, V_abr +0.84 V (t_sw 1.51 s, jump -12 %, events 1), last ramp read 36.4, final 37.2 Ohm (drift +1.46 %), max |I| 55.5 mA
+UW 3 (block 1): read before 37.2 Ohm, after 98.0 Ohm (44 holds); R at bias first 26.7, last 41.5 Ohm; max |I| 43.2 mA
+PRB 4 (block 1, pos 1, after U): start 98.0, R0 102.5 Ohm (drift +9.08 %), dip 1.014, V_on +0.88 V, V_rd +0.88 V (hold 5), V_rdc +0.88 V, V_abr none (t_sw NaN s, jump NaN %, events 0), last ramp read 38.0, final 38.7 Ohm (drift +1.25 %), max |I| 54.1 mA
+PRB 5 (block 1, pos 2, after U): start 38.7, R0 98.8 Ohm (drift +7.33 %), dip 1.036, V_on +0.88 V, V_rd +0.90 V (hold 6), V_rdc +0.90 V, V_abr none (t_sw NaN s, jump NaN %, events 0), last ramp read 39.0, final 39.8 Ohm (drift +1.25 %), max |I| 53.6 mA
+PRB 6 (block 1, pos 3, after U): start 39.8, R0 96.6 Ohm (drift +8.77 %), dip 1.027, V_on +0.86 V, V_rd +0.92 V (hold 7), V_rdc +0.92 V, V_abr none (t_sw NaN s, jump NaN %, events 0), last ramp read 34.0, final 34.7 Ohm (drift +1.26 %), max |I| 60.2 mA
+DW 7 (block 2): read before 34.7 Ohm; reads after the SET holds first 33.4, median 34.1, last 33.7, min 33.4 Ohm (10 holds); abrupt drops 0 (median t_sw NaN s); R at bias at the end 21.0 Ohm; max |I| 62.3 mA
+PRB 8 (block 2, pos 1, after D): start 33.7, R0 71.8 Ohm (drift +11.38 %), dip 1.012, V_on +0.86 V, V_rd +0.88 V (hold 5), V_rdc +0.88 V, V_abr +0.86 V (t_sw 1.35 s, jump -14 %, events 1), last ramp read 33.9, final 34.8 Ohm (drift +1.46 %), max |I| 61.1 mA
+PRB 9 (block 2, pos 2, after D): start 34.8, R0 69.7 Ohm (drift +9.15 %), dip 1.029, V_on +0.92 V, V_rd +0.92 V (hold 7), V_rdc +0.92 V, V_abr +0.92 V (t_sw 1.37 s, jump -14 %, events 1), last ramp read 33.7, final 34.5 Ohm (drift +1.52 %), max |I| 61.1 mA
+PRB 10 (block 2, pos 3, after D): start 34.5, R0 65.1 Ohm (drift +9.04 %), dip 0.894, V_on +0.84 V, V_rd +1.00 V (hold 11), V_rdc +1.00 V, V_abr none (t_sw NaN s, jump NaN %, events 0), last ramp read 33.7, final 34.5 Ohm (drift +1.45 %), max |I| 61.1 mA
+UW 11 (block 3): read before 34.5 Ohm, after 84.8 Ohm (44 holds); R at bias first 24.2, last 37.7 Ohm; max |I| 47.0 mA
+PRB 12 (block 3, pos 1, after U): start 84.8, R0 88.5 Ohm (drift +8.78 %), dip 1.040, V_on +0.92 V, V_rd +0.92 V (hold 7), V_rdc +0.92 V, V_abr +0.92 V (t_sw 1.40 s, jump -19 %, events 1), last ramp read 34.0, final 34.8 Ohm (drift +1.42 %), max |I| 60.7 mA
+PRB 13 (block 3, pos 2, after U): start 34.8, R0 66.6 Ohm (drift +8.46 %), dip 1.039, V_on +0.88 V, V_rd +1.06 V (hold 14), V_rdc +1.06 V, V_abr none (t_sw NaN s, jump NaN %, events 0), last ramp read 34.3, final 35.1 Ohm (drift +1.57 %), max |I| 60.5 mA
+PRB 14 (block 3, pos 3, after U): start 35.1, R0 70.9 Ohm (drift +8.19 %), dip 1.042, V_on +0.92 V, V_rd +1.02 V (hold 12), V_rdc +1.02 V, V_abr none (t_sw NaN s, jump NaN %, events 0), last ramp read 34.3, final 35.1 Ohm (drift +1.48 %), max |I| 60.5 mA
+DW 15 (block 4): read before 35.1 Ohm; reads after the SET holds first 33.9, median 34.1, last 34.3, min 33.9 Ohm (10 holds); abrupt drops 0 (median t_sw NaN s); R at bias at the end 21.2 Ohm; max |I| 61.5 mA
+PRB 16 (block 4, pos 1, after D): start 34.3, R0 72.4 Ohm (drift +11.35 %), dip 1.032, V_on +0.96 V, V_rd +1.06 V (hold 14), V_rdc +1.06 V, V_abr none (t_sw NaN s, jump NaN %, events 0), last ramp read 35.0, final 35.8 Ohm (drift +1.52 %), max |I| 60.3 mA
+PRB 17 (block 4, pos 2, after D): start 35.8, R0 68.9 Ohm (drift +10.27 %), dip 0.824, V_on +0.80 V, V_rd +1.16 V (hold 19), V_rdc +1.16 V, V_abr +0.80 V (t_sw 1.23 s, jump -9 %, events 1), last ramp read 35.7, final 36.6 Ohm (drift +1.43 %), max |I| 59.4 mA
+PRB 18 (block 4, pos 3, after D): start 36.6, R0 72.2 Ohm (drift +9.73 %), dip 1.026, V_on +0.94 V, V_rd +1.14 V (hold 18), V_rdc +1.14 V, V_abr none (t_sw NaN s, jump NaN %, events 0), last ramp read 36.0, final 36.8 Ohm (drift +1.34 %), max |I| 59.2 mA
+EFF 1 (U, unit 3): pre probe 2 V_rdc +0.86 V R_fin 37.2 Ohm; post1 4 V_rdc +0.88 V R_fin 38.7 Ohm; post3 6 V_rdc +0.92 V R_fin 34.7 Ohm; dV1 +0.02 V, dV3 +0.06 V, dR1 +4.0 %, dR3 -6.8 %, dR0 +7.5 %, relax +0.020 V/probe -> none
+EFF 2 (D, unit 7): pre probe 6 V_rdc +0.92 V R_fin 34.7 Ohm; post1 8 V_rdc +0.88 V R_fin 34.8 Ohm; post3 10 V_rdc +1.00 V R_fin 34.5 Ohm; dV1 -0.04 V, dV3 +0.08 V, dR1 +0.3 %, dR3 -0.6 %, dR0 -25.7 %, relax +0.060 V/probe -> none
+EFF 3 (U, unit 11): pre probe 10 V_rdc +1.00 V R_fin 34.5 Ohm; post1 12 V_rdc +0.92 V R_fin 34.8 Ohm; post3 14 V_rdc +1.02 V R_fin 35.1 Ohm; dV1 -0.08 V, dV3 +0.02 V, dR1 +0.8 %, dR3 +1.7 %, dR0 +36.0 %, relax +0.050 V/probe -> down
+EFF 4 (D, unit 15): pre probe 14 V_rdc +1.02 V R_fin 35.1 Ohm; post1 16 V_rdc +1.06 V R_fin 35.8 Ohm; post3 18 V_rdc +1.14 V R_fin 36.8 Ohm; dV1 +0.04 V, dV3 +0.12 V, dR1 +2.2 %, dR3 +4.9 %, dR0 +2.2 %, relax +0.040 V/probe -> none
+WRITE D: 2 writes, labels down 0 / none 2 / up 0 / mixed 0 / n/a 0; median dV1 +0.00 V, dV3 +0.10 V, dR1 +1.2 %, dR3 +2.2 %
+WRITE U: 2 writes, labels down 1 / none 1 / up 0 / mixed 0 / n/a 0; median dV1 -0.03 V, dV3 +0.04 V, dR1 +2.4 %, dR3 -2.6 %
+SEP post1 V_rdc after D [0.88 1.06] V, after U [0.88 0.92] V: separation (median U - median D) -0.07 V, gap (min U - max D) -0.18 V; post1 final read after D [34.8 35.8], after U [38.7 34.8] Ohm: separation +1.4, gap -1.1 Ohm
+RELAX V_rdc slope over the probes after a write: after D median +0.050 V/probe (2 writes), after U median +0.035 V/probe (2 writes)
+TREND per unit over the probes: R0 -2.16 % (p 0.0035), final read -0.25 % (p 0.28), V_rdc +0.0181 V (p 1.8e-06)

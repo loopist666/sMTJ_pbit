@@ -1,0 +1,43 @@
+[2026-12-06 23:36:45.628] INFO   Run directory created: C:\Agent_assist_project\4200_agent_assisted_testing\users\zhengliang_lin\data\raw\2026-12-06_233645_device_018S_R4C4_hr_smtj_hr_check
+[2026-12-06 23:36:45.764] INFO   Instrument lock claimed: C:\Agent_assist_project\4200_agent_assisted_testing\data\instrument_lock.json
+[2026-12-06 23:36:45.770] INFO   Opening TCP socket 169.254.66.232:5230 ...
+[2026-12-06 23:36:46.482] INFO   KXCI session opened on 169.254.66.232:5230.
+[2026-12-06 23:36:46.490] CMD    >> BC
+[2026-12-06 23:36:46.550] CMD    << ACK
+[2026-12-06 23:36:46.555] CMD    >> *RST
+[2026-12-06 23:36:46.957] CMD    << ACK
+[2026-12-06 23:36:46.960] CMD    ?? *IDN?
+[2026-12-06 23:36:46.985] CMD    << KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+[2026-12-06 23:36:46.988] INFO   Instrument identity: KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+[2026-12-06 23:36:47.158] INFO   Test "smtj_hr_check" started (run_id = 2026-12-06_233645_device_018S_R4C4_hr_smtj_hr_check).
+[2026-12-06 23:36:47.176] INFO   smtj segment 1 check_full (check, check) V +0.000 V compliance 1e-05 A
+[2026-12-06 23:36:47.181] INFO   Configuring for mode "read": path = smu, SMU compliance = 1e-05 A
+[2026-12-06 23:36:47.185] CMD    >> US
+[2026-12-06 23:36:47.345] CMD    << ACK
+[2026-12-06 23:36:47.346] INFO   Device path: smu.
+[2026-12-06 23:36:47.348] INFO   Compliance set to 1e-05 A on SMU1.
+[2026-12-06 23:36:47.358] CMD    >> DV1, 1, -0.05, 1e-05
+[2026-12-06 23:36:47.513] CMD    << ACK
+[2026-12-06 23:36:47.514] INFO   Output ON (SMU1).
+[2026-12-06 23:36:47.522] CMD    ?? TI1
+[2026-12-06 23:36:47.829] CMD    << NAI-2.622071E-09
+[2026-12-06 23:36:47.834] CMD    ?? TI1
+[2026-12-06 23:36:47.922] CMD    << NAI-2.624016E-09
+[2026-12-06 23:36:47.923] CMD    ?? TI1
+[2026-12-06 23:36:48.002] CMD    << NAI-2.294995E-09
+[2026-12-06 23:36:48.014] CMD    >> DV1, 1, 0, 1e-05
+[2026-12-06 23:36:48.144] CMD    << ACK
+[2026-12-06 23:36:48.159] SAFETY OPEN CIRCUIT: |I| = 2.62e-09 A at -0.050 V is below 1e-08 A. Check the probe landing, the cabling and the device. DO NOT apply a high voltage.
+[2026-12-06 23:36:48.221] CMD    >> US  << ACK
+[2026-12-06 23:36:48.235] CMD    >> DV1, 1, 0, 1e-05  << ACK
+[2026-12-06 23:36:48.251] CMD    >> DV1  << ACK
+[2026-12-06 23:36:48.253] INFO   Outputs set to 0 V and disabled.
+[2026-12-06 23:36:49.845] CMD    >> US  << ACK
+[2026-12-06 23:36:49.874] CMD    >> DV1, 1, 0, 1e-05  << ACK
+[2026-12-06 23:36:49.889] CMD    >> DV1  << ACK
+[2026-12-06 23:36:49.891] INFO   Outputs set to 0 V and disabled.
+[2026-12-06 23:36:49.905] CMD    >> US  << ACK
+[2026-12-06 23:36:49.920] CMD    >> DV1, 1, 0, 1e-05  << ACK
+[2026-12-06 23:36:49.936] CMD    >> DV1  << ACK
+[2026-12-06 23:36:49.937] INFO   Outputs set to 0 V and disabled.
+[2026-12-06 23:36:49.939] INFO   Disconnecting. Commands sent: 18, pulses applied: 0, compliance hits: 0, elapsed: 4.3 s.

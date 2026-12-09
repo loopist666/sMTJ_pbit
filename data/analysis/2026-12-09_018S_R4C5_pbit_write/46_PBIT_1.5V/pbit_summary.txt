@@ -1,0 +1,10 @@
+2026-12-09_114644_device_018S_R4C5_pbit_pbit_test: 378 samples (362 at bias, 11 reads), 9 holds, 36 s
+phases: 1 check, 2 hold, 3 check, 4 hold, 5 check, 6 hold, 7 check, 8 hold, 9 check, 10 prepare
+reads at -0.01 V: first 44.76 Ohm, last 37.75 Ohm, range 36.2 to 54.41 Ohm (11 reads)
+levels: no switching hold with its own levels
+switching holds: 0 of 9
+HMM check (analyze_it_levels) on hold #4: K = 1, P_high(|I|) = NaN (1 - P_hiR = NaN), rate 0 /s, mean dwells [NaN] s BIC preferred 2 levels, reduced to 1 (separation < 4 sigma or weight < 0.01)
+hold #1 -1.3000 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #2 -1.3000 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #3 -1.3000 V, 2 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz
+hold #4 -0.0100 V, 10 s: P_hiR NaN, 0 transitions, rates NaN / NaN Hz

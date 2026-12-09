@@ -1,0 +1,10 @@
+phase_index,phase_type,round_index,hold_index,bias_V,duration_s,n_points,R_low_Ohm,R_high_Ohm,levels_source,p_hiR,n_up,n_down,n_gradual,t_low_s,t_high_s,rate_LH_raw_hz,rate_HL_raw_hz,rate_LH_hz,rate_HL_hz,dwell_low_mean_s,dwell_high_mean_s,n_dwell_low,n_dwell_high,frac_out,frac_between,n_stepwise,n_modes,switching,read_R_Ohm,outcome
+2,hold,0,1,-1.3,2.0658048999999998,22,,,none,,0,0,0,0,0,,,,,,,0,0,,,0,1,0,,done
+4,hold,0,2,-1.3,2.0284446000000003,22,,,none,,0,0,0,0,0,,,,,,,0,0,,,0,1,0,,done
+6,hold,0,3,-1.3,2.0234604000000003,22,,,none,,0,0,0,0,0,,,,,,,0,0,,,0,1,0,,done
+8,hold,0,4,-0.01,10.034061299999998,130,,,none,,0,0,0,0,0,,,,,,,0,0,,,0,1,0,,done
+10,prepare,0,5,1.3,2.0639444000000005,23,,,none,,0,0,0,0,0,,,,,,,0,0,,,0,1,0,43.874322004617774,next
+10,prepare,0,6,1.3500000000000001,2.0466728999999972,22,,,none,,0,0,0,0,0,,,,,,,0,0,,,0,1,0,44.919846149526947,next
+10,prepare,0,7,1.3999999999999999,2.0293260000000011,22,,,none,,0,0,0,0,0,,,,,,,0,0,,,0,1,0,45.144760058986144,next
+10,prepare,0,8,1.45,2.0372439000000035,21,,,none,,0,0,0,0,0,,,,,,,0,0,,,0,1,0,42.866316248820105,next
+10,prepare,0,9,1.5,2.0644999000000013,23,,,none,,0,0,0,0,0,,,,,,,0,0,,,0,1,0,36.198217093015302,next

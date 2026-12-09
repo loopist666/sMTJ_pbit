@@ -1,0 +1,39 @@
+LEVELS by repetition (read after writing, Ohm)
+|V| 0.00: cyc [1  11  15] start [61.18 65.64 65.16] after [61.24 68.47 68.17]
+|V| 1.06: cyc [6   8  13] start [64.32 64.21 63.33] after [73.57 71.39 68.71]
+|V| 1.12: cyc [4   7  14] start [64.30 65.25 65.22] after [80.48 81.03 77.36]
+|V| 1.18: cyc [2  10  17] start [61.36 65.17 65.85] after [77.15 89.02 90.38]
+|V| 1.24: cyc [3   9  16] start [61.28 64.94 66.08] after [89.27 97.07 98.58]
+|V| 1.30: cyc [5  12  18] start [63.79 64.87 63.44] after [102.18 106.05 105.39]
+reps 2-3: mean [68.3  70.0  79.2  89.7  97.8 105.7] Ohm, SD [0.22 1.90 2.59 0.97 1.07 0.47], adjacent d' [1.3 4.0 5.4 8.0 9.6]
+rep 1 minus mean(reps 2-3): [-7.1   3.5   1.3 -12.6  -8.6  -3.5] Ohm
+ratio after/start per level (mean of 3): [1.030 1.113 1.227 1.332 1.481 1.633]
+
+READ HOLDS: y = R(t)/R(1 s) - 1, fit over t >= 1 s
+cyc  1 |V| 0.00: R0 61.25, drift +0.38 %, 0.318 %/decade (resid SD 0.056 %; linear-t resid SD 0.058 %), 5 s reached 42 % of the drift, spikes up 0 down 10, skew -2.26
+cyc  2 |V| 1.18: R0 77.46, drift +2.01 %, 1.243 %/decade (resid SD 0.148 %; linear-t resid SD 0.254 %), 5 s reached 56 % of the drift, spikes up 0 down 17, skew -3.37
+cyc  3 |V| 1.24: R0 90.03, drift +2.74 %, 1.564 %/decade (resid SD 0.114 %; linear-t resid SD 0.223 %), 5 s reached 59 % of the drift, spikes up 0 down 12, skew -3.37
+cyc  4 |V| 1.12: R0 81.05, drift +2.11 %, 1.222 %/decade (resid SD 0.103 %; linear-t resid SD 0.208 %), 5 s reached 57 % of the drift, spikes up 0 down 8, skew -3.26
+cyc  5 |V| 1.30: R0 103.89, drift +3.28 %, 1.944 %/decade (resid SD 0.205 %; linear-t resid SD 0.322 %), 5 s reached 59 % of the drift, spikes up 0 down 9, skew -2.57
+cyc  6 |V| 1.06: R0 73.97, drift +1.85 %, 1.050 %/decade (resid SD 0.088 %; linear-t resid SD 0.171 %), 5 s reached 57 % of the drift, spikes up 0 down 11, skew -3.51
+cyc  7 |V| 1.12: R0 81.67, drift +2.05 %, 1.271 %/decade (resid SD 0.171 %; linear-t resid SD 0.222 %), 5 s reached 30 % of the drift, spikes up 2 down 13, skew -1.99
+cyc  8 |V| 1.06: R0 71.86, drift +1.60 %, 0.970 %/decade (resid SD 0.082 %; linear-t resid SD 0.138 %), 5 s reached 58 % of the drift, spikes up 0 down 2, skew -0.53
+cyc  9 |V| 1.24: R0 98.15, drift +2.74 %, 1.905 %/decade (resid SD 0.272 %; linear-t resid SD 0.352 %), 5 s reached 50 % of the drift, spikes up 2 down 0, skew 0.77
+cyc 10 |V| 1.18: R0 89.82, drift +2.68 %, 1.556 %/decade (resid SD 0.125 %; linear-t resid SD 0.255 %), 5 s reached 60 % of the drift, spikes up 0 down 0, skew -0.51
+cyc 11 |V| 0.00: R0 68.55, drift +0.80 %, 0.493 %/decade (resid SD 0.061 %; linear-t resid SD 0.088 %), 5 s reached 56 % of the drift, spikes up 0 down 2, skew -0.98
+cyc 12 |V| 1.30: R0 107.35, drift +3.82 %, 2.145 %/decade (resid SD 0.234 %; linear-t resid SD 0.354 %), 5 s reached 60 % of the drift, spikes up 1 down 3, skew -1.12
+cyc 13 |V| 1.06: R0 69.09, drift +2.15 %, 1.263 %/decade (resid SD 0.129 %; linear-t resid SD 0.247 %), 5 s reached 62 % of the drift, spikes up 5 down 6, skew 0.76
+cyc 14 |V| 1.12: R0 77.82, drift +1.86 %, 0.939 %/decade (resid SD 0.138 %; linear-t resid SD 0.184 %), 5 s reached 56 % of the drift, spikes up 0 down 0, skew 0.00
+cyc 15 |V| 0.00: R0 68.14, drift +0.75 %, 0.485 %/decade (resid SD 0.091 %; linear-t resid SD 0.126 %), 5 s reached 46 % of the drift, spikes up 0 down 1, skew -0.74
+cyc 16 |V| 1.24: R0 98.85, drift +2.55 %, 1.363 %/decade (resid SD 0.205 %; linear-t resid SD 0.263 %), 5 s reached 67 % of the drift, spikes up 0 down 4, skew -0.90
+cyc 17 |V| 1.18: R0 91.23, drift +2.41 %, 1.414 %/decade (resid SD 0.212 %; linear-t resid SD 0.279 %), 5 s reached 52 % of the drift, spikes up 0 down 2, skew -0.99
+cyc 18 |V| 1.30: R0 106.65, drift +3.92 %, 2.524 %/decade (resid SD 0.249 %; linear-t resid SD 0.355 %), 5 s reached 46 % of the drift, spikes up 3 down 6, skew -0.85
+
+per level (median over 3 holds): |V| | drift % | %/decade | log resid SD | lin resid SD | 5 s fraction % | spikes up | down
+0.00 | +0.75 | 0.485 | 0.061 | 0.088 | 46 | 0 | 13
+1.06 | +1.85 | 1.050 | 0.088 | 0.171 | 58 | 5 | 19
+1.12 | +2.05 | 1.222 | 0.138 | 0.208 | 56 | 2 | 21
+1.18 | +2.41 | 1.414 | 0.148 | 0.255 | 56 | 0 | 19
+1.24 | +2.74 | 1.564 | 0.205 | 0.263 | 59 | 2 | 16
+1.30 | +3.82 | 2.145 | 0.234 | 0.354 | 59 | 4 | 18
+all: log-t better than linear-t in 18 of 18 holds; spikes up 13, down 106

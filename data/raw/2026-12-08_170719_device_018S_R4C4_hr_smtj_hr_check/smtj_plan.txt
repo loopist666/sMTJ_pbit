@@ -1,0 +1,6 @@
+Plan hr_check: contact check (-50 mV, 10 uA) and ladder to -1 V / +1 V (alternating), 10 readings per point
+ceiling 1.05 V | max compliance 30 uA | ramp 0.10 V per step (one reading per step), step down to 0 V | est 0.3 min | budget 2.5 min
+stop rules (|V| >= 0.05 V): |R| < 20000 Ohm on 3 readings | R < 0 on 3 | R > 5e+06 Ohm for 5 s | 3 compliance hits in a row | 3 bad status in a row | |I| > 200 nA at 0 V on 3 readings in a row | kit abort | budget
+rule 7 (prep / write / reset holds): |R| < 70 % of the median of the first 5 hold readings on 3 readings in a row
+  # kind   label                      role       tag             V  dur_s      comp  details
+  1 check  check_full                 check                 +0.000    NaN     10 uA  contact -0.050 V at 10 uA, then ladder [-0.05 0.05 -0.1 0.1 -0.2 0.2 -0.5 0.5 -1 1] V, 10 readings each, compliance 3 x I_expected (at most 30 uA) (~18 s)

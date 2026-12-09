@@ -1,0 +1,8 @@
+Dataset : 55_PBIT_1.5V
+Filed   : 2026-12-09 12:16:53
+What    : p-bit test (run_pbit_test): phases check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> prepare -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> prepare -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check -> hold -> check, ceiling 1.500 V, compliance 0.105 A, read -0.01 V; outcome check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok prepare:not_ready; phase 22 prepare ended not_ready: read R = 39.46 Ohm after the last bias +1.500 V (band [20, 36] Ohm)
+Verdict : pass
+Run 1   : 2026-12-09_121516_device_018S_R4C5_pbit_pbit_test -> raw/
+          from C:\Agent_assist_project\4200_agent_assisted_testing\users\zhengliang_lin\data\raw\2026-12-09_121516_device_018S_R4C5_pbit_pbit_test
+Note    : raw/ and raw_c<k>/ are copies of the run directories without the .mat files
+          (they repeat the CSV and JSON contents); the master copies stay unchanged in data/raw.

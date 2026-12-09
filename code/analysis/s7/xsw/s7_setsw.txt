@@ -1,0 +1,43 @@
+7d SET: 100 holds/steps, 0 with abrupt events
+  +1.15 V: 80, events 0
+  +1.25 V: 20, events 0
+7d RESET: 100 holds/steps, 0 with abrupt events
+  -1.22 V: 20, events 0
+  -1.14 V: 60, events 0
+  -1.06 V: 20, events 0
+7c SET: 27 holds/steps, 0 with abrupt events
+  +1.15 V: 16, events 0
+  +1.20 V: 9, events 0
+  +1.25 V: 2, events 0
+7c RESET: 15 holds/steps, 0 with abrupt events
+  -1.30 V: 3, events 0
+  -1.24 V: 3, events 0
+  -1.18 V: 3, events 0
+  -1.12 V: 3, events 0
+  -1.06 V: 3, events 0
+7b SET: 29 holds/steps, 0 with abrupt events
+  +1.15 V: 23, events 0
+  +1.20 V: 6, events 0
+7b RESET: 24 holds/steps, 0 with abrupt events
+  -1.18 V: 12, events 0
+  -1.02 V: 12, events 0
+7a SET: 88 holds/steps, 2 with abrupt events
+  +0.90 V: 8, events 0
+  +0.95 V: 8, events 0
+  +1.00 V: 16, events 0
+  +1.05 V: 8, events 0
+  +1.10 V: 16, events 1; t_sw [0.96] s of [2.0] s; jump at bias [-18] %; read 100->51
+  +1.15 V: 8, events 1; t_sw [0.58] s of [2.1] s; jump at bias [-16] %; read 87->43
+  +1.20 V: 8, events 0
+  +1.25 V: 8, events 0
+  +1.30 V: 8, events 0
+7a RESET: 88 holds/steps, 0 with abrupt events
+  -1.30 V: 8, events 0
+  -1.26 V: 8, events 0
+  -1.22 V: 8, events 0
+  -1.18 V: 8, events 0
+  -1.14 V: 8, events 0
+  -1.10 V: 16, events 0
+  -1.06 V: 8, events 0
+  -0.98 V: 16, events 0
+  -0.90 V: 8, events 0

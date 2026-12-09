@@ -1,0 +1,6 @@
+2026-12-09_005246_device_018S_R4C5_pbit_pbit_test: 21539 samples (20570 at bias, 485 reads), 480 holds, 2267 s
+phases: 1 check, 2 gibbs, 3 check, 4 gibbs, 5 check, 6 gibbs, 7 check
+reads at -0.01 V: first 48.41 Ohm, last 70.37 Ohm, range 29.98 to 72.61 Ohm (485 reads)
+levels: no switching hold with its own levels
+switching holds: 0 of 480
+HMM check (analyze_it_levels) on hold #241: K = 1, P_high(|I|) = NaN (1 - P_hiR = NaN), rate 0 /s, mean dwells [NaN] s BIC preferred 2 levels, reduced to 1 (separation < 4 sigma or weight < 0.01)

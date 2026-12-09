@@ -1,0 +1,3 @@
+# Keep every file byte-for-byte as measured/written (no line-ending conversion),
+# so that data/SHA256SUMS stays valid on every checkout.
+* -text

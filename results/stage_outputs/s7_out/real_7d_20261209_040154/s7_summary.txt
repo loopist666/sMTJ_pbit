@@ -1,0 +1,13 @@
+GEN 7d (train): 200 holds (200 hold phases, 0 prepare steps), 202 reads, 0 samples not ok, 0 compliance hits, max |I| 46.0 mA, last sample at 642 s
+GEN reads: first 71.43 Ohm, last 76.91 Ohm, range 53.08..113.37 Ohm
+PREP rec: 1 in plan, 0 acted (0 steps), read after the last step <= 87.5 Ohm: 0 of 0, median NaN Ohm; last-step bias none
+PREP set: 1 in plan, 0 acted (0 steps), read after the last step <= 77.8 Ohm: 0 of 0, median NaN Ohm; last-step bias none
+TRAIN block 1 (+1.15 / -1.14 V): cycles 6-20 after RESET 91.14 +- 0.62 Ohm (CV 0.68 %, lag-1 0.95, trend +0.145 %/cycle p 2e-08), after SET 76.45 +- 0.80 Ohm (CV 1.05 %), RESET ratio median 1.193; cycles 1-5 after RESET [84.4 86.9 88.2 89.1 89.1] Ohm
+TRAIN block 2 (+1.15 / -1.06 V): cycles 6-20 after RESET 80.61 +- 0.49 Ohm (CV 0.61 %, lag-1 0.88, trend -0.130 %/cycle p 4.9e-08), after SET 75.13 +- 0.28 Ohm (CV 0.38 %), RESET ratio median 1.073; cycles 1-5 after RESET [85.2 83.8 83.1 82.6 81.8] Ohm
+TRAIN block 3 (+1.15 / -1.22 V): cycles 6-20 after RESET 111.67 +- 1.35 Ohm (CV 1.21 %, lag-1 0.95, trend +0.261 %/cycle p 7.3e-09), after SET 86.32 +- 1.43 Ohm (CV 1.66 %), RESET ratio median 1.295; cycles 1-5 after RESET [102 105 106.4 107 108.7] Ohm
+TRAIN block 4 (+1.25 / -1.14 V): cycles 6-20 after RESET 70.66 +- 4.06 Ohm (CV 5.74 %, lag-1 1.00, trend -1.269 %/cycle p 4.8e-14), after SET 57.53 +- 3.12 Ohm (CV 5.42 %), RESET ratio median 1.227; cycles 1-5 after RESET [90.9 86.8 84.1 82.2 80.4] Ohm
+TRAIN block 5 (+1.15 / -1.14 V): cycles 6-20 after RESET 73.65 +- 1.86 Ohm (CV 2.52 %, lag-1 0.99, trend +0.558 %/cycle p 1.9e-11), after SET 60.76 +- 1.64 Ohm (CV 2.71 %), RESET ratio median 1.212; cycles 1-5 after RESET [66.1 67.4 68.4 69.2 70] Ohm
+TRAIN stationary per block (+Vs/-Vr 1.15/1.14 1.15/1.06 1.15/1.22 1.25/1.14 1.15/1.14): after RESET [91.14 80.61 111.67 70.66 73.65] Ohm (CV % [0.68 0.61 1.21 5.74 2.52]), after SET [76.45 75.13 86.32 57.53 60.76] Ohm (CV % [1.05 0.38 1.66 5.42 2.71])
+TRAIN RESET side (+1.15 V): -Vr [1.06 1.14 1.22] V -> after RESET [80.61 91.14 111.67] Ohm, adjacent d' [18.9 19.59], monotonic 1 -> programmable
+TRAIN SET side: +1.25 vs +1.15 V (-1.14 V): after SET -24.8 % (d' -8.32, p 1.5e-13), after RESET -22.5 % (d' -7.06, p 7.9e-12)
+TRAIN repeat: block 5 vs block 1 (+1.15 / -1.14 V): after RESET -19.2 % (d' -12.64, p 3.1e-17), after SET -20.5 % (d' -12.13, p 3.4e-19) -> shifted

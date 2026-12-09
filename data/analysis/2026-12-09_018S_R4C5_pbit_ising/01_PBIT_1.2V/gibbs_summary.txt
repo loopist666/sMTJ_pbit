@@ -1,0 +1,25 @@
+GIBBS run C:\Agent_assist_project\4200_agent_assisted_testing\users\zhengliang_lin\data\raw\2026-12-09_005246_device_018S_R4C5_pbit_pbit_test
+GIBBS title: 018S R4C5 ising aba (real)
+GIBBS blocks: 3 (F1, AF, F2), burn-in 1 sweep(s), 200 simulated chains per baseline
+BLOCK F1 (phase 2): n 2, J [0 1;1 0], h [0 0], beta 1, V50 1.0544 V, w 0.0334 V, set +1.200 V, |V| in [0.904, 1.204] V, sequential, 40 of 40 sweeps
+BLOCK F1 updates: 80 (78 after the burn-in), valid 74, up 13, clipped 0
+BLOCK F1 states (measured / Boltzmann / calibrated / effective): dd 0.821 / 0.440 / 0.439 / 0.850 | ud 0.026 / 0.060 / 0.060 / 0.021 | du 0.000 / 0.060 / 0.060 / 0.021 | uu 0.154 / 0.440 / 0.441 / 0.107
+BLOCK F1 tvd: Boltzmann 0.380 (base95 0.316, p 0.015) near | calibrated 0.382 (0.292, p 0.010) near | effective 0.051 (0.295, p 0.816) match
+BLOCK F1 moments: <m1> -0.641 +- 0.245 (B +0.000, cal +0.003) | <m2> -0.692 +- 0.233 (B +0.000, cal +0.003) | <m1 m2> +0.949 +- 0.038 (B +0.762, cal +0.760)
+BLOCK AF (phase 4): n 2, J [0 -1;-1 0], h [0 0], beta 1, V50 1.0544 V, w 0.0334 V, set +1.200 V, |V| in [0.904, 1.204] V, sequential, 40 of 40 sweeps
+BLOCK AF updates: 80 (78 after the burn-in), valid 60, up 16, clipped 0
+BLOCK AF states (measured / Boltzmann / calibrated / effective): dd 0.333 / 0.060 / 0.060 / 0.442 | ud 0.667 / 0.440 / 0.440 / 0.275 | du 0.000 / 0.440 / 0.440 / 0.275 | uu 0.000 / 0.060 / 0.060 / 0.007
+BLOCK AF tvd: Boltzmann 0.500 (base95 0.295, p 0.005) near | calibrated 0.500 (0.295, p 0.005) near | effective 0.391 (0.237, p 0.010) near
+BLOCK AF moments: <m1> +0.333 +- 0.272 (B +0.000, cal +0.000) | <m2> -1.000 +- 0.000 (B +0.000, cal +0.000) | <m1 m2> -0.333 +- 0.272 (B -0.762, cal -0.760)
+BLOCK F2 (phase 6): n 2, J [0 1;1 0], h [0 0], beta 1, V50 1.0544 V, w 0.0334 V, set +1.200 V, |V| in [0.904, 1.204] V, sequential, 40 of 40 sweeps
+BLOCK F2 updates: 80 (78 after the burn-in), valid 8, up 0, clipped 0
+BLOCK F2 states (measured / Boltzmann / calibrated / effective): dd 1.000 / 0.440 / 0.439 / 0.645 | ud 0.000 / 0.060 / 0.060 / 0.038 | du 0.000 / 0.060 / 0.060 / 0.038 | uu 0.000 / 0.440 / 0.441 / 0.279
+BLOCK F2 tvd: Boltzmann 0.560 (base95 0.321, p 0.005) near | calibrated 0.561 (0.294, p 0.005) near | effective 0.355 (0.658, p 0.662) match
+BLOCK F2 moments: <m1> -1.000 +- 0.000 (B +0.000, cal +0.003) | <m2> -1.000 +- 0.000 (B +0.000, cal +0.003) | <m1 m2> +1.000 +- 0.000 (B +0.762, cal +0.760)
+PAIR F1 vs AF: G 45.47, df 2, p 1.34e-10 clear | d<mm> -1.282 (z -4.67)
+PAIR F1 vs F2: G 10.40, df 2, p 0.00553 clear | d<mm> +0.051 (z +1.35)
+PAIR AF vs F2: G 49.65, df 1, p 1.84e-12 clear | d<mm> +1.333 (z +4.90)
+PV F1: 0.988 V 1/60 0.017 [0.003, 0.089] cal 0.120 | 1.121 V 12/14 0.857 [0.601, 0.960] cal 0.880
+PV AF: 0.988 V 0/18 0.000 [0.000, 0.176] cal 0.120 | 1.121 V 16/42 0.381 [0.250, 0.532] cal 0.880
+PV F2: 0.988 V 0/8 0.000 [0.000, 0.324] cal 0.120
+PV all: 0.988 V 1/86 0.012 [0.002, 0.063] cal 0.120 | 1.121 V 28/56 0.500 [0.373, 0.627] cal 0.880

@@ -1,0 +1,56 @@
+RUN SUMMARY
+===========
+
+test_name      : pbit_test
+run_id         : 2026-12-09_121202_device_018S_R4C5_pbit_pbit_test
+device_id      : 018S_R4C5_pbit
+started        : 2026-12-09T12:12:02
+finished       : 2026-12-09T12:13:37
+elapsed_s      : 94.59
+status         : completed
+rows_written   : 1058
+
+INSTRUMENT
+identity       : KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+resource       : 169.254.66.232:5230
+simulated      : 0
+dry_run        : 0
+channel        : SMU1
+commands sent  : 1202
+pulses applied : 0
+compliance hits: 0
+aborted        : 0
+
+KEY PARAMETERS
+read_voltage_V    : -0.0100
+read_averages     : 3
+verify_delay_s    : 0.1
+dc_compliance_A   : 0.105
+pulse_compliance_A: 0.105
+max_abs_voltage_V : 1.5
+max_abs_current_A : 0.135
+
+RESULTS
+phases                : check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok hold:done check:ok prepare:not_ready
+V_found_V             : NaN
+V50_V                 : NaN
+w_V                   : NaN
+V_track_end_V         : NaN
+n_points              : 1058
+n_holds               : 15
+n_gibbs               : 0
+stop_kind             : 
+stop_reason           : 
+vmax_V                : 1.5
+seed                  : 1.52199e+09
+R_read_first_Ohm      : 41.0859
+R_read_final_Ohm      : 40.1272
+ref_low_Ohm           : NaN
+ref_high_Ohm          : NaN
+compliance_A          : 0.105
+budget_s              : 1696
+est_s                 : 746
+duration_s            : 91.5281
+sim_V50_end_V         : NaN
+sim_Rb_end_Ohm        : NaN
+sim_jumps             : NaN

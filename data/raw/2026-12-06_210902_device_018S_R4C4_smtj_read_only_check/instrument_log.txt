@@ -1,0 +1,41 @@
+[2026-12-06 21:09:02.788] INFO   Run directory created: C:\Agent_assist_project\4200_agent_assisted_testing\users\zhengliang_lin\data\raw\2026-12-06_210902_device_018S_R4C4_smtj_read_only_check
+[2026-12-06 21:09:02.943] INFO   Instrument lock claimed: C:\Agent_assist_project\4200_agent_assisted_testing\data\instrument_lock.json
+[2026-12-06 21:09:02.948] INFO   Opening TCP socket 169.254.66.232:5230 ...
+[2026-12-06 21:09:03.663] INFO   KXCI session opened on 169.254.66.232:5230.
+[2026-12-06 21:09:03.670] CMD    >> BC
+[2026-12-06 21:09:03.727] CMD    << ACK
+[2026-12-06 21:09:03.732] CMD    >> *RST
+[2026-12-06 21:09:04.142] CMD    << ACK
+[2026-12-06 21:09:04.145] CMD    ?? *IDN?
+[2026-12-06 21:09:04.172] CMD    << KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+[2026-12-06 21:09:04.174] INFO   Instrument identity: KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+[2026-12-06 21:09:04.182] INFO   Configuring for mode "read": path = smu, SMU compliance = 0.001 A
+[2026-12-06 21:09:04.186] CMD    >> US
+[2026-12-06 21:09:04.347] CMD    << ACK
+[2026-12-06 21:09:04.348] INFO   Device path: smu.
+[2026-12-06 21:09:04.350] INFO   Compliance set to 0.001 A on SMU1.
+[2026-12-06 21:09:04.362] CMD    >> DV1, 1, -0.01, 0.001
+[2026-12-06 21:09:04.529] CMD    << ACK
+[2026-12-06 21:09:04.530] INFO   Output ON (SMU1).
+[2026-12-06 21:09:04.541] CMD    ?? TI1
+[2026-12-06 21:09:05.059] CMD    << NAI-34.92178E-09
+[2026-12-06 21:09:05.064] CMD    ?? TI1
+[2026-12-06 21:09:05.154] CMD    << NAI-36.16333E-09
+[2026-12-06 21:09:05.155] CMD    ?? TI1
+[2026-12-06 21:09:05.234] CMD    << NAI-40.40916E-09
+[2026-12-06 21:09:05.250] CMD    >> DV1, 1, 0, 0.001
+[2026-12-06 21:09:05.390] CMD    << ACK
+[2026-12-06 21:09:05.407] SAFETY OPEN CIRCUIT: |I| = 3.55e-08 A at -0.010 V is below 1e-06 A. Check the probe landing, the cabling and the device. DO NOT apply a high voltage.
+[2026-12-06 21:09:05.453] CMD    >> US  << ACK
+[2026-12-06 21:09:05.482] CMD    >> DV1, 1, 0, 0.001  << ACK
+[2026-12-06 21:09:05.499] CMD    >> DV1  << ACK
+[2026-12-06 21:09:05.502] INFO   Outputs set to 0 V and disabled.
+[2026-12-06 21:09:05.981] CMD    >> US  << ACK
+[2026-12-06 21:09:06.011] CMD    >> DV1, 1, 0, 0.001  << ACK
+[2026-12-06 21:09:06.026] CMD    >> DV1  << ACK
+[2026-12-06 21:09:06.028] INFO   Outputs set to 0 V and disabled.
+[2026-12-06 21:09:06.043] CMD    >> US  << ACK
+[2026-12-06 21:09:06.058] CMD    >> DV1, 1, 0, 0.001  << ACK
+[2026-12-06 21:09:06.074] CMD    >> DV1  << ACK
+[2026-12-06 21:09:06.075] INFO   Outputs set to 0 V and disabled.
+[2026-12-06 21:09:06.078] INFO   Disconnecting. Commands sent: 18, pulses applied: 0, compliance hits: 0, elapsed: 3.3 s.

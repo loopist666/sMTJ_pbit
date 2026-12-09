@@ -1,0 +1,2 @@
+run 2026-12-08_170719_device_018S_R4C4_hr_smtj_hr_check: plan hr_check, status aborted (contact check: SAFETY: resistance 5000 Ohm is below cfg.safety.min_resistance = 1e+04 Ohm (suspected permanent short / probe contact fault).); 0 of 1 segments reached, 0 readings, 0 decisions
+stop in segment 1 check_full: contact check: SAFETY: resistance 5000 Ohm is below cfg.safety.min_resistance = 1e+04 Ohm (suspected permanent short / probe contact fault).

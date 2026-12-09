@@ -1,0 +1,16 @@
+POOL RUN 11a: R_cal 41.26 Ohm, 50 cycles, 50 with a test read; fit ok: n 50, switched 12; V50 1.163 V [1.113 1.210], w 0.0471 V [0.0021 0.0693]; separated between NaN and NaN V; empirical P = 1/2 near 1.125 V
+POOL RUN 11a2: R_cal 73.30 Ohm, 50 cycles, 50 with a test read; fit none: n 50, switched 0; V50 NaN V [NaN NaN], w NaN V [NaN NaN]; separated between NaN and NaN V; empirical P = 1/2 near NaN V
+POOL PERV +0.70 V: 11a 0 / 5, 11a2 0 / 5, pooled 0 / 10 (P 0.00 [0.00 0.28]), median q 1.012; Fisher p (runs 1 / 2) 1.000
+POOL PERV +0.80 V: 11a 0 / 5, 11a2 0 / 5, pooled 0 / 10 (P 0.00 [0.00 0.28]), median q 1.010; Fisher p (runs 1 / 2) 1.000
+POOL PERV +0.90 V: 11a 0 / 5, 11a2 0 / 5, pooled 0 / 10 (P 0.00 [0.00 0.28]), median q 0.999; Fisher p (runs 1 / 2) 1.000
+POOL PERV +0.95 V: 11a 0 / 5, 11a2 0 / 5, pooled 0 / 10 (P 0.00 [0.00 0.28]), median q 0.995; Fisher p (runs 1 / 2) 1.000
+POOL PERV +1.00 V: 11a 0 / 5, 11a2 0 / 5, pooled 0 / 10 (P 0.00 [0.00 0.28]), median q 0.993; Fisher p (runs 1 / 2) 1.000
+POOL PERV +1.05 V: 11a 0 / 5, 11a2 0 / 5, pooled 0 / 10 (P 0.00 [0.00 0.28]), median q 0.939; Fisher p (runs 1 / 2) 1.000
+POOL PERV +1.10 V: 11a 2 / 5, 11a2 0 / 5, pooled 2 / 10 (P 0.20 [0.06 0.51]), median q 0.955; Fisher p (runs 1 / 2) 0.444
+POOL PERV +1.15 V: 11a 3 / 5, 11a2 0 / 5, pooled 3 / 10 (P 0.30 [0.11 0.60]), median q 0.892; Fisher p (runs 1 / 2) 0.167
+POOL PERV +1.20 V: 11a 2 / 5, 11a2 0 / 5, pooled 2 / 10 (P 0.20 [0.06 0.51]), median q 0.878; Fisher p (runs 1 / 2) 0.444
+POOL PERV +1.30 V: 11a 5 / 5, 11a2 0 / 5, pooled 5 / 10 (P 0.50 [0.24 0.76]), median q 0.796; Fisher p (runs 1 / 2) 0.008
+POOL FIT ok: n 100, switched 12; V50 1.282 V [1.220 1.395], w 0.0814 V [0.0523 0.1302]; separated between NaN and NaN V; empirical P = 1/2 near 1.300 V
+POOL STATE V50 shift per +10 % R_std 0.0454 V (LR p 0.000, 100 cycles)
+POOL RUNDIFF V50(11a2) - V50(11a) 1.4628 V (LR p 0.000; common-curve label ok)
+POOL GRADED eta2(log q | V) 0.425 over 100 cycles; high branch 56 cycles

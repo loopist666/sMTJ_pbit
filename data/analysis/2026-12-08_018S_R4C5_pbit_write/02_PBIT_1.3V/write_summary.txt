@@ -1,0 +1,44 @@
+write report (mlw) of C:\Agent_assist_project\4200_agent_assisted_testing\users\zhengliang_lin\data\raw\2026-12-08_234334_device_018S_R4C5_pbit_pbit_test
+32 holds, 34 reads; class: up if R_post / R_pre > 1.150, down if < 0.870 (theta 0.15)
+hold   1 -1.300 V  10.0 s: n  119, hits   0, R at bias 29.92 -> 29.97 Ohm (x1.002), read 42.74 -> 79.37 Ohm (x1.857, class +1)
+hold   2 +0.900 V  10.0 s: n  119, hits   0, R at bias 58.7 -> 72.48 Ohm (x1.235), read 79.37 -> 124.4 Ohm (x1.567, class +1)
+hold   3 -1.300 V  10.1 s: n  119, hits   0, R at bias 36.25 -> 47.57 Ohm (x1.312), read 124.4 -> 127 Ohm (x1.021, class +0)
+hold   4 +1.100 V  10.0 s: n  119, hits   0, R at bias 32.8 -> 30.63 Ohm (x0.934), read 127 -> 41.96 Ohm (x0.330, class -1)
+hold   5 -1.300 V  10.0 s: n  119, hits   0, R at bias 51.96 -> 62.39 Ohm (x1.201), read 41.96 -> 35.18 Ohm (x0.838, class -1)
+hold   6 +1.000 V  10.0 s: n  119, hits   0, R at bias 28.75 -> 28.12 Ohm (x0.978), read 35.18 -> 38.74 Ohm (x1.101, class +0)
+hold   7 -1.300 V  10.0 s: n  119, hits   0, R at bias 26.4 -> 45.72 Ohm (x1.732), read 38.74 -> 158.7 Ohm (x4.096, class +1)
+hold   8 +1.200 V  10.0 s: n  119, hits   0, R at bias 28.43 -> 26.1 Ohm (x0.918), read 158.7 -> 36.35 Ohm (x0.229, class -1)
+hold   9 -1.300 V  10.0 s: n  119, hits   0, R at bias 42.27 -> 38.58 Ohm (x0.913), read 36.35 -> 127.5 Ohm (x3.508, class +1)
+hold  10 +1.200 V  10.0 s: n  118, hits   0, R at bias 27.73 -> 26.29 Ohm (x0.948), read 127.5 -> 36.59 Ohm (x0.287, class -1)
+hold  11 -1.300 V  10.1 s: n  118, hits   0, R at bias 37.91 -> 62.75 Ohm (x1.655), read 36.59 -> 216.5 Ohm (x5.919, class +1)
+hold  12 +1.000 V  10.0 s: n  119, hits   0, R at bias 31.33 -> 32.47 Ohm (x1.036), read 216.5 -> 42.53 Ohm (x0.196, class -1)
+hold  13 -1.300 V  10.1 s: n  119, hits   0, R at bias 20.92 -> 59.74 Ohm (x2.855), read 42.53 -> 202.9 Ohm (x4.771, class +1)
+hold  14 +0.900 V  10.0 s: n  118, hits   0, R at bias 99.43 -> 106.4 Ohm (x1.071), read 202.9 -> 243.7 Ohm (x1.201, class +1)
+hold  15 -1.300 V  10.0 s: n  118, hits   0, R at bias 47.79 -> 29.89 Ohm (x0.625), read 243.7 -> 91.58 Ohm (x0.376, class -1)
+hold  16 +1.100 V  10.0 s: n  119, hits   0, R at bias 25.84 -> 27.26 Ohm (x1.055), read 91.58 -> 38.45 Ohm (x0.420, class -1)
+hold  17 -1.300 V  10.0 s: n  119, hits   0, R at bias 32.75 -> 36.78 Ohm (x1.123), read 38.45 -> 99.1 Ohm (x2.578, class +1)
+hold  18 +0.900 V  10.0 s: n  119, hits   0, R at bias 58.55 -> 36.11 Ohm (x0.617), read 99.1 -> 48.57 Ohm (x0.490, class -1)
+hold  19 -1.300 V  10.1 s: n  119, hits   0, R at bias 34.14 -> 40.9 Ohm (x1.198), read 48.57 -> 114.3 Ohm (x2.354, class +1)
+hold  20 +1.100 V  10.0 s: n  118, hits   0, R at bias 29.83 -> 29.73 Ohm (x0.997), read 114.3 -> 41.86 Ohm (x0.366, class -1)
+hold  21 -1.300 V  10.0 s: n  119, hits   0, R at bias 36.6 -> 37.99 Ohm (x1.038), read 41.86 -> 98.84 Ohm (x2.361, class +1)
+hold  22 +1.200 V  10.1 s: n  117, hits   0, R at bias 28.3 -> 27.48 Ohm (x0.971), read 98.84 -> 39.39 Ohm (x0.399, class -1)
+hold  23 -1.300 V  10.0 s: n  119, hits   0, R at bias 33.19 -> 39.83 Ohm (x1.200), read 39.39 -> 102.1 Ohm (x2.591, class +1)
+hold  24 +1.000 V  10.0 s: n  119, hits   0, R at bias 34.05 -> 33.89 Ohm (x0.995), read 102.1 -> 47.29 Ohm (x0.463, class -1)
+hold  25 -1.300 V  10.0 s: n  120, hits   0, R at bias 38.41 -> 44.7 Ohm (x1.164), read 47.29 -> 122 Ohm (x2.580, class +1)
+hold  26 +1.100 V  10.0 s: n  119, hits   0, R at bias 32 -> 31.51 Ohm (x0.985), read 122 -> 44.78 Ohm (x0.367, class -1)
+hold  27 -1.300 V  10.0 s: n  120, hits   0, R at bias 36.85 -> 53.04 Ohm (x1.440), read 44.78 -> 161.9 Ohm (x3.614, class +1)
+hold  28 +1.200 V  10.0 s: n  120, hits   0, R at bias 29.82 -> 25.51 Ohm (x0.855), read 161.9 -> 35.72 Ohm (x0.221, class -1)
+hold  29 -1.300 V  10.1 s: n  120, hits   0, R at bias 22.35 -> 36.34 Ohm (x1.626), read 35.72 -> 113.3 Ohm (x3.172, class +1)
+hold  30 +1.000 V  10.0 s: n  119, hits   0, R at bias 44.51 -> 37.52 Ohm (x0.843), read 113.3 -> 52.95 Ohm (x0.467, class -1)
+hold  31 -1.300 V  10.0 s: n  119, hits   0, R at bias 26.51 -> 31.93 Ohm (x1.205), read 52.95 -> 83.6 Ohm (x1.579, class +1)
+hold  32 +0.900 V  10.1 s: n  119, hits   0, R at bias 41.96 -> 39.1 Ohm (x0.932), read 83.6 -> 52.13 Ohm (x0.624, class -1)
+mlw level +0.900 V: n 4, median 88.25 Ohm, mean 117.2, std 91.3, cv 0.779, range 48.57 to 243.7 Ohm
+mlw level +1.000 V: n 4, median 44.91 Ohm, mean 45.38, std 6.14, cv 0.135, range 38.74 to 52.95 Ohm
+mlw level +1.100 V: n 4, median 41.91 Ohm, mean 41.76, std 2.59, cv 0.062, range 38.45 to 44.78 Ohm
+mlw level +1.200 V: n 4, median 36.47 Ohm, mean 37.01, std 1.63, cv 0.044, range 35.72 to 39.39 Ohm
+mlw adjacent +0.900 / +1.000 V: d' 1.33 (log R; > 0: lower R at the higher bias), ranges overlap 1
+mlw adjacent +1.000 / +1.100 V: d' 0.74 (log R; > 0: lower R at the higher bias), ranges overlap 1
+mlw adjacent +1.100 / +1.200 V: d' 2.23 (log R; > 0: lower R at the higher bias), ranges overlap 1
+mlw: Spearman rho (R_post against V) -0.861 (p 1.85e-05); SET down 0.81, RESET up 0.81
+mlw OLS log R_post ~ 1 + V + trial + log R_pre (n 16): V -3.22 /V (p 0.0029), trial -0.0229 /trial (p 0.288), log R_pre +0.438 (p 0.0884)
+mlw RESET reads: n 16, median 113.8 Ohm, mean 120.9, std 46, cv 0.381, range 35.18 to 216.5 Ohm
