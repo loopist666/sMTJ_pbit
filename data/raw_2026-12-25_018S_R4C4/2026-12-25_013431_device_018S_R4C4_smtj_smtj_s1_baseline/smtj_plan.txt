@@ -1,0 +1,10 @@
+Plan s1_baseline: S1 low-bias baseline (R0=38.8 Ohm): check to +-0.10 V, 20 s holds at +-0.05 and +-0.10 V, final -0.05 V check
+ceiling 0.50 V | max compliance 9.029 mA | ramp 0.05 V per step (one reading per step), step down to 0 V | est 2.1 min | budget 5.1 min
+stop rules (|V| >= 0.05 V): |R| < 16 Ohm on 3 readings | R < 0 on 3 | R > 1000 Ohm for 5 s | 1 compliance hits in a row | 3 bad status in a row | |I| > 1 mA at 0 V on 3 readings in a row | kit abort | budget
+  # kind   label                      role       tag             V  dur_s      comp  details
+  1 check  check_init                 check                 +0.000    NaN      1 mA  contact -0.010 V at 1 mA, then ladder [-0.01 -0.02 -0.05 0.05 -0.1 0.1] V, 10 readings each, compliance 3 x I_expected (at most 9.029 mA) (~11 s)
+  2 hold   base_m0p050                noise      m0p050     -0.050     20  4.514 mA  hold (~24 s)
+  3 hold   base_p0p050                noise      p0p050     +0.050     20  4.514 mA  hold (~24 s)
+  4 hold   base_m0p100                noise      m0p100     -0.100     20  9.029 mA  hold (~24 s)
+  5 hold   base_p0p100                noise      p0p100     +0.100     20  9.029 mA  hold (~24 s)
+  6 hold   base_return_m0p050         ref_base   return     -0.050     15  4.514 mA  hold (~19 s)

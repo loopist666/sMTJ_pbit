@@ -1,0 +1,45 @@
+[2026-12-25 01:14:30.970] INFO   Run directory created: C:\Agent_assist_project\4200_agent_assisted_testing\users\zhengliang_lin\data\raw\2026-12-25_011430_device_018S_R4C4_hr_read_only_check
+[2026-12-25 01:14:31.027] INFO   Instrument lock claimed: C:\Agent_assist_project\4200_agent_assisted_testing\data\instrument_lock.json
+[2026-12-25 01:14:31.029] INFO   Opening TCP socket 169.254.66.232:5230 ...
+[2026-12-25 01:14:31.151] INFO   KXCI session opened on 169.254.66.232:5230.
+[2026-12-25 01:14:31.152] CMD    >> BC
+[2026-12-25 01:14:31.155] CMD    << ACK
+[2026-12-25 01:14:31.156] CMD    >> *RST
+[2026-12-25 01:14:31.545] CMD    << ACK
+[2026-12-25 01:14:31.546] CMD    ?? *IDN?
+[2026-12-25 01:14:31.560] CMD    << KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+[2026-12-25 01:14:31.563] INFO   Instrument identity: KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+[2026-12-25 01:14:31.568] INFO   Configuring for mode "read": path = smu, SMU compliance = 1e-05 A
+[2026-12-25 01:14:31.570] CMD    >> US
+[2026-12-25 01:14:31.731] CMD    << ACK
+[2026-12-25 01:14:31.733] INFO   Device path: smu.
+[2026-12-25 01:14:31.734] INFO   Compliance set to 1e-05 A on SMU1.
+[2026-12-25 01:14:31.736] CMD    >> DV1, 1, -0.05, 1e-05
+[2026-12-25 01:14:31.871] CMD    << ACK
+[2026-12-25 01:14:31.871] INFO   Output ON (SMU1).
+[2026-12-25 01:14:31.887] CMD    ?? TI1
+[2026-12-25 01:14:31.948] CMD    << CAI-9.999876E-06
+[2026-12-25 01:14:31.950] CMD    ?? TI1
+[2026-12-25 01:14:32.026] CMD    << CAI-9.999879E-06
+[2026-12-25 01:14:32.027] CMD    ?? TI1
+[2026-12-25 01:14:32.088] CMD    << CAI-9.999878E-06
+[2026-12-25 01:14:32.091] WARN   Compliance hit at -0.0500 V in mode "read" (|I| = 1e-05 A, limit 1e-05 A). Consecutive: 1.
+[2026-12-25 01:14:32.097] CMD    >> DV1, 1, 0, 1e-05
+[2026-12-25 01:14:32.118] CMD    << ACK
+[2026-12-25 01:14:32.123] SAFETY EMERGENCY SHUTDOWN: SAFETY: resistance 5000 Ohm is below cfg.safety.min_resistance = 1e+04 Ohm (suspected permanent short / probe contact fault).
+[2026-12-25 01:14:32.133] CMD    >> US  << ACK
+[2026-12-25 01:14:32.149] CMD    >> DV1, 1, 0, 1e-05  << ACK
+[2026-12-25 01:14:32.165] CMD    >> DV1  << ACK
+[2026-12-25 01:14:32.171] SAFETY EMERGENCY SHUTDOWN: read-only test failed
+[2026-12-25 01:14:32.194] CMD    >> US  << ACK
+[2026-12-25 01:14:32.210] CMD    >> DV1, 1, 0, 1e-05  << ACK
+[2026-12-25 01:14:32.226] CMD    >> DV1  << ACK
+[2026-12-25 01:14:32.242] CMD    >> US  << ACK
+[2026-12-25 01:14:32.273] CMD    >> DV1, 1, 0, 1e-05  << ACK
+[2026-12-25 01:14:32.288] CMD    >> DV1  << ACK
+[2026-12-25 01:14:32.288] INFO   Outputs set to 0 V and disabled.
+[2026-12-25 01:14:32.304] CMD    >> US  << ACK
+[2026-12-25 01:14:32.320] CMD    >> DV1, 1, 0, 1e-05  << ACK
+[2026-12-25 01:14:32.336] CMD    >> DV1  << ACK
+[2026-12-25 01:14:32.337] INFO   Outputs set to 0 V and disabled.
+[2026-12-25 01:14:32.338] INFO   Disconnecting. Commands sent: 21, pulses applied: 0, compliance hits: 1, elapsed: 1.4 s.

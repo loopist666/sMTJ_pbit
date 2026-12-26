@@ -1,0 +1,18 @@
+REAL-DATA STATE-COUNT DISCOVERY & PER-STATE BENCHMARK | source=2026-12-25_230926_device_018S_R4C4_smtj_van_ising | n_cycles=108 (cal=20, upd=88)
+DISCOVERED OPTIMAL K*=4 | th_ratios=[1.16 2.31 4.67] | cen_ratios=[1.03 1.32 4.05 5.38]
+  K=2: BIC= -436.0 | dBIC=  +0.0 | minSep=4.64x | minCnt=41 | minPeakP=1.00 | adm=1 | sel=0 | ratios=[1.05 4.88]
+  K=3: BIC= -489.7 | dBIC= -53.7 | minSep=1.33x | minCnt=14 | minPeakP=1.00 | adm=1 | sel=0 | ratios=[1.05 4.05 5.38]
+  K=4: BIC= -527.2 | dBIC= -37.5 | minSep=1.28x | minCnt= 6 | minPeakP=0.75 | adm=1 | sel=1 | ratios=[1.03 1.32 4.05 5.38]
+  K=5: BIC= -572.5 | dBIC= -45.3 | minSep=1.28x | minCnt= 2 | minPeakP=0.50 | adm=0 | sel=0 | ratios=[1.03 1.32 3.81 5.11 7.48]
+  K=6: BIC= -609.9 | dBIC= -37.3 | minSep=1.18x | minCnt= 2 | minPeakP=0.50 | adm=0 | sel=0 | ratios=[1.03 1.32 3.63 4.5 5.3 7.48]
+P1 4-COLORING (8-node prism): solve=100.0% | med_TTS=2.0 sw | <E>=0.452 | P3 Max-4-Cut=0.971
+STATE s=1 (n=61, R=37.0 Ohm, 1.02x, V*=0.180V, peakP=0.97): P1_rec=0.96 P1_occ=0.27 colDrop=1.00 | P2_sol=100% (TTS=2.0sw, acc=0.96) | cutDrop=+0.250 | P4_binPgs=0.786
+STATE s=2 (n= 6, R=50.9 Ohm, 1.31x, V*=0.200V, peakP=0.75): P1_rec=0.76 P1_occ=0.22 colDrop=1.00 | P2_sol=83% (TTS=3.0sw, acc=0.50) | cutDrop=+0.106 | P4_binPgs=0.794
+STATE s=3 (n=14, R=159.7 Ohm, 4.15x, V*=0.280V, peakP=1.00): P1_rec=1.00 P1_occ=0.26 colDrop=1.00 | P2_sol=100% (TTS=2.0sw, acc=1.00) | cutDrop=+0.121 | P4_binPgs=0.857
+STATE s=4 (n=27, R=199.0 Ohm, 5.27x, V*=0.420V, peakP=1.00): P1_rec=0.96 P1_occ=0.25 colDrop=1.00 | P2_sol=100% (TTS=2.0sw, acc=1.00) | cutDrop=+0.131 | P4_binPgs=0.862
+P4 PAIR (1,2) V=[0.180, 0.200]V th=1.15x: maxcut_Pgs=0.507 | ferro_Pgs=0.778 | avg_TVD=0.372
+P4 PAIR (1,3) V=[0.180, 0.280]V th=2.05x: maxcut_Pgs=0.847 | ferro_Pgs=0.847 | avg_TVD=0.056
+P4 PAIR (1,4) V=[0.180, 0.420]V th=2.31x: maxcut_Pgs=0.851 | ferro_Pgs=0.887 | avg_TVD=0.123
+P4 PAIR (2,3) V=[0.200, 0.280]V th=2.33x: maxcut_Pgs=0.871 | ferro_Pgs=0.872 | avg_TVD=0.071
+P4 PAIR (2,4) V=[0.200, 0.420]V th=2.63x: maxcut_Pgs=0.874 | ferro_Pgs=0.860 | avg_TVD=0.045
+P4 PAIR (3,4) V=[0.280, 0.420]V th=4.68x: maxcut_Pgs=0.857 | ferro_Pgs=0.847 | avg_TVD=0.062

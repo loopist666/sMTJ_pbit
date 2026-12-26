@@ -1,4 +1,31 @@
-# sMTJ p-bit：器件 018S 的 p-bit 与 Ising 测试（2026-12-06 … 12-09）
+# sMTJ p-bit：器件 018S 多单元分期测试总库
+
+> [!IMPORTANT]
+> 本仓库按**测试日期与物理器件/探针状态**严格分栏归档，历史对照数据与新阶段测试完全隔离：
+>
+> | 归档批次 | 测试日期 | 目标器件与物理状态 | 独立目录位置 | 核心结论 |
+> | :--- | :--- | :--- | :--- | :--- |
+> | **新阶段归档（BTO–NiFe VAN）** | **`2026-12-25 ~ 2026-12-26`** | **`018S R4C4`（重新落针恢复导通）** | `code/2026-12-25_018S_R4C4_van/`、`data/raw_2026-12-25_018S_R4C4/`、`results/2026-12-25_018S_R4C4_van/`、`logs/2026-12-25_018S_R4C4_van/`、[详情报告](docs/2026-12-25_018S_R4C4_van_report.md) | 多纳米柱并联 3–5 态跃迁（`-0.25 V` `K=5, H=2.28 bits`、`51` 次 RTN `dBIC=196`）；闭环二值 Ising `G=27.53 (p=1.55e-07)`；`K*=4` 客观定阶及自适应 `K*=5` 首测 |
+> | 历史基线归档 | `2026-12-06 ~ 2026-12-09` | `018S R4C4`（12-06 高阻开路）与 `018S R4C5`（模拟忆阻器对照） | 根目录既有 `code/`、`data/raw/`、`results/`、`logs/`、[findings.md](docs/findings.md) | 保持原样未改动；`R4C5` Stage 14 停于 `35.78 Ω` |
+
+---
+
+## 2026-12-25 ~ 2026-12-26：`018S R4C4`（重新落针 BTO–NiFe VAN）多态 p-bit 与在环硬件 Ising / Potts 测试
+
+本批次围绕 Keithley 4200A-SCS 上重新落针恢复 `38.77 Ω` 低阻通路的 **`018S R4C4`**（结合 `SI HAADF 340 kx combine.tif` 的 BTO–NiFe 垂直排列纳米复合结构），完成共计 **11 次实机测试**（索引见 [data/catalog.csv](data/catalog.csv) 末尾 `cell = R4C4_reland_20261225`，完整性校验见 [data/raw_2026-12-25_018S_R4C4/SHA256SUMS](data/raw_2026-12-25_018S_R4C4/SHA256SUMS)）。全部实验详情与逐段图表见 [docs/2026-12-25_018S_R4C4_van_report.md](docs/2026-12-25_018S_R4C4_van_report.md)。
+
+| 批次 | 日期时间 (`run_id`) | 测试模式与内容 | 关键实测结论 | 图 |
+| :--- | :--- | :--- | :--- | :--- |
+| 接触恢复与宽压演化 | `2026-12-25 01:14–02:24` (`011430`..`021822`) | H0 探测 → `38.77 Ω` 低阻核验 → `S1` 基线 → `S2a (±0.40 V)` → `S2_wide (±1.50 V)` | `-0.40 V` 首现 `209↔306 Ω` (`10` 次跃迁)；`+0.40 V` 回 `212.3 kΩ`；`+0.80 V` 跳出高阻回 `48.5 Ω`；`-1.30 V (-56.4 mA)` 断至 `4.78 GΩ` | [S2a](results/2026-12-25_018S_R4C4_van/figures/s2a_regime_zoom.png)、[Wide](results/2026-12-25_018S_R4C4_van/figures/s2_wide_zoom.png) |
+| GΩ 滞留唤醒与转移矩阵 | `2026-12-25 18:59–19:43` (`185949`, `193030`) | `30 s` `3.87 GΩ` 保持 + `<2 V` 唤醒；`80 mA 'dc'` 放宽限流多态扫描 | `+0.80 V` / `+1.80 V` 脉冲唤醒出 GΩ；`-0.400 V` 呈 `K=3` `[1.89, 2.25, 2.58] kΩ`，`-0.900 V` 呈 `K=2` `[279, 461] kΩ` | [VANv2](results/2026-12-25_018S_R4C4_van/figures/van_multistate_report_v2.png) |
+| 自恢复与 `51` 次稳态 RTN | `2026-12-25 20:54` (`205447`) | 静置 `72 min` 后重新探测 + `-0.250 V` 60 s 维持 | `4.67 GΩ` 零偏自弛豫回 `499 Ω`；`-0.250 V` 连续捕获 **`51` 次双向跃迁** (`3275 ↔ 3338 Ω`, `dBIC=196.1`) | [Wakeup/RTN](results/2026-12-25_018S_R4C4_van/figures/van_wakeup_report.png) |
+| 多纳米柱并联电导与离线求解 | `2026-12-25 22:45–23:05` (`224547`) | `±0.95 V` 短窗多态切换 + `14,467` 实测点离线 Ising/Potts 求解 | `0` 限流、`0` GΩ 滞留，`-0.250 V` 与 `-0.10 V` 均呈 **`K=5`**（`152` 个 $\Delta G$ 量子）；离线 3 着色 $100\%$ 求解 | [Multipillar](results/2026-12-25_018S_R4C4_van/figures/van_multipillar_report_real.png)、[Offline Ising](results/2026-12-25_018S_R4C4_van/figures/van_ising_offline_report.png) |
+| 在环硬件（HITL）二值 Ising | `2026-12-25 23:09` (`230926`) | 4200A-SCS 闭环 `+0.40 V` 可重复入口 + `maxcut_4` / `ferro_4` (`88` 次更新) | 实时 `V50=0.240 V, w=0.025 V`；`maxcut_4 P_gs=0.977`、`ferro_4 P_gs=1.000`、**`G=27.53 (p=1.55e-07)`**；`0` 限流 | [HITL Ising](results/2026-12-25_018S_R4C4_van/figures/van_ising_real_report.png) |
+| 实测定阶（`K*=4`）与自适应实机 Potts | `2026-12-26 00:21–01:21` (`010956`) | `230926` 1D DP 定阶 `K*=4` 逐态测评 + 4200A-SCS 自适应 `K*` (`140` 次更新) | 离线 `K*=4` `4-Coloring` `100%` 求解；实机在线选出 `K*=5`（`[1.70..5.09]x`, `0` 限流），并定位出校准后势垒软化与 `R_pre` 分母偏移现象 | [K* Benchmark](results/2026-12-25_018S_R4C4_van/figures/van_state_benchmark_report.png)、[HITL Potts](results/2026-12-25_018S_R4C4_van/figures/van_potts_real_report.png) |
+
+---
+
+# 历史基线：器件 018S 的 p-bit 与 Ising 测试（2026-12-06 … 12-09）
 
 本仓库收录 2026-12-06 至 12-09 在 Keithley 4200A-SCS 上对器件 018S 的两个单元（R4C4、R4C5）所做的 p-bit 测试：原始测量数据、kit 归档报告、各阶段规格表、分析输出、图、控制台日志和 MATLAB 测试代码。测试任务（用户 2026-12-06）是：先检查器件是否符合 [loopist666/sMTJ_annealing](https://github.com/loopist666/sMTJ_annealing) 测得的分布；符合就改变偏压或预处理，让概率曲线发生可重复的变化，再用其他器件的输出驱动它，搭建 Ising p-bit 网络，并考虑多级多值读写，寻找可重复、可编程的稳定分布；不符合就先调偏压或预处理去拟合，仍不符合则继续 p-bit 路线（不要求完全符合原分布）。限流 105 mA，电压上限 5 V（R4C5 上限 2 V）。
 

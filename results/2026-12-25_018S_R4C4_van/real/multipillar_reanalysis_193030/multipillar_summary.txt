@@ -1,0 +1,24 @@
+VAN MULTI-PILLAR ANALYSIS | run=2026-12-25_193030_device_018S_R4C4_smtj_van_multistate | status=completed | rows=5558
+  [s2_search] s2n_01_m0p200 (-0.200 V, 25.0 s): K=1 [Metallic_LR], G_med=0.0196 S (R_med=51.02 Ohm), plat=21, sigG=2.4e-05 S
+  [s2_search] s2n_02_m0p300 (-0.300 V, 24.9 s): K=1 [Intermediate_Nanogap], G_med=0.00113 S (R_med=883.2 Ohm), plat=24, sigG=1.2e-05 S
+  [s2_search] s2n_03_m0p350 (-0.350 V, 24.9 s): K=3 (15 plat, trans=3 [+1/-2, multi=0], H=1.53 bits), G_states=[0.0005 0.000552 0.000712] S, dG=[5.1e-05 0.00016] S, P=[0.275 0.259 0.466]
+  [s2_search] s2n_04_m0p400 (-0.400 V, 24.9 s): K=3 (10 plat, trans=3 [+1/-2, multi=0], H=1.15 bits), G_states=[0.000387 0.000444 0.000529] S, dG=[5.7e-05 8.5e-05] S, P=[0.342 0.616 0.042]
+  [s2_search] s2n_05_m0p450 (-0.450 V, 24.9 s): K=1 [Intermediate_Nanogap], G_med=0.000292 S (R_med=3421 Ohm), plat=9, sigG=5.9e-06 S
+  [s2_search] s2n_06_m0p500 (-0.500 V, 24.9 s): K=1 [Intermediate_Nanogap], G_med=0.000172 S (R_med=5807 Ohm), plat=11, sigG=3.8e-06 S
+  [s2_search] s2n_07_m0p600 (-0.600 V, 24.9 s): K=1 [Intermediate_Nanogap], G_med=0.000134 S (R_med=7445 Ohm), plat=7, sigG=2.9e-06 S
+  [s2_search] s2n_08_m0p750 (-0.750 V, 24.9 s): K=1 [Tunneling_HR], G_med=8.73e-06 S (R_med=1.145e+05 Ohm), plat=24, sigG=3e-07 S
+  [s2_search] s2n_09_m0p900 (-0.900 V, 25.0 s): K=2 (22 plat, trans=2 [+1/-1, multi=0], H=0.87 bits), G_states=[2.77e-06 8.91e-06] S, dG=[6.1e-06] S, P=[0.711 0.289]
+  [hrs_hold] retrap_s2n_09_m0p900_hold (-0.100 V, 15.0 s): K=1 [Tunneling_HR], G_med=2.91e-07 S (R_med=3.431e+06 Ohm), plat=7, sigG=1.2e-08 S
+  [s2_search] s2n_10_m1p050 (-1.050 V, 25.0 s): K=2 (32 plat, trans=3 [+1/-2, multi=0], H=1.00 bits), G_states=[3.52e-09 1.46e-05] S, dG=[1.5e-05] S, P=[0.47 0.53]
+  [hrs_hold] retrap_s2n_10_m1p050_hold (-0.100 V, 14.9 s): K=2 (4 plat, trans=3 [+2/-1, multi=0], H=0.99 bits), G_states=[8.3e-09 1.95e-08] S, dG=[1.1e-08] S, P=[0.447 0.553]
+  [s2_search] s2p_01_p0p250 (+0.250 V, 21.7 s): K=1 [Deep_Trapped_HRS], G_med=4.89e-11 S (R_med=2.046e+10 Ohm), plat=4, sigG=1e-11 S
+  [hrs_hold] retrap_s2p_01_p0p250_hold (-0.100 V, 15.0 s): K=1 [Deep_Trapped_HRS], G_med=2.6e-10 S (R_med=3.847e+09 Ohm), plat=1, sigG=6.7e-12 S
+  [state_audit] final_retention (-0.100 V, 9.9 s): K=1 [Deep_Trapped_HRS], G_med=2.14e-10 S (R_med=4.671e+09 Ohm), plat=1, sigG=2.6e-12 S
+SUMMARY: 15 holds analyzed, 5 multi-state (K=2..8), max K=3, 177 total conductance step quanta logged
+TOP MULTI-STATE BIAS WINDOWS:
+  #1 s2n_03_m0p350    (-0.350 V): K=3, H=1.53 bits, trans=3 (up=1, dn=2, multi=0), N_eff=2..2 pillars
+  #2 s2n_04_m0p400    (-0.400 V): K=3, H=1.15 bits, trans=3 (up=1, dn=2, multi=0), N_eff=2..2 pillars
+  #3 s2n_10_m1p050    (-1.050 V): K=2, H=1.00 bits, trans=3 (up=1, dn=2, multi=0), N_eff=1..1 pillars
+  #4 retrap_s2n_10_m1p050_hold (-0.100 V): K=2, H=0.99 bits, trans=3 (up=2, dn=1, multi=0), N_eff=1..1 pillars
+  #5 s2n_09_m0p900    (-0.900 V): K=2, H=0.87 bits, trans=2 (up=1, dn=1, multi=0), N_eff=1..1 pillars
+EVENTS LOGGED: 55 total (wake=1, high_i_enter=0, high_i_relaxed=0, high_i_cooldown=0)

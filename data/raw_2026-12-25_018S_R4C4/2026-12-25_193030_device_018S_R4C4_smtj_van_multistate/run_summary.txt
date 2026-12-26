@@ -1,0 +1,43 @@
+RUN SUMMARY
+===========
+
+test_name      : van_multistate
+run_id         : 2026-12-25_193030_device_018S_R4C4_smtj_van_multistate
+device_id      : 018S_R4C4_smtj
+started        : 2026-12-25T19:30:30
+finished       : 2026-12-25T19:42:59
+elapsed_s      : 747.52
+status         : completed
+rows_written   : 5558
+
+INSTRUMENT
+identity       : KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+resource       : 169.254.66.232:5230
+simulated      : 0
+dry_run        : 0
+channel        : SMU1
+commands sent  : 6114
+pulses applied : 0
+compliance hits: 8
+aborted        : 0
+
+KEY PARAMETERS
+read_voltage_V    : -0.0100
+read_averages     : 3
+verify_delay_s    : 0.1
+dc_compliance_A   : 0.001
+pulse_compliance_A: 0.001
+max_abs_voltage_V : 1.9
+max_abs_current_A : 0.135
+
+RESULTS
+n_readings            : 5558
+n_segments            : 193
+n_recoveries          : 3
+n_woken               : 1
+n_high_i_events       : 0
+n_high_i_relaxed      : 0
+max_abs_V             : 1.85
+elapsed_s             : 746.403
+stop_kind             : 
+stop_reason           : 

@@ -1,0 +1,18 @@
+t_s,phase_id,phase_name,event_kind,detail
+0.0028617,0,init,INIT,run started mode=real ceiling=1.90 V wake_comp=0.025 A
+8.2400050999999994,1,init_audit,AUDIT_INIT,R(-0.10 V) = 3.94e+09 Ohm [Deep_Trapped_HRS]
+39.056326400000003,1,hrs_hold,HRS_HOLD,"init_hrs_hold (-0.10 V, 30.0 s): R_med = 3.87e+09 Ohm"
+44.4598893,1,hrs_wakeup,WAKE_PULSE,"+0.80 V (1.00 s) -> R_pulse=40.45 Ohm, R(-0.10V)=45.61 Ohm"
+44.463224599999997,1,hrs_wakeup,WAKE_SUCCESS,Escaped HRS at +0.80 V -> R(-0.10V)=45.61 Ohm [Metallic_LR]
+44.470678900000003,2,s2_search,S2_LADDER,Starting R=45.61 Ohm -> ladder [-0.15 0.15 -0.25 0.25 -0.35 0.35 -0.45 0.45 -0.6 0.6 -0.8 0.8 -1 1] V
+60.384974200000002,2,s2_search,S2_HOLD_METRIC,"s2_01_m0p150 (-0.15 V): R_med=46.53 Ohm, CV=0.84%, K=1, trans=0, dBIC=71.6"
+81.607071699999992,2,s2_search,S2_HOLD_METRIC,"s2_02_p0p150 (+0.15 V): R_med=47.4 Ohm, CV=0.03%, K=1, trans=0, dBIC=-5.0"
+103.0197008,2,s2_search,S2_HOLD_METRIC,"s2_03_m0p250 (-0.25 V): R_med=49.48 Ohm, CV=1.52%, K=1, trans=0, dBIC=66.7"
+124.31299759999999,2,s2_search,S2_HOLD_METRIC,"s2_04_p0p250 (+0.25 V): R_med=49.95 Ohm, CV=0.67%, K=1, trans=0, dBIC=27.4"
+145.83278810000002,2,s2_search,S2_HOLD_METRIC,"s2_05_m0p350 (-0.35 V): R_med=151.7 Ohm, CV=47.09%, K=1, trans=0, dBIC=3.5"
+167.2157526,2,s2_search,S2_HOLD_METRIC,"s2_06_p0p350 (+0.35 V): R_med=53.91 Ohm, CV=1.62%, K=1, trans=0, dBIC=169.6"
+189.6089107,2,s2_search,S2_HOLD_METRIC,"s2_07_m0p450 (-0.45 V): R_med=336.1 Ohm, CV=10.62%, K=1, trans=0, dBIC=42.8"
+211.11321190000001,2,s2_search,S2_HOLD_METRIC,"s2_08_p0p450 (+0.45 V): R_med=49.66 Ohm, CV=1.13%, K=1, trans=0, dBIC=63.1"
+233.961387,2,s2_search,S2_HOLD_METRIC,"s2_09_m0p600 (-0.60 V): R_med=543.5 Ohm, CV=19.55%, K=1, trans=0, dBIC=-14.3"
+255.5432735,2,s2_search,S2_HOLD_METRIC,"s2_10_p0p600 (+0.60 V): R_med=46.79 Ohm, CV=1.70%, K=1, trans=0, dBIC=68.0"
+278.00148410000003,2,s2_search,S2_HOLD_METRIC,"s2_11_m0p800 (-0.80 V): R_med=472.5 Ohm, CV=22.13%, K=3, trans=3, dBIC=148.8"

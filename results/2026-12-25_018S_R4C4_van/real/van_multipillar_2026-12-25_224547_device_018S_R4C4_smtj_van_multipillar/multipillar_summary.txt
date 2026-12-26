@@ -1,0 +1,28 @@
+VAN MULTI-PILLAR ANALYSIS | run=2026-12-25_224547_device_018S_R4C4_smtj_van_multipillar | status=completed | rows=5359
+  [mp_bias_map] mpn_01_m0p250 (-0.250 V, 20.0 s): K=5 (22 plat, trans=4 [+0/-4, multi=0], H=2.28 bits), G_states=[0.000131 0.000178 0.000307 0.000467 0.00071] S, dG=[4.7e-05 0.00013 0.00016 0.00024] S, P=[0.23 0.173 0.258 0.214 0.125]
+  [mp_bias_map] mpn_02_m0p350 (-0.350 V, 20.0 s): K=2 (19 plat, trans=2 [+1/-1, multi=0], H=0.44 bits), G_states=[0.000127 0.000165] S, dG=[3.8e-05] S, P=[0.909 0.091]
+  [mp_bias_map] mpn_03_m0p450 (-0.450 V, 19.9 s): K=1 [Intermediate_Nanogap], G_med=8.3e-05 S (R_med=1.205e+04 Ohm), plat=4, sigG=1.3e-06 S
+  [mp_bias_map] mpn_04_m0p550 (-0.550 V, 19.9 s): K=3 (11 plat, trans=3 [+1/-2, multi=0], H=0.96 bits), G_states=[6.16e-05 6.96e-05 7.58e-05] S, dG=[8e-06 6.2e-06] S, P=[0.105 0.786 0.109]
+  [mp_bias_map] mpn_05_m0p650 (-0.650 V, 19.8 s): K=1 [Intermediate_Nanogap], G_med=5.42e-05 S (R_med=1.846e+04 Ohm), plat=8, sigG=7.2e-07 S
+  [mp_bias_map] mpn_06_m0p750 (-0.750 V, 19.9 s): K=1 [Intermediate_Nanogap], G_med=4.93e-05 S (R_med=2.028e+04 Ohm), plat=4, sigG=9.3e-07 S
+  [mp_bias_map] mpn_07_m0p850 (-0.850 V, 20.0 s): K=1 [Intermediate_Nanogap], G_med=4.92e-05 S (R_med=2.031e+04 Ohm), plat=4, sigG=7.9e-07 S
+  [mp_bias_map] mpn_08_m0p950 (-0.950 V, 19.9 s): K=1 [Intermediate_Nanogap], G_med=5.19e-05 S (R_med=1.926e+04 Ohm), plat=19, sigG=2.5e-06 S
+  [mp_bias_map] mpp_01_p0p200 (+0.200 V, 15.0 s): K=1 [Metallic_LR], G_med=0.0193 S (R_med=51.92 Ohm), plat=11, sigG=1.4e-05 S
+  [mp_bias_map] mpp_02_p0p350 (+0.350 V, 14.9 s): K=3 (5 plat, trans=2 [+2/-0, multi=0], H=1.36 bits), G_states=[0.0258 0.0267 0.0274] S, dG=[0.0009 0.0007] S, P=[0.108 0.357 0.535]
+  [mp_bias_map] mpp_03_p0p500 (+0.500 V, 15.0 s): K=1 [Metallic_LR], G_med=0.0323 S (R_med=30.99 Ohm), plat=5, sigG=6.1e-06 S
+  [mp_bias_map] mpp_04_p0p650 (+0.650 V, 15.0 s): K=1 [Metallic_LR], G_med=0.0359 S (R_med=27.84 Ohm), plat=1, sigG=3.8e-06 S
+  [mp_enrich] mpe_01_p0p350 (+0.350 V, 24.9 s): K=1 [Metallic_LR], G_med=0.0329 S (R_med=30.42 Ohm), plat=1, sigG=1.8e-06 S
+  [mp_enrich] mpe_02_m0p350 (-0.350 V, 25.0 s): K=1 [Intermediate_Nanogap], G_med=0.00658 S (R_med=152 Ohm), plat=27, sigG=2.2e-05 S
+  [mp_enrich] mpe_03_p0p350 (+0.350 V, 24.9 s): K=1 [Metallic_LR], G_med=0.0291 S (R_med=34.42 Ohm), plat=3, sigG=4.2e-06 S
+  [mp_enrich] mpe_04_m0p350 (-0.350 V, 24.9 s): K=3 (16 plat, trans=2 [+0/-2, multi=0], H=1.54 bits), G_states=[0.00522 0.00557 0.00624] S, dG=[0.00036 0.00067] S, P=[0.318 0.441 0.241]
+  [mp_enrich] mpe_05_m0p250 (-0.250 V, 25.0 s): K=1 [Intermediate_Nanogap], G_med=0.00473 S (R_med=211.6 Ohm), plat=2, sigG=1.3e-05 S
+  [mp_enrich] mpe_06_m0p250 (-0.250 V, 25.0 s): K=1 [Intermediate_Nanogap], G_med=0.00486 S (R_med=205.7 Ohm), plat=1, sigG=1.3e-05 S
+  [state_audit] final_retention (-0.100 V, 9.9 s): K=5 (8 plat, trans=4 [+0/-4, multi=0], H=1.92 bits), G_states=[0.00726 0.00758 0.00786 0.00814 0.00863] S, dG=[0.00032 0.00028 0.00028 0.00049] S, P=[0.298 0.016 0.419 0.145 0.121]
+SUMMARY: 19 holds analyzed, 6 multi-state (K=2..8), max K=5, 152 total conductance step quanta logged
+TOP MULTI-STATE BIAS WINDOWS:
+  #1 mpn_01_m0p250    (-0.250 V): K=5, H=2.28 bits, trans=4 (up=0, dn=4, multi=0), N_eff=3..4 pillars
+  #2 final_retention  (-0.100 V): K=5, H=1.92 bits, trans=4 (up=0, dn=4, multi=0), N_eff=3..4 pillars
+  #3 mpe_04_m0p350    (-0.350 V): K=3, H=1.54 bits, trans=2 (up=0, dn=2, multi=0), N_eff=2..2 pillars
+  #4 mpp_02_p0p350    (+0.350 V): K=3, H=1.36 bits, trans=2 (up=2, dn=0, multi=0), N_eff=2..2 pillars
+  #5 mpn_04_m0p550    (-0.550 V): K=3, H=0.96 bits, trans=3 (up=1, dn=2, multi=0), N_eff=2..2 pillars
+EVENTS LOGGED: 23 total (wake=0, high_i_enter=0, high_i_relaxed=0, high_i_cooldown=0)

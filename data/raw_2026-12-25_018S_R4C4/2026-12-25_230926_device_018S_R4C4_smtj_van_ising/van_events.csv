@@ -1,0 +1,7 @@
+t_s,phase_id,phase_name,event_kind,detail
+0.0029191999999999998,0,init,INIT,started mode=real ceiling=1.95V set_V=+0.40V dc_comp=0.08A
+1.5090648999999998,1,ising_cal,AUDIT_INIT,R(-0.10V)=92.31 Ohm
+1.5131041999999999,1,ising_cal,CAL_START,20 cycles across [0.2 0.28 0.35 0.42 0.5] V
+80.051434600000007,1,ising_cal,CAL_DONE,"V50=0.2400 V, w=0.0250 V (20/20 valid)"
+80.060627199999999,2,ising_gibbs,BLOCK_START,"Block 1 maxcut_4: n=4, sweeps=12, beta=0.85, V50=0.240V, w=0.025V"
+267.7606844,2,ising_gibbs,BLOCK_START,"Block 2 ferro_4: n=4, sweeps=10, beta=0.85, V50=0.240V, w=0.025V"

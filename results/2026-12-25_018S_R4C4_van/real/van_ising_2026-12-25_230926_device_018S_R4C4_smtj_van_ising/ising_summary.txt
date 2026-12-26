@@ -1,0 +1,4 @@
+VAN HITL ISING ANALYSIS | run=2026-12-25_230926_device_018S_R4C4_smtj_van_ising | total_updates=88 | burn_sweeps=1
+BLOCK maxcut_4 (48 upd, valid=48/48, r_pre_med=37.1 Ohm CV=2.1%): TVD_B=0.570 | P_gs=0.977 (B=0.832) | <E>=-3.91 (B=-3.33)
+BLOCK ferro_4 (40 upd, valid=40/40, r_pre_med=36.0 Ohm CV=0.8%): TVD_B=0.584 | P_gs=1.000 (B=0.832) | <E>=-4.00 (B=-3.33)
+CAUSAL PAIR maxcut_4 vs ferro_4: G=27.53, df=1, p=1.55e-07

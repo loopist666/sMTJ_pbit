@@ -1,0 +1,24 @@
+t_s,phase_id,phase_name,event_kind,detail
+0.0030157000000000001,0,init,INIT,run started mode=real ceiling=1.98 V hold_comp=0.08 A high_i=0.05 A
+7.2467990000000002,1,init_audit,AUDIT_INIT,R(-0.10 V) = 229.9 Ohm [Intermediate_Nanogap]
+7.2500837000000002,2,mp_bias_map,MP_NEG_MAP,Starting R=229.9 Ohm -> neg map [-0.25 -0.35 -0.45 -0.55 -0.65 -0.75 -0.85 -0.95] V (20.0 s/step)
+28.6272527,2,mp_bias_map,MP_HOLD_METRIC,"mpn_01_m0p250 (-0.250 V): G_med=0.000286 S (R=3499 Ohm), K=5, plat=22, trans=4, H=2.28 bits"
+54.360505699999997,2,mp_bias_map,MP_HOLD_METRIC,"mpn_02_m0p350 (-0.350 V): G_med=0.000128 S (R=7786 Ohm), K=2, plat=19, trans=2, H=0.44 bits"
+80.631787700000004,2,mp_bias_map,MP_HOLD_METRIC,"mpn_03_m0p450 (-0.450 V): G_med=8.3e-05 S (R=1.205e+04 Ohm), K=1, plat=4, trans=1, H=1.00 bits"
+107.4829493,2,mp_bias_map,MP_HOLD_METRIC,"mpn_04_m0p550 (-0.550 V): G_med=6.96e-05 S (R=1.436e+04 Ohm), K=1, plat=11, trans=0, H=0.00 bits"
+134.87521510000002,2,mp_bias_map,MP_HOLD_METRIC,"mpn_05_m0p650 (-0.650 V): G_med=5.42e-05 S (R=1.846e+04 Ohm), K=1, plat=8, trans=0, H=0.00 bits"
+162.55176350000002,2,mp_bias_map,MP_HOLD_METRIC,"mpn_06_m0p750 (-0.750 V): G_med=4.93e-05 S (R=2.028e+04 Ohm), K=1, plat=4, trans=0, H=0.00 bits"
+190.58486810000002,2,mp_bias_map,MP_HOLD_METRIC,"mpn_07_m0p850 (-0.850 V): G_med=4.92e-05 S (R=2.031e+04 Ohm), K=1, plat=4, trans=0, H=0.00 bits"
+219.0007066,2,mp_bias_map,MP_HOLD_METRIC,"mpn_08_m0p950 (-0.950 V): G_med=5.19e-05 S (R=1.926e+04 Ohm), K=1, plat=19, trans=1, H=1.00 bits"
+222.81401890000001,2,mp_bias_map,MP_POS_MAP,Starting R=835.9 Ohm -> pos map [0.2 0.35 0.5 0.65] V (15.0 s/step)
+238.73126600000001,2,mp_bias_map,MP_HOLD_METRIC,"mpp_01_p0p200 (+0.200 V): G_med=0.0193 S (R=51.92 Ohm), K=1, plat=11, trans=1, H=1.00 bits"
+258.57737029999998,2,mp_bias_map,MP_HOLD_METRIC,"mpp_02_p0p350 (+0.350 V): G_med=0.0271 S (R=36.96 Ohm), K=3, plat=5, trans=2, H=1.36 bits"
+278.2716451,2,mp_bias_map,MP_HOLD_METRIC,"mpp_03_p0p500 (+0.500 V): G_med=0.0323 S (R=30.99 Ohm), K=1, plat=5, trans=1, H=0.99 bits"
+298.2996996,2,mp_bias_map,MP_HOLD_METRIC,"mpp_04_p0p650 (+0.650 V): G_med=0.0359 S (R=27.84 Ohm), K=1, plat=1, trans=0, H=0.00 bits"
+304.3173117,3,mp_enrich,MP_ENRICH_PLAN,Top biases [-0.25 0.35 -0.35] V x 2 -> order [0.35 -0.35 0.35 -0.35 -0.25 -0.25] V (25.0 s/hold)
+330.06200050000001,3,mp_enrich,MP_ENRICH_METRIC,"mpe_01_p0p350 (+0.350 V): G_med=0.0329 S, K=1, plat=1, trans=0, H=0.00 bits"
+359.78625249999999,3,mp_enrich,MP_ENRICH_METRIC,"mpe_02_m0p350 (-0.350 V): G_med=0.00658 S, K=1, plat=27, trans=1, H=0.80 bits"
+389.73885319999999,3,mp_enrich,MP_ENRICH_METRIC,"mpe_03_p0p350 (+0.350 V): G_med=0.0291 S, K=1, plat=3, trans=1, H=0.85 bits"
+419.68422699999996,3,mp_enrich,MP_ENRICH_METRIC,"mpe_04_m0p350 (-0.350 V): G_med=0.00555 S, K=3, plat=16, trans=2, H=1.54 bits"
+450.0149644,3,mp_enrich,MP_ENRICH_METRIC,"mpe_05_m0p250 (-0.250 V): G_med=0.00473 S, K=1, plat=2, trans=0, H=0.00 bits"
+480.30983959999998,3,mp_enrich,MP_ENRICH_METRIC,"mpe_06_m0p250 (-0.250 V): G_med=0.00486 S, K=1, plat=1, trans=0, H=0.00 bits"

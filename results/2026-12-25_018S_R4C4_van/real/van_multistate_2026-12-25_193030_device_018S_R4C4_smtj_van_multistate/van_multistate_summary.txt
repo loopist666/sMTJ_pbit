@@ -1,0 +1,22 @@
+VAN MULTISTATE ANALYSIS | run=2026-12-25_193030_device_018S_R4C4_smtj_van_multistate | status=completed | rows=5558
+  [s2_search] s2n_01_m0p200 (-0.200 V, 25.0 s): R_med=51.02 Ohm, K=4 [40.48 55.53 52.26 47.74] Ohm, P=[0.091 0.307 0.337 0.265], P_UP=0.909, dwell_mean=[2.195 2.482 4.076 3.214] s, trans=7 (up=4, dn=3)
+  [s2_search] s2n_02_m0p300 (-0.300 V, 24.9 s): R_med=883.2 Ohm [Intermediate_Nanogap], CV=16.90%, drift=+26.25%, PSD=-1.73 (K=1, dBIC=123.0)
+  [s2_search] s2n_03_m0p350 (-0.350 V, 24.9 s): R_med=1693 Ohm [Intermediate_Nanogap], CV=16.64%, drift=+29.92%, PSD=-1.71 (K=1, dBIC=86.3)
+  [s2_search] s2n_04_m0p400 (-0.400 V, 24.9 s): R_med=2296 Ohm, K=3 [1893.3 2251.86 2583.41] Ohm, P=[0.048 0.603 0.348], P_UP=0.952, dwell_mean=[1.175 4.882 4.229] s, trans=5 (up=3, dn=2)
+  [s2_search] s2n_05_m0p450 (-0.450 V, 24.9 s): R_med=3421 Ohm [Intermediate_Nanogap], CV=11.49%, drift=+17.19%, PSD=-1.44 (K=1, dBIC=-6.5)
+  [s2_search] s2n_06_m0p500 (-0.500 V, 24.9 s): R_med=5807 Ohm [Intermediate_Nanogap], CV=12.69%, drift=+19.96%, PSD=-1.64 (K=1, dBIC=36.7)
+  [s2_search] s2n_07_m0p600 (-0.600 V, 24.9 s): R_med=7445 Ohm [Intermediate_Nanogap], CV=11.70%, drift=+16.91%, PSD=-1.55 (K=1, dBIC=-15.9)
+  [s2_search] s2n_08_m0p750 (-0.750 V, 24.9 s): R_med=1.145e+05 Ohm [Tunneling_HR], CV=48.15%, drift=+82.79%, PSD=-1.96 (K=1, dBIC=-3.3)
+  [s2_search] s2n_09_m0p900 (-0.900 V, 25.0 s): R_med=3.272e+05 Ohm, K=2 [278874.79 460529.84] Ohm, P=[0.745 0.255], P_UP=0.255, dwell_mean=[5.789 2.973] s, trans=4 (up=2, dn=2)
+  [hrs_hold] retrap_s2n_09_m0p900_hold (-0.100 V, 15.0 s): R_med=3.431e+06 Ohm [Tunneling_HR], CV=13.92%, drift=-19.81%, PSD=-1.39 (K=1, dBIC=13.2)
+  [s2_search] s2n_10_m1p050 (-1.050 V, 25.0 s): R_med=7.867e+04 Ohm [Tunneling_HR], CV=277.99%, drift=+345265.69%, PSD=-1.77 (K=1, dBIC=201.6)
+  [hrs_hold] retrap_s2n_10_m1p050_hold (-0.100 V, 14.9 s): R_med=6.904e+07 Ohm [Deep_Trapped_HRS], CV=49.64%, drift=+90.17%, PSD=-0.97 (K=1, dBIC=2.0)
+  [s2_search] s2p_01_p0p250 (+0.250 V, 21.7 s): R_med=2.046e+10 Ohm [Deep_Trapped_HRS], CV=270.46%, drift=+15.76%, PSD=-1.39 (K=1, dBIC=67.3)
+  [hrs_hold] retrap_s2p_01_p0p250_hold (-0.100 V, 15.0 s): R_med=3.847e+09 Ohm [Deep_Trapped_HRS], CV=3.68%, drift=-3.59%, PSD=-0.18 (K=1, dBIC=-14.0)
+  [state_audit] final_retention (-0.100 V, 9.9 s): R_med=4.671e+09 Ohm [Deep_Trapped_HRS], CV=1.44%, drift=-0.01%, PSD=0.15 (K=1, dBIC=-6.8)
+STATE CATALOG (BTO-NiFe VAN Microstructure Mapping):
+  Metallic_LR          | n= 452 (8.6%) | R_med=48.98 Ohm [25.95..84.96] | CV=12.86% | Direct metallic percolation through bridged Ni-Fe nanopillar(s)
+  Intermediate_Nanogap | n=2217 (42.3%) | R_med=3019 Ohm [172.3..4.74e+04] | CV=12.94% | Partial percolation / critical BTO interfacial bridge & discrete trap switching
+  Tunneling_HR         | n= 881 (16.8%) | R_med=2.726e+05 Ohm [5.434e+04..4.811e+06] | CV=96.25% | Intact nanoscale BTO/interfacial tunnel barrier at pillar tip(s)
+  Deep_Trapped_HRS     | n=1690 (32.3%) | R_med=4.098e+09 Ohm [5.025e+06..4.587e+12] | CV=81.31% | Pinched-off ferroelectric BTO barrier / oxygen-vacancy depletion (metastable sticking)
+EVENTS LOGGED: 55 total (wake=1, high_i_enter=0, high_i_relaxed=0, high_i_cooldown=0)

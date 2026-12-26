@@ -1,0 +1,19 @@
+VAN MULTISTATE ANALYSIS | run=2026-12-25_185949_device_018S_R4C4_smtj_van_multistate | status=aborted (kit abort at +0.800 V: Compliance hit 5 times in a row during mode "read" (limit cfg.safety.max_compliance_hits = 5).) | rows=3022
+  [hrs_hold] init_hrs_hold (-0.100 V, 30.0 s): R_med=3.871e+09 Ohm [Deep_Trapped_HRS], CV=2.28%, drift=-1.30%, PSD=-0.16 (K=1, dBIC=171.4)
+  [s2_search] s2_01_m0p150 (-0.150 V, 15.4 s): R_med=46.53 Ohm [Metallic_LR], CV=0.85%, drift=+1.29%, PSD=-2.19 (K=1, dBIC=71.1)
+  [s2_search] s2_02_p0p150 (+0.150 V, 15.4 s): R_med=47.4 Ohm [Metallic_LR], CV=0.05%, drift=-0.03%, PSD=-0.35 (K=1, dBIC=284.3)
+  [s2_search] s2_03_m0p250 (-0.250 V, 15.7 s): R_med=49.48 Ohm [Metallic_LR], CV=1.58%, drift=+2.17%, PSD=-2.26 (K=1, dBIC=73.4)
+  [s2_search] s2_04_p0p250 (+0.250 V, 15.6 s): R_med=49.95 Ohm [Metallic_LR], CV=0.73%, drift=-1.03%, PSD=-1.51 (K=1, dBIC=44.6)
+  [s2_search] s2_05_m0p350 (-0.350 V, 15.8 s): R_med=149.2 Ohm [Intermediate_Nanogap], CV=47.92%, drift=+79.85%, PSD=-1.95 (K=1, dBIC=3.8)
+  [s2_search] s2_06_p0p350 (+0.350 V, 15.7 s): R_med=53.93 Ohm [Metallic_LR], CV=16.49%, drift=-2.33%, PSD=-0.50 (K=1, dBIC=530.5)
+  [s2_search] s2_07_m0p450 (-0.450 V, 16.6 s): R_med=334.9 Ohm [Intermediate_Nanogap], CV=14.83%, drift=+17.78%, PSD=-1.01 (K=1, dBIC=355.6)
+  [s2_search] s2_08_p0p450 (+0.450 V, 15.9 s): R_med=49.67 Ohm [Metallic_LR], CV=25.17%, drift=-1.16%, PSD=-0.46 (K=1, dBIC=550.9)
+  [s2_search] s2_09_m0p600 (-0.600 V, 17.1 s): R_med=535.8 Ohm [Intermediate_Nanogap], CV=22.70%, drift=+31.35%, PSD=-0.85 (K=1, dBIC=420.4)
+  [s2_search] s2_10_p0p600 (+0.600 V, 16.0 s): R_med=46.81 Ohm [Metallic_LR], CV=29.44%, drift=-1.27%, PSD=-0.47 (K=1, dBIC=487.8)
+  [s2_search] s2_11_m0p800 (-0.800 V, 16.7 s): R_med=470.2 Ohm [Intermediate_Nanogap], CV=26.14%, drift=+21.28%, PSD=-1.56 (K=1, dBIC=108.8)
+  [s2_search] s2_12_p0p800 (+0.800 V, 7.5 s): R_med=28.06 Ohm [Metallic_LR], CV=399.32%, drift=-85.21%, PSD=-0.63 (K=1, dBIC=90.7)
+STATE CATALOG (BTO-NiFe VAN Microstructure Mapping):
+  Metallic_LR          | n=1779 (59.8%) | R_med=49.49 Ohm [26.93..97.38] | CV=59.21% | Direct metallic percolation through bridged Ni-Fe nanopillar(s)
+  Intermediate_Nanogap | n= 840 (28.2%) | R_med=388.7 Ohm [100.1..2885] | CV=27.90% | Partial percolation / critical BTO interfacial bridge & discrete trap switching
+  Deep_Trapped_HRS     | n= 357 (12.0%) | R_med=3.874e+09 Ohm [1.11e+07..4.996e+09] | CV=2.28% | Pinched-off ferroelectric BTO barrier / oxygen-vacancy depletion (metastable sticking)
+EVENTS LOGGED: 17 total (wakeup events: 1)

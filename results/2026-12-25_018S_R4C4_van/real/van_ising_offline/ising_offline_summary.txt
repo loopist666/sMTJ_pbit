@@ -1,0 +1,30 @@
+REAL-DATA VAN ISING & POTTS SOLVER | pooled_samples=14467 | signed_bins=25 | G_th=0.0003182 S (R_th=3142.6 Ohm)
+K=3 BAND EDGES: s1(Low-G) < 0.0002987 S <= s2(Mid-G) < 0.0007126 S <= s3(High-G) | neg logistic V50=0.319 V, w=0.350 V
+  BIN  -1.05 V (n= 122): P_open(m=+1)=1.000 | P_band=[1.000, 0.000, 0.000]
+  BIN  -0.95 V (n= 245): P_open(m=+1)=0.510 | P_band=[0.510, 0.000, 0.490]
+  BIN  -0.90 V (n= 668): P_open(m=+1)=0.446 | P_band=[0.446, 0.379, 0.175]
+  BIN  -0.85 V (n= 612): P_open(m=+1)=0.404 | P_band=[0.404, 0.585, 0.011]
+  BIN  -0.80 V (n= 366): P_open(m=+1)=0.000 | P_band=[0.000, 0.904, 0.096]
+  BIN  -0.75 V (n= 555): P_open(m=+1)=1.000 | P_band=[1.000, 0.000, 0.000]
+  BIN  -0.70 V (n= 367): P_open(m=+1)=0.000 | P_band=[0.000, 0.954, 0.046]
+  BIN  -0.65 V (n= 247): P_open(m=+1)=1.000 | P_band=[1.000, 0.000, 0.000]
+  BIN  -0.60 V (n= 311): P_open(m=+1)=1.000 | P_band=[1.000, 0.000, 0.000]
+  BIN  -0.55 V (n= 616): P_open(m=+1)=0.403 | P_band=[0.403, 0.000, 0.597]
+  BIN  -0.50 V (n= 310): P_open(m=+1)=1.000 | P_band=[1.000, 0.000, 0.000]
+  BIN  -0.45 V (n= 927): P_open(m=+1)=0.487 | P_band=[0.447, 0.155, 0.398]
+  BIN  -0.40 V (n= 677): P_open(m=+1)=0.000 | P_band=[0.000, 0.458, 0.542]
+  BIN  -0.35 V (n=1538): P_open(m=+1)=0.157 | P_band=[0.157, 0.155, 0.689]
+  BIN  -0.31 V (n=1045): P_open(m=+1)=0.705 | P_band=[0.000, 0.705, 0.295]
+  BIN  -0.30 V (n=1045): P_open(m=+1)=0.705 | P_band=[0.000, 0.705, 0.295]
+  BIN  -0.28 V (n= 737): P_open(m=+1)=1.000 | P_band=[0.111, 0.889, 0.000]
+  BIN  -0.25 V (n=1975): P_open(m=+1)=0.444 | P_band=[0.135, 0.356, 0.509]
+  BIN  -0.22 V (n= 736): P_open(m=+1)=1.000 | P_band=[1.000, 0.000, 0.000]
+  BIN  -0.20 V (n=1047): P_open(m=+1)=0.705 | P_band=[0.705, 0.000, 0.295]
+  BIN  -0.19 V (n=1047): P_open(m=+1)=0.705 | P_band=[0.705, 0.000, 0.295]
+  BIN  +0.20 V (n= 187): P_open(m=+1)=0.000 | P_band=[0.000, 0.000, 1.000]
+  BIN  +0.35 V (n= 806): P_open(m=+1)=0.000 | P_band=[0.000, 0.000, 1.000]
+  BIN  +0.50 V (n= 187): P_open(m=+1)=0.000 | P_band=[0.000, 0.000, 1.000]
+  BIN  +0.65 V (n= 186): P_open(m=+1)=0.000 | P_band=[0.000, 0.000, 1.000]
+ISING maxcut_4  (beta=0.90, 25 trials x 60 sweeps): TVD_B=0.026 | P_gs=0.852 (B=0.859) | <E>=-3.407 (B=-3.432) | GS_reach=100% (med TTS=1.0 sw)
+ISING ferro_4   (beta=0.90, 25 trials x 60 sweeps): TVD_B=0.113 | P_gs=0.849 (B=0.859) | <E>=-3.393 (B=-3.432) | GS_reach=100% (med TTS=1.0 sw)
+POTTS 3-COLORING 6-NODE (9 edges, K=3 VAN bands [-1.05V->s1, -0.70V->s2, 0.20V->s3]): Device solve=100.0% (med TTS=1.0 sw, final <E>=0.000) vs Uniform baseline=100.0% (med TTS=4.0 sw, final <E>=0.460)

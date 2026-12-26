@@ -1,0 +1,5 @@
+VAN HITL K=3 POTTS ANALYSIS | run=2026-12-26_001859_device_018S_R4C4_smtj_van_potts | total_updates=108 | burn_sweeps=1 | th1=2.23x | th2=5.41x
+BLOCK coloring3_6node (60 upd, valid=60/60, r_pre=37.3 Ohm CV=2.4%): initE=+9 -> <E>=+0.74 (target=+0) | P_gs=0.315 (end=0.444) | TTS=2 sw (9 upd) | occ=[0.33,0.37,0.30] H=1.58 bits
+BLOCK ferro3_6node    (48 upd, valid=48/48, r_pre=37.4 Ohm CV=2.3%): initE=+0 -> <E>=-9.00 (target=-9) | P_gs=1.000 (end=1.000) | TTS=1 sw (6 upd) | occ=[0.00,0.00,1.00] H=-0.00 bits
+POOLED TRANSITION MATRIX (all 108 cycles): occ=[0.176, 0.213, 0.611], H=1.35 bits
+CAUSAL EDGE CONTRAST coloring3_6node vs ferro3_6node (post sweep-ends 9 vs 7): same=[6 vs 63], G=156.60, df=1, p=6.26e-36

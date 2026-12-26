@@ -1,0 +1,22 @@
+run 2026-12-25_013853_device_018S_R4C4_smtj_smtj_s2a_sweep_low: plan s2a_sweep_low, status aborted (open: |R| > 1000 Ohm for 5.0 s at +0.400 V (I = 1.87e-06 A)); 20 of 25 segments reached, 2986 readings, 0 decisions
+stop in segment 20 swp_10_p0p400: open: |R| > 1000 Ohm for 5.0 s at +0.400 V (I = 1.87e-06 A)
+check: contact -0.010 V R = 38.76 Ohm (ok); ladder -0.01 V 38.77 Ohm | -0.05 V 38.14 Ohm | -0.10 V 37.80 Ohm
+hold swp_01_m0p150          noise      -0.15 V: mean|I|   4.031 mA, sigma_resid     0.6 uA, std     1.5 uA, AC1 +0.75, band    0.4 uA, drift  +0.26 uA/s, R  37.21 Ohm, n 248 [record 20.0 s: window ends at 20.0 s]
+hold ref_01_after_m0p150    ref_base   -0.05 V: mean|I|   1.312 mA, sigma_resid     0.2 uA, std     0.2 uA, AC1 +0.51, band    0.1 uA, drift  -0.02 uA/s, R  38.10 Ohm, n 62 [record 5.0 s: window shortened to 1.7-5.0 s]
+hold swp_02_p0p150          noise      +0.15 V: mean|I|   3.988 mA, sigma_resid     0.4 uA, std     0.9 uA, AC1 +0.70, band    0.3 uA, drift  -0.15 uA/s, R  37.61 Ohm, n 250 [record 20.0 s: window ends at 20.0 s]
+hold ref_02_after_p0p150    ref_base   -0.05 V: mean|I|   1.311 mA, sigma_resid     0.2 uA, std     0.2 uA, AC1 +0.52, band    0.2 uA, drift  -0.04 uA/s, R  38.13 Ohm, n 63 [record 5.1 s: window shortened to 1.7-5.1 s]
+hold swp_03_m0p200          noise      -0.20 V: mean|I|   5.442 mA, sigma_resid     1.0 uA, std     1.0 uA, AC1 +0.85, band    0.6 uA, drift  +0.09 uA/s, R  36.75 Ohm, n 249 [record 20.0 s: window ends at 20.0 s]
+hold ref_03_after_m0p200    ref_base   -0.05 V: mean|I|   1.312 mA, sigma_resid     0.1 uA, std     0.1 uA, AC1 +0.36, band    0.1 uA, drift  -0.05 uA/s, R  38.10 Ohm, n 63 [record 5.1 s: window shortened to 1.7-5.1 s]
+hold swp_04_p0p200          noise      +0.20 V: mean|I|   5.357 mA, sigma_resid     1.0 uA, std     1.2 uA, AC1 +0.81, band    0.5 uA, drift  +0.02 uA/s, R  37.33 Ohm, n 249 [record 20.0 s: window ends at 20.0 s]
+hold ref_04_after_p0p200    ref_base   -0.05 V: mean|I|   1.312 mA, sigma_resid     0.1 uA, std     0.2 uA, AC1 +0.44, band    0.1 uA, drift  +0.11 uA/s, R  38.10 Ohm, n 63 [record 5.1 s: window shortened to 1.7-5.1 s]
+hold swp_05_m0p250          noise      -0.25 V: mean|I|   6.747 mA, sigma_resid    27.7 uA, std   109.2 uA, AC1 +1.00, band   12.6 uA, drift -19.73 uA/s, R  36.82 Ohm, n 248 [record 20.0 s: window ends at 20.0 s]
+hold ref_05_after_m0p250    ref_base   -0.05 V: mean|I|   1.225 mA, sigma_resid     0.3 uA, std     0.4 uA, AC1 +0.71, band    0.2 uA, drift  -0.28 uA/s, R  40.81 Ohm, n 62 [record 5.0 s: window shortened to 1.7-5.0 s]
+hold swp_06_p0p250          noise      +0.25 V: mean|I|   6.155 mA, sigma_resid    50.1 uA, std    90.9 uA, AC1 +0.99, band   10.5 uA, drift  -8.56 uA/s, R  40.46 Ohm, n 249 [record 20.1 s: window ends at 20.1 s]
+hold ref_06_after_p0p250    ref_base   -0.05 V: mean|I|   1.201 mA, sigma_resid     0.5 uA, std     0.4 uA, AC1 +0.85, band    0.2 uA, drift  -0.31 uA/s, R  41.64 Ohm, n 63 [record 5.1 s: window shortened to 1.7-5.1 s]
+hold swp_07_m0p300          noise      -0.30 V: mean|I|   7.678 mA, sigma_resid   135.1 uA, std   119.8 uA, AC1 +1.00, band   16.4 uA, drift -17.30 uA/s, R  38.91 Ohm, n 249 [record 20.0 s: window ends at 20.0 s]
+hold ref_07_after_m0p300    ref_base   -0.05 V: mean|I|   1.176 mA, sigma_resid     0.1 uA, std     0.1 uA, AC1 +0.34, band    0.1 uA, drift  -0.02 uA/s, R  42.52 Ohm, n 62 [record 5.0 s: window shortened to 1.7-5.0 s]
+hold swp_08_p0p300          noise      +0.30 V: mean|I|   7.943 mA, sigma_resid    99.5 uA, std    67.5 uA, AC1 +1.00, band   11.0 uA, drift +12.22 uA/s, R  37.72 Ohm, n 250 [record 20.0 s: window ends at 20.0 s]
+hold ref_08_after_p0p300    ref_base   -0.05 V: mean|I|   1.284 mA, sigma_resid     0.2 uA, std     0.2 uA, AC1 +0.76, band    0.2 uA, drift  +0.02 uA/s, R  38.95 Ohm, n 62 [record 5.0 s: window shortened to 1.7-5.0 s]
+hold swp_09_m0p400          noise      -0.40 V: mean|I|   1.545 mA, sigma_resid   312.5 uA, std   371.7 uA, AC1 +0.87, band  215.9 uA, drift -28.31 uA/s, R 262.51 Ohm, n 249 [record 20.1 s: window ends at 20.1 s]
+hold ref_09_after_m0p400    ref_base   -0.05 V: mean|I|   0.155 mA, sigma_resid     0.4 uA, std     0.3 uA, AC1 +0.69, band    0.2 uA, drift  +0.15 uA/s, R 322.19 Ohm, n 63 [record 5.1 s: window shortened to 1.7-5.1 s]
+hold swp_10_p0p400          noise      +0.40 V: mean|I|   0.002 mA, sigma_resid     0.0 uA, std     0.0 uA, AC1 -0.05, band    0.0 uA, drift  +0.02 uA/s, R 212260.60 Ohm, n 43 [record 3.4 s: window shortened to 1.1-3.4 s]

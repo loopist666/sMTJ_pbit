@@ -1,0 +1,11 @@
+t_s,phase_id,phase_name,event_kind,detail
+0.0028066999999999996,0,init,INIT,started mode=real ceiling=1.95V set_V=+0.40V dc_comp=0.08A
+1.509571,1,potts_cal,AUDIT_INIT,R(-0.10V)=51.07 Ohm
+1.5150344,1,potts_cal,CAL_START,28 cycles across [0.18 0.21 0.26 0.32 0.4 0.52 0.66] V
+111.8406834,1,potts_cal,CAL_DONE,"K*=5 th=[1.7 2.87 3.89 5.09] (bic_k5, 28/28 valid)"
+111.85555459999999,2,potts_gibbs,BLOCK_START,"Block 1 coloring5_prism: n=10, K=5, sweeps=8, target=0, s0=[1 1 1 1 1 1 1 1 1 1]"
+426.81863680000004,2,potts_gibbs,BLOCK_START,"Block 2 target_s1: n=4, K=5, sweeps=3, target=1, s0=[1 2 3 4]"
+474.16257990000003,2,potts_gibbs,BLOCK_START,"Block 3 target_s2: n=4, K=5, sweeps=3, target=2, s0=[1 2 3 4]"
+521.56860040000004,2,potts_gibbs,BLOCK_START,"Block 4 target_s3: n=4, K=5, sweeps=3, target=3, s0=[1 2 3 4]"
+568.65136240000004,2,potts_gibbs,BLOCK_START,"Block 5 target_s4: n=4, K=5, sweeps=3, target=4, s0=[1 2 3 4]"
+616.06279610000001,2,potts_gibbs,BLOCK_START,"Block 6 target_s5: n=4, K=5, sweeps=3, target=5, s0=[1 2 3 4]"

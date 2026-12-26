@@ -1,0 +1,43 @@
+RUN SUMMARY
+===========
+
+test_name      : van_multistate
+run_id         : 2026-12-25_185949_device_018S_R4C4_smtj_van_multistate
+device_id      : 018S_R4C4_smtj
+started        : 2026-12-25T18:59:49
+finished       : 2026-12-25T19:04:42
+elapsed_s      : 292.05
+status         : aborted
+reason         : kit abort at +0.800 V: Compliance hit 5 times in a row during mode "read" (limit cfg.safety.max_compliance_hits = 5).
+rows_written   : 3022
+
+INSTRUMENT
+identity       : KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+resource       : 169.254.66.232:5230
+simulated      : 0
+dry_run        : 0
+channel        : SMU1
+commands sent  : 3166
+pulses applied : 0
+compliance hits: 5
+aborted        : 1
+last_error     : Compliance hit 5 times in a row during mode "read" (limit cfg.safety.max_compliance_hits = 5).
+
+KEY PARAMETERS
+read_voltage_V    : -0.0100
+read_averages     : 3
+verify_delay_s    : 0.1
+dc_compliance_A   : 0.001
+pulse_compliance_A: 0.001
+max_abs_voltage_V : 1.9
+max_abs_current_A : 0.135
+
+RESULTS
+n_readings            : 3022
+n_segments            : 40
+n_recoveries          : 1
+n_woken               : 1
+max_abs_V             : 0.8
+elapsed_s             : 291.2
+stop_kind             : aborted
+stop_reason           : kit abort at +0.800 V: Compliance hit 5 times in a row during mode "read" (limit cfg.safety.max_compliance_hits = 5).

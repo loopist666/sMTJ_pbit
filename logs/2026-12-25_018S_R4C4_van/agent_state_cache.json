@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-12-26T01:22:30",
+  "device_id": "018S_R4C4_smtj",
+  "current_state": "S5_SAFE_ABORT_HOLD",
+  "auditor_model": "Gemini 4 Carbon",
+  "executor_model": "Gemini 4 Helium",
+  "safety_envelope": {
+    "max_voltage_V": 1.95,
+    "max_compliance_A": 0.08,
+    "min_resistance_ohm": 8.0,
+    "gates_confirmed": false
+  },
+  "last_verified_metrics": {
+    "read_voltage_V": -0.1,
+    "resistance_ohm": 186.64,
+    "observed_discrete_states": [
+      "Real HITL Adaptive Potts run 2026-12-26_010956 (5913 rows, 664.0 s, 140/140 valid upd, 0 comp hits, max|V|=0.660 V, R in 33.97..294.77 Ohm, n_woken=0)",
+      "Live online K* discovery: K*=5 (bic_k5, BIC=-119.8, th=[1.70, 2.87, 3.89, 5.09]x, cal 28/28 valid)",
+      "Real coloring5_prism (80 upd): initE=+25 -> best E=+2, <E>=+9.39, P_gs=0.000, occ=[0.014,0.13,0.46,0.27,0.13], H=1.88 bits",
+      "Real target_s1..s5 (12 upd each): P_gs=0.000; final acc=[0.50, 0.00, 0.75, 0.00, 0.00]; causal contrast G=0.26, p=0.609",
+      "Real per-state selectivity (all 168 cycles): s1=44.0 Ohm (0.33), s2=103.5 Ohm (0.60), s3=135.2 Ohm (0.88 @ 0.195V), s4=168.3 Ohm (0.83 @ 0.59V, col_rec=1.00), s5=222.5 Ohm (0.76 @ 0.66V, col_rec=1.00)"
+    ],
+    "p_up_by_bias": {
+      "0.180_s2": 0.6,
+      "0.195_s3": 0.879,
+      "0.590_s4": 0.833,
+      "0.660_s5": 0.765
+    }
+  },
+  "active_hypothesis": "Live 4200A-SCS run 2026-12-26_010956 safely auto-discovered K*=5 (bic_k5) and completed 140 cycles with 0 compliance hits and 0 GO trapping, confirming real-time selectivity for s3 (88%), s4 (83%), s5 (76%). However, two physical effects degraded closed-loop solving vs K*=5: (1) post-cal barrier softening depleted s1 (occ=1.4%, P=0.33 at 0.18 V) while s3 dominated low biases; (2) R_pre drift to 42.6-46.2 Ohm pushed R_post/R_pre for 187-207 Ohm below th4=5.09x, aliasing s5 into s4 and yielding coloring5 P_gs=0 and G=0.26 (p=0.609).",
+  "excluded_scope": [
+    "memristor_analog_tuning",
+    "rigorous_restart_consistency"
+  ],
+  "next_allowed_action": "Await user decision: decode using absolute R_post thresholds (immune to R_pre drift) + stronger +0.50 V entry reset and enforce conservative max K=3..4 admissible ceiling (minPeakP>=0.70) before re-testing live"
+}

@@ -1,0 +1,5 @@
+regime,n_samples,occ_frac,R_med_ohm,R_min_ohm,R_max_ohm,mean_cv_pct,n_multistate_holds,physical_inference
+Metallic_LR,452,0.0862595419847328,48.9767755105948,25.953091993118,84.9551035033816,12.8596877861811,1,Direct metallic percolation through bridged Ni-Fe nanopillar(s)
+Intermediate_Nanogap,2217,0.423091603053435,3019.47156563627,172.280928391842,47401.8718051138,12.9382687429014,1,Partial percolation / critical BTO interfacial bridge & discrete trap switching
+Tunneling_HR,881,0.168129770992366,272641.762356352,54337.8697692038,4811350.55331734,96.2499467690033,1,Intact nanoscale BTO/interfacial tunnel barrier at pillar tip(s)
+Deep_Trapped_HRS,1690,0.322519083969466,4098300583.47372,5025064.07741865,4586733058098.77,81.3053889721779,0,Pinched-off ferroelectric BTO barrier / oxygen-vacancy depletion (metastable sticking)

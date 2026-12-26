@@ -1,0 +1,14 @@
+MULTISTATE P-BIT ANALYSIS | run=2026-12-25_013853_device_018S_R4C4_smtj_smtj_s2a_sweep_low | status=aborted (open: |R| > 1000 Ohm for 5.0 s at +0.400 V (I = 1.87e-06 A)) | rows=2986
+zero-bias rest: n=58, median I0=+1.89e-06 A, max|I0|=4.36e-06 A
+baseline (-0.05 V ref_base): 9 checkpoints, R_init=38.1 Ohm -> R_final=322.2 Ohm (net +745.58%, max excursion 745.58%)
+  hold swp_01_m0p150 (-0.150 V, 19.9 s, n=248): R_med=37.21 Ohm, CV=0.04%, drift=-0.07% -> SINGLE-STATE (K=1) | dBIC=-13.3, sep=1.23 sigma | P_UP(median-split)=0.500
+  hold swp_02_p0p150 (+0.150 V, 20.0 s, n=250): R_med=37.61 Ohm, CV=0.02%, drift=+0.04% -> SINGLE-STATE (K=1) | dBIC=-14.0, sep=0.81 sigma | P_UP(median-split)=0.500
+  hold swp_03_m0p200 (-0.200 V, 19.9 s, n=249): R_med=36.75 Ohm, CV=0.03%, drift=-0.02% -> SINGLE-STATE (K=1) | dBIC=-14.1, sep=1.00 sigma | P_UP(median-split)=0.498
+  hold swp_04_p0p200 (+0.200 V, 19.9 s, n=249): R_med=37.33 Ohm, CV=0.02%, drift=+0.01% -> SINGLE-STATE (K=1) | dBIC=1.9, sep=2.65 sigma | P_UP(median-split)=0.498
+  hold swp_05_m0p250 (-0.250 V, 19.9 s, n=248): R_med=36.82 Ohm, CV=1.67%, drift=+2.22% -> SINGLE-STATE (K=1) | dBIC=59.9, sep=1.61 sigma | P_UP(median-split)=0.500
+  hold swp_06_p0p250 (+0.250 V, 20.0 s, n=249): R_med=40.46 Ohm, CV=1.67%, drift=+2.26% -> SINGLE-STATE (K=1) | dBIC=32.4, sep=3.22 sigma | P_UP(median-split)=0.498
+  hold swp_07_m0p300 (-0.300 V, 19.9 s, n=249): R_med=38.91 Ohm, CV=3.87%, drift=+1.14% -> SINGLE-STATE (K=1) | dBIC=197.5, sep=1.49 sigma | P_UP(median-split)=0.498
+  hold swp_08_p0p300 (+0.300 V, 19.9 s, n=250): R_med=37.72 Ohm, CV=2.45%, drift=-1.39% -> SINGLE-STATE (K=1) | dBIC=262.5, sep=3.04 sigma | P_UP(median-split)=0.500
+  hold swp_09_m0p400 (-0.400 V, 20.0 s, n=249): R_med=262.5 Ohm, CV=24.13%, drift=-2.81% -> MULTISTATE K=2 | R_states=[209.3 306.04] Ohm | P=[0.446 0.554] | P_UP=0.554 | mean_dwell=[1.738 1.8] s | trans=10
+  hold swp_10_p0p400 (+0.400 V, 3.3 s, n=43): R_med=2.123e+05 Ohm, CV=1.57%, drift=-1.85% -> SINGLE-STATE (K=1) | dBIC=-10.2, sep=0.42 sigma | P_UP(median-split)=0.488
+SMTJ VERDICT multistate YES: discrete switching detected in 1/10 hold(s) at V = -0.4 V.

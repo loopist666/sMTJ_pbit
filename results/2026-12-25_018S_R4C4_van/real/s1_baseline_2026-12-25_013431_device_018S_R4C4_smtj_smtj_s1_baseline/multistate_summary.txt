@@ -1,0 +1,8 @@
+MULTISTATE P-BIT ANALYSIS | run=2026-12-25_013431_device_018S_R4C4_smtj_smtj_s1_baseline | status=completed | rows=1303
+zero-bias rest: n=34, median I0=+3.8e-06 A, max|I0|=4.58e-06 A
+baseline (-0.05 V ref_base): 1 checkpoints, R_init=38.12 Ohm -> R_final=38.12 Ohm (net +0.00%, max excursion 0.00%)
+  hold base_m0p050 (-0.050 V, 20.0 s, n=257): R_med=38.13 Ohm, CV=0.02%, drift=-0.02% -> SINGLE-STATE (K=1) | dBIC=-9.6, sep=1.12 sigma | P_UP(median-split)=0.494
+  hold base_p0p050 (+0.050 V, 20.0 s, n=251): R_med=38.08 Ohm, CV=0.01%, drift=-0.01% -> SINGLE-STATE (K=1) | dBIC=-15.2, sep=0.38 sigma | P_UP(median-split)=0.498
+  hold base_m0p100 (-0.100 V, 20.0 s, n=250): R_med=37.79 Ohm, CV=0.01%, drift=-0.00% -> SINGLE-STATE (K=1) | dBIC=-15.0, sep=1.58 sigma | P_UP(median-split)=0.500
+  hold base_p0p100 (+0.100 V, 20.0 s, n=249): R_med=37.92 Ohm, CV=0.01%, drift=+0.01% -> SINGLE-STATE (K=1) | dBIC=-16.1, sep=0.94 sigma | P_UP(median-split)=0.498
+SMTJ VERDICT multistate NO: 0/4 hold(s) met discrete multi-state switching criteria.

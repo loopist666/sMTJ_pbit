@@ -1,0 +1,1 @@
+[2026-12-25 02:23:36.755] SAFETY smtj stop (safety) in segment 24 ref_11_after_m1p30: open: |R| > 5e+06 Ohm for 5.1 s at -0.100 V (I = -2.09e-11 A)

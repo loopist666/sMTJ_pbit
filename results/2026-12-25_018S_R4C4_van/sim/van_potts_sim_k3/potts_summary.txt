@@ -1,0 +1,14 @@
+VAN HITL ADAPTIVE K*=3 POTTS ANALYSIS | run=2026-12-26_003241_device_018S_R4C4_smtj_van_potts | total_updates=84 | burn_sweeps=1 | th=[2.18 5.16]
+  CAL K=2: BIC=  -74.9 | minSep=4.55x | minCnt=8 | minPeakP=1.00 | adm=1 | sel=0 | ratios=[1.19 5.43]
+  CAL K=3: BIC= -172.3 | minSep=1.69x | minCnt=8 | minPeakP=1.00 | adm=1 | sel=1 | ratios=[1.19 3.97 6.7]
+  CAL K=4: BIC= -175.0 | minSep=1.07x | minCnt=3 | minPeakP=0.25 | adm=0 | sel=0 | ratios=[1.19 3.8 4.08 6.7]
+  CAL K=5: BIC= -178.7 | minSep=1.06x | minCnt=3 | minPeakP=0.25 | adm=0 | sel=0 | ratios=[1.15 1.22 3.8 4.08 6.7]
+BLOCK coloring3_prism (48 upd, valid=48/48, r_pre=37.3 Ohm CV=2.0%): initE=+9.0 -> <E>=+0.29 (target=+0.0) | P_gs=0.762 (end=0.857) | TTS=3 sw (15 upd) | occ=[0.33 0.33 0.33] H=1.58 bits
+BLOCK target_s1       (12 upd, valid=12/12, r_pre=37.5 Ohm CV=1.6%): initE=-3.4 -> <E>=-6.75 (target=-8.8) | P_gs=0.500 (end=0.500) | TTS=2 sw (5 upd) | occ=[0.75 0.25 0] H=0.81 bits
+BLOCK target_s2       (12 upd, valid=12/12, r_pre=38.0 Ohm CV=1.6%): initE=-2.2 -> <E>=-5.95 (target=-8.8) | P_gs=0.375 (end=0.000) | TTS=1 sw (4 upd) | occ=[0.38 0.62 0] H=0.95 bits
+BLOCK target_s3       (12 upd, valid=12/12, r_pre=37.2 Ohm CV=1.0%): initE=-2.2 -> <E>=-8.80 (target=-8.8) | P_gs=1.000 (end=1.000) | TTS=1 sw (4 upd) | occ=[0 0 1] H=-0.00 bits
+POOLED TRANSITION MATRIX (84 cycles, K*=3): occ=[0.33 0.33 0.33], H=1.58 bits
+CAUSAL EDGE CONTRAST coloring3_prism vs consensus_all: same_frac=[0.016 vs 0.750], G=54.06, df=1, p=1.94e-13
+PER-STATE s=1 (R=45.0 Ohm, 1.20x, V*=0.180V, peakP=1.00): col_occ=0.33 col_rec=1.00 | target_sol=0.50 acc=0.50 TTS=5 upd
+PER-STATE s=2 (R=145.0 Ohm, 3.89x, V*=0.290V, peakP=1.00): col_occ=0.33 col_rec=0.91 | target_sol=0.00 acc=0.50 TTS=4 upd
+PER-STATE s=3 (R=253.2 Ohm, 6.78x, V*=0.520V, peakP=1.00): col_occ=0.33 col_rec=0.94 | target_sol=1.00 acc=1.00 TTS=4 upd

@@ -1,0 +1,44 @@
+RUN SUMMARY
+===========
+
+test_name      : smtj_s1_baseline
+run_id         : 2026-12-25_013431_device_018S_R4C4_smtj_smtj_s1_baseline
+device_id      : 018S_R4C4_smtj
+started        : 2026-12-25T01:34:31
+finished       : 2026-12-25T01:36:34
+elapsed_s      : 121.97
+status         : completed
+rows_written   : 1303
+
+INSTRUMENT
+identity       : KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+resource       : 169.254.66.232:5230
+simulated      : 0
+dry_run        : 0
+channel        : SMU1
+commands sent  : 1348
+pulses applied : 0
+compliance hits: 0
+aborted        : 0
+
+KEY PARAMETERS
+read_voltage_V    : -0.0100
+read_averages     : 3
+verify_delay_s    : 0.1
+dc_compliance_A   : 0.001
+pulse_compliance_A: 0.001
+max_abs_voltage_V : 0.5
+max_abs_current_A : 0.135
+
+RESULTS
+plan                  : s1_baseline
+n_segments_planned    : 6
+n_segments_done       : 6
+n_readings            : 1303
+n_decisions           : 0
+max_abs_V             : 0.1
+est_s                 : 124.595
+budget_s              : 306.892
+stopped               : 0
+stop_kind             : 
+stop_reason           : 

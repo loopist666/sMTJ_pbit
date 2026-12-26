@@ -1,0 +1,42 @@
+RUN SUMMARY
+===========
+
+test_name      : van_ising
+run_id         : 2026-12-25_230926_device_018S_R4C4_smtj_van_ising
+device_id      : 018S_R4C4_smtj
+started        : 2026-12-25T23:09:26
+finished       : 2026-12-25T23:16:29
+elapsed_s      : 421.76
+status         : completed
+rows_written   : 3886
+
+INSTRUMENT
+identity       : KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+resource       : 169.254.66.232:5230
+simulated      : 0
+dry_run        : 0
+channel        : SMU1
+commands sent  : 5191
+pulses applied : 0
+compliance hits: 0
+aborted        : 0
+
+KEY PARAMETERS
+read_voltage_V    : -0.0100
+read_averages     : 3
+verify_delay_s    : 0.1
+dc_compliance_A   : 0.001
+pulse_compliance_A: 0.001
+max_abs_voltage_V : 1.95
+max_abs_current_A : 0.135
+
+RESULTS
+n_readings            : 3886
+n_updates             : 88
+V50_V                 : 0.24
+w_V                   : 0.025
+n_woken               : 0
+max_abs_V             : 0.5
+elapsed_s             : 420.89
+stop_kind             : 
+stop_reason           : 

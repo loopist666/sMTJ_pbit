@@ -1,0 +1,7 @@
+run 2026-12-25_013431_device_018S_R4C4_smtj_smtj_s1_baseline: plan s1_baseline, status completed; 6 of 6 segments reached, 1303 readings, 0 decisions
+check: contact -0.010 V R = 38.75 Ohm (ok); ladder -0.01 V 38.75 Ohm | -0.02 V 38.33 Ohm | -0.05 V 38.14 Ohm | +0.05 V 38.09 Ohm | -0.10 V 37.80 Ohm | +0.10 V 37.92 Ohm
+hold base_m0p050            noise      -0.05 V: mean|I|   1.311 mA, sigma_resid     0.2 uA, std     0.2 uA, AC1 +0.64, band    0.1 uA, drift  +0.02 uA/s, R  38.13 Ohm, n 257 [record 20.1 s: window ends at 20.1 s]
+hold base_p0p050            noise      +0.05 V: mean|I|   1.313 mA, sigma_resid     0.2 uA, std     0.2 uA, AC1 +0.49, band    0.1 uA, drift  +0.01 uA/s, R  38.08 Ohm, n 251 [record 20.1 s: window ends at 20.1 s]
+hold base_m0p100            noise      -0.10 V: mean|I|   2.646 mA, sigma_resid     0.3 uA, std     0.3 uA, AC1 +0.47, band    0.2 uA, drift  +0.01 uA/s, R  37.79 Ohm, n 250 [record 20.1 s: window ends at 20.1 s]
+hold base_p0p100            noise      +0.10 V: mean|I|   2.637 mA, sigma_resid     0.3 uA, std     0.3 uA, AC1 +0.68, band    0.2 uA, drift  -0.01 uA/s, R  37.92 Ohm, n 249 [record 20.1 s: window ends at 20.1 s]
+hold base_return_m0p050     ref_base   -0.05 V: mean|I|   1.312 mA, sigma_resid     0.2 uA, std     0.2 uA, AC1 +0.60, band    0.1 uA, drift  +0.01 uA/s, R  38.12 Ohm, n 186 [record 15.0 s: window ends at 15.0 s]

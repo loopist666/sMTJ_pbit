@@ -1,0 +1,15 @@
+MULTISTATE P-BIT ANALYSIS | run=2026-12-25_021822_device_018S_R4C4_smtj_smtj_s2_wide_1p5v | status=aborted (open: |R| > 5e+06 Ohm for 5.1 s at -0.100 V (I = -2.09e-11 A)) | rows=2892
+zero-bias rest: n=72, median I0=+1.16e-09 A, max|I0|=4e-06 A
+baseline (-0.05 V ref_base): 12 checkpoints, R_init=2.226e+05 Ohm -> R_final=4.784e+09 Ohm (net +2149223.14%, max excursion 2149223.14%)
+  hold exp_01_m0p40 (-0.400 V, 15.0 s, n=187): R_med=2.172e+05 Ohm, CV=1.07%, drift=+0.32% -> SINGLE-STATE (K=1) | dBIC=-13.4, sep=1.07 sigma | P_UP(median-split)=0.497
+  hold exp_02_p0p40 (+0.400 V, 14.9 s, n=187): R_med=2.161e+05 Ohm, CV=1.29%, drift=-1.17% -> SINGLE-STATE (K=1) | dBIC=-3.1, sep=0.01 sigma | P_UP(median-split)=0.497
+  hold exp_03_m0p60 (-0.600 V, 14.9 s, n=187): R_med=2.152e+05 Ohm, CV=1.42%, drift=+0.19% -> SINGLE-STATE (K=1) | dBIC=-12.4, sep=1.67 sigma | P_UP(median-split)=0.497
+  hold exp_04_p0p60 (+0.600 V, 15.0 s, n=186): R_med=2.043e+05 Ohm, CV=1.67%, drift=+0.96% -> SINGLE-STATE (K=1) | dBIC=-5.2, sep=1.26 sigma | P_UP(median-split)=0.500
+  hold exp_05_m0p80 (-0.800 V, 15.0 s, n=178): R_med=1.574e+05 Ohm, CV=12.46%, drift=+6.85% -> SINGLE-STATE (K=1) | dBIC=12.4, sep=2.85 sigma | P_UP(median-split)=0.500
+  hold exp_06_p0p80 (+0.800 V, 14.9 s, n=179): R_med=47.93 Ohm, CV=203.14%, drift=+5.19% -> SINGLE-STATE (K=1) | dBIC=5.7, sep=2.84 sigma | P_UP(median-split)=0.497
+  hold exp_07_m1p00 (-1.000 V, 14.9 s, n=187): R_med=3.022e+04 Ohm, CV=5.85%, drift=+10.30% -> SINGLE-STATE (K=1) | dBIC=-12.9, sep=0.31 sigma | P_UP(median-split)=0.497
+  hold exp_08_p1p00 (+1.000 V, 14.9 s, n=187): R_med=46.43 Ohm, CV=3.98%, drift=+6.71% -> MULTISTATE K=3 | R_states=[44.03 47.47 47.55] Ohm | P=[0.374 0.535 0.091] | P_UP=0.626 | mean_dwell=[1.37 1.566 1.331] s | trans=9
+  hold exp_09_m1p15 (-1.150 V, 15.0 s, n=185): R_med=25.69 Ohm, CV=186.77%, drift=+3.14% -> SINGLE-STATE (K=1) | dBIC=8.1, sep=2.41 sigma | P_UP(median-split)=0.497
+  hold exp_10_p1p15 (+1.150 V, 14.9 s, n=186): R_med=27.12 Ohm, CV=1.45%, drift=-1.44% -> SINGLE-STATE (K=1) | dBIC=-14.9, sep=0.44 sigma | P_UP(median-split)=0.500
+  hold exp_11_m1p30 (-1.300 V, 15.0 s, n=67): R_med=1.515e+05 Ohm, CV=260.85%, drift=+206685.07% -> MULTISTATE K=4 | R_states=[707643.2 23.16 145060.81 10908035194.36] Ohm | P=[0.045 0.358 0.403 0.194] | P_UP=0.955 | mean_dwell=[0.138 0.552 0.621 0.299] s | trans=13
+SMTJ VERDICT multistate YES: discrete switching detected in 2/11 hold(s) at V = [-1.3 1] V.

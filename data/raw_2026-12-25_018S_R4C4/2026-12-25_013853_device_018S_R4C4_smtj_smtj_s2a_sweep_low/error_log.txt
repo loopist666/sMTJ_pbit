@@ -1,0 +1,1 @@
+[2026-12-25 01:43:35.186] SAFETY smtj stop (safety) in segment 20 swp_10_p0p400: open: |R| > 1000 Ohm for 5.0 s at +0.400 V (I = 1.87e-06 A)

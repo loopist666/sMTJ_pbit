@@ -1,0 +1,45 @@
+RUN SUMMARY
+===========
+
+test_name      : smtj_s2a_sweep_low
+run_id         : 2026-12-25_013853_device_018S_R4C4_smtj_smtj_s2a_sweep_low
+device_id      : 018S_R4C4_smtj
+started        : 2026-12-25T01:38:53
+finished       : 2026-12-25T01:43:36
+elapsed_s      : 282.31
+status         : aborted
+reason         : open: |R| > 1000 Ohm for 5.0 s at +0.400 V (I = 1.87e-06 A)
+rows_written   : 2986
+
+INSTRUMENT
+identity       : KEITHLEY INSTRUMENTS,KI4200A,1492026,V1.12
+resource       : 169.254.66.232:5230
+simulated      : 0
+dry_run        : 0
+channel        : SMU1
+commands sent  : 3105
+pulses applied : 0
+compliance hits: 0
+aborted        : 0
+
+KEY PARAMETERS
+read_voltage_V    : -0.0100
+read_averages     : 3
+verify_delay_s    : 0.1
+dc_compliance_A   : 0.001
+pulse_compliance_A: 0.001
+max_abs_voltage_V : 0.5
+max_abs_current_A : 0.135
+
+RESULTS
+plan                  : s2a_sweep_low
+n_segments_planned    : 25
+n_segments_done       : 20
+n_readings            : 2986
+n_decisions           : 0
+max_abs_V             : 0.4
+est_s                 : 361.955
+budget_s              : 662.932
+stopped               : 1
+stop_kind             : safety
+stop_reason           : open: |R| > 1000 Ohm for 5.0 s at +0.400 V (I = 1.87e-06 A)

@@ -1,0 +1,19 @@
+t_s,phase_id,phase_name,event_kind,detail
+0.0028954999999999996,0,init,INIT,run started mode=real ceiling=1.98 V wake_comp=0.06 A hold_comp=0.08 A high_i=0.05 A
+7.5511697,1,init_audit,AUDIT_INIT,R(-0.10 V) = 261.2 Ohm [Intermediate_Nanogap]
+7.5546195000000003,2,s2_search,S2_NEG_LADDER,Starting R=261.2 Ohm -> neg ladder [-0.25 -0.35 -0.4 -0.45 -0.55 -0.7 -0.8 -0.85 -0.9] V
+38.922159300000004,2,s2_search,S2_HOLD_METRIC,"s2n_01_m0p250 (-0.250 V): R_med=416.3 Ohm, CV=5.09%, K=2, up=3, dn=3, dBIC=48.0, tail=0"
+75.960803800000008,2,s2_search,S2_HOLD_METRIC,"s2n_02_m0p350 (-0.350 V): R_med=281.1 Ohm, CV=10.18%, K=1, up=0, dn=0, dBIC=236.5, tail=0"
+113.06425,2,s2_search,S2_HOLD_METRIC,"s2n_03_m0p400 (-0.400 V): R_med=218.4 Ohm, CV=4.89%, K=1, up=0, dn=0, dBIC=60.8, tail=0"
+150.48738549999999,2,s2_search,S2_HOLD_METRIC,"s2n_04_m0p450 (-0.450 V): R_med=216.7 Ohm, CV=5.42%, K=1, up=1, dn=1, dBIC=107.0, tail=0"
+188.36401509999999,2,s2_search,S2_HOLD_METRIC,"s2n_05_m0p550 (-0.550 V): R_med=905.5 Ohm, CV=7.55%, K=2, up=2, dn=2, dBIC=135.4, tail=1"
+226.66036740000001,2,s2_search,S2_HOLD_METRIC,"s2n_06_m0p700 (-0.700 V): R_med=2625 Ohm, CV=18.32%, K=1, up=0, dn=0, dBIC=270.4, tail=0"
+265.40489550000001,2,s2_search,S2_HOLD_METRIC,"s2n_07_m0p800 (-0.800 V): R_med=2564 Ohm, CV=23.61%, K=1, up=0, dn=0, dBIC=139.3, tail=0"
+304.60559230000001,2,s2_search,S2_HOLD_METRIC,"s2n_08_m0p850 (-0.850 V): R_med=2176 Ohm, CV=14.51%, K=3, up=1, dn=1, dBIC=397.4, tail=0"
+343.72703369999999,2,s2_search,S2_HOLD_METRIC,"s2n_09_m0p900 (-0.900 V): R_med=1518 Ohm, CV=17.87%, K=1, up=0, dn=0, dBIC=133.5, tail=0"
+351.28849819999999,3,s3_sustain,S3_WINDOW,"V_star=-0.250 V -> sustain order [-0.19 -0.28 -0.25 -0.31 -0.22] V (hold=60.0 s, comp=0.08 A)"
+412.38034490000001,3,s3_sustain,S3_HOLD_METRIC,"s3_01_m0p190 (-0.190 V): R_med=3419 Ohm, K=1, up=0, dn=0, dBIC=-9.1, tail=0"
+479.1400529,3,s3_sustain,S3_HOLD_METRIC,"s3_02_m0p280 (-0.280 V): R_med=3326 Ohm, K=1, up=0, dn=0, dBIC=2.5, tail=0"
+545.94736399999999,3,s3_sustain,S3_HOLD_METRIC,"s3_03_m0p250 (-0.250 V): R_med=3327 Ohm, K=2, up=25, dn=26, dBIC=196.0, tail=0"
+612.90821439999991,3,s3_sustain,S3_HOLD_METRIC,"s3_04_m0p310 (-0.310 V): R_med=3231 Ohm, K=1, up=0, dn=0, dBIC=-2.6, tail=0"
+679.57200339999997,3,s3_sustain,S3_HOLD_METRIC,"s3_05_m0p220 (-0.220 V): R_med=3453 Ohm, K=1, up=0, dn=0, dBIC=-1.3, tail=0"

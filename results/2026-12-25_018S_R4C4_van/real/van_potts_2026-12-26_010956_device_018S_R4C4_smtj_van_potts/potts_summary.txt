@@ -1,0 +1,18 @@
+VAN HITL ADAPTIVE K*=5 POTTS ANALYSIS | run=2026-12-26_010956_device_018S_R4C4_smtj_van_potts | total_updates=140 | burn_sweeps=1 | th=[1.7 2.87 3.89 5.09]
+  CAL K=2: BIC=  -62.1 | minSep=3.44x | minCnt=4 | minPeakP=0.50 | adm=1 | sel=0 | ratios=[1.15 3.97]
+  CAL K=3: BIC=  -96.8 | minSep=1.69x | minCnt=4 | minPeakP=0.50 | adm=1 | sel=0 | ratios=[1.15 2.98 5.05]
+  CAL K=4: BIC= -105.1 | minSep=1.36x | minCnt=4 | minPeakP=0.50 | adm=1 | sel=0 | ratios=[1.15 2.7 4.1 5.56]
+  CAL K=5: BIC= -119.8 | minSep=1.24x | minCnt=4 | minPeakP=0.50 | adm=1 | sel=1 | ratios=[1.15 2.5 3.31 4.57 5.68]
+BLOCK coloring5_prism (80 upd, valid=80/80, r_pre=38.4 Ohm CV=6.4%): initE=+25.0 -> <E>=+9.39 (target=+0.0) | P_gs=0.000 (end=0.000) | TTS=Inf sw (Inf upd) | occ=[0.014 0.13 0.46 0.27 0.13] H=1.88 bits
+BLOCK target_s1       (12 upd, valid=12/12, r_pre=37.6 Ohm CV=1.4%): initE=-1.2 -> <E>=-2.07 (target=-8.8) | P_gs=0.000 (end=0.000) | TTS=Inf sw (Inf upd) | occ=[0.25 0 0.38 0.38 0] H=1.56 bits
+BLOCK target_s2       (12 upd, valid=12/12, r_pre=37.0 Ohm CV=1.1%): initE=-1.2 -> <E>=+0.00 (target=-8.8) | P_gs=0.000 (end=0.000) | TTS=Inf sw (Inf upd) | occ=[0 0 0.5 0.5 0] H=1.00 bits
+BLOCK target_s3       (12 upd, valid=12/12, r_pre=37.1 Ohm CV=1.1%): initE=-1.2 -> <E>=-4.35 (target=-8.8) | P_gs=0.000 (end=0.000) | TTS=Inf sw (Inf upd) | occ=[0 0 0.38 0.62 0] H=0.95 bits
+BLOCK target_s4       (12 upd, valid=12/12, r_pre=43.7 Ohm CV=7.3%): initE=-1.2 -> <E>=-2.95 (target=-8.8) | P_gs=0.000 (end=0.000) | TTS=Inf sw (Inf upd) | occ=[0 0.38 0.5 0.12 0] H=1.41 bits
+BLOCK target_s5       (12 upd, valid=12/12, r_pre=42.6 Ohm CV=2.4%): initE=-0.0 -> <E>=-2.75 (target=-8.8) | P_gs=0.000 (end=0.000) | TTS=Inf sw (Inf upd) | occ=[0 0 0.12 0.88 0] H=0.54 bits
+POOLED TRANSITION MATRIX (140 cycles, K*=5): occ=[0.021 0.093 0.38 0.41 0.093], H=1.81 bits
+CAUSAL EDGE CONTRAST coloring5_prism vs consensus_all: same_frac=[0.406 vs 0.450], G=0.26, df=1, p=0.609
+PER-STATE s=1 (R=44.0 Ohm, 1.13x, V*=0.180V, peakP=0.33): col_occ=0.01 col_rec=NaN | target_sol=0.00 acc=0.50 TTS=Inf upd
+PER-STATE s=2 (R=103.5 Ohm, 2.59x, V*=0.180V, peakP=0.60): col_occ=0.11 col_rec=NaN | target_sol=0.00 acc=0.00 TTS=Inf upd
+PER-STATE s=3 (R=135.2 Ohm, 3.42x, V*=0.195V, peakP=0.88): col_occ=0.40 col_rec=0.00 | target_sol=0.00 acc=0.75 TTS=Inf upd
+PER-STATE s=4 (R=168.3 Ohm, 4.30x, V*=0.590V, peakP=0.83): col_occ=0.31 col_rec=1.00 | target_sol=0.00 acc=0.00 TTS=Inf upd
+PER-STATE s=5 (R=222.5 Ohm, 5.43x, V*=0.660V, peakP=0.76): col_occ=0.16 col_rec=1.00 | target_sol=0.00 acc=0.00 TTS=Inf upd
